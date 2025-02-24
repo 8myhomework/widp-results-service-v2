@@ -1,0 +1,83 @@
+<div class="page-padding home-page-wrapper">
+  <h2>Classifications</h2>
+  <p *ngFor="let item of typeRanges">{{ item.temperament }}</p>
+  <form
+    class="home-page-wrapper__form"
+    [formGroup]="myForm"
+    (ngSubmit)="onSubmit()"
+  >
+    <div class="home-page-wrapper__form__inputs">
+      <label for="numberInput">Number Input</label>
+      <input id="numberInput" type="text" formControlName="numberInput" />
+      <div
+        *ngIf="
+          myForm.get('numberInput').invalid && myForm.get('numberInput').touched
+        "
+      >
+        <p *ngIf="myForm.get('numberInput').hasError('required')">
+          Number is required.
+        </p>
+        <p *ngIf="myForm.get('numberInput').hasError('pattern')">
+          Only numbers are allowed.
+        </p>
+      </div>
+    </div>
+    <div class="home-page-wrapper__form__inputs">
+      <label for="class">Class</label>
+      <select id="class" formControlName="class">
+        <option *ngFor="let class of classes" [value]="class">
+          {{ class }}
+        </option>
+      </select>
+      <div *ngIf="myForm.get('class').invalid && myForm.get('class').touched">
+        <p *ngIf="myForm.get('class').hasError('class')">class is required.</p>
+      </div>
+    </div>
+    <div class="home-page-wrapper__form__inputs">
+      <label for="age-range">Language</label>
+      <select id="age-range" formControlName="language">
+        <option *ngFor="let language of languages" [value]="language">
+          {{ language }}
+        </option>
+      </select>
+      <div
+        *ngIf="myForm.get('language').invalid && myForm.get('language').touched"
+      >
+        <p *ngIf="myForm.get('language').hasError('language')">
+          Language is required.
+        </p>
+      </div>
+    </div>
+
+    <div class="home-page-wrapper__form__inputs">
+      <label for="age-range">Age Range</label>
+      <select id="age-range" formControlName="ageRange">
+        <option *ngFor="let range of ageRange" [value]="range">
+          {{ range }}
+        </option>
+      </select>
+      <div
+        *ngIf="myForm.get('ageRange').invalid && myForm.get('ageRange').touched"
+      >
+        <p *ngIf="myForm.get('ageRange').hasError('required')">
+          Age Range is required.
+        </p>
+      </div>
+    </div>
+    <div class="home-page-wrapper__form__inputs">
+      <label for="gender">Gender</label>
+      <select id="gender" formControlName="gender">
+        <option *ngFor="let gender of genders" [value]="gender">
+          {{ gender }}
+        </option>
+      </select>
+      <div *ngIf="myForm.get('gender').invalid && myForm.get('gender').touched">
+        <p *ngIf="myForm.get('gender').hasError('required')">
+          Gender is required.
+        </p>
+      </div>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</div>

@@ -1,0 +1,22 @@
+.home-page-wrapper {
+  h2 {
+    margin: 0 0 2rem;
+  }
+  p {
+    margin: 0 0 1rem;
+  }
+  &__form {
+    &__inputs {
+      label,
+      input {
+        display: block;
+      }
+      label {
+        margin: 1rem 0 0;
+      }
+    }
+  }
+  button {
+    margin: 2rem 0 0;
+  }
+}
