@@ -27,8 +27,18 @@ export class ScorePdfMappingService {
 
   constructor() {}
 
-  generateFilePattern(language, age, gender, clssType, score) {
+  generateFilePattern(
+    language: string,
+    age: string,
+    gender: string,
+    classType: string,
+    score: any
+  ) {
     const categoryArray = ["Social", "Leadership", "Relationship"];
+    const genderAndClassTypeArrays = {
+      gender: Array.from(gender),
+      class: Array.from(classType),
+    };
 
     const temperaments = [
       {
@@ -132,7 +142,9 @@ export class ScorePdfMappingService {
       );
       let temperamentAbbr = temperament ? temperament.abbreviation : "unknown";
       //return `${language[0]},${age[0]},${gender[0]},${userClass[0]},${category[0]},${temperamentAbbr}`;
-      return `${language[0].toLowerCase()},${age[0].toLowerCase()},${category[0].toLowerCase()},${temperamentAbbr.toLowerCase()}`;
+      return `${language[0].toLowerCase()}${age[0].toLowerCase()}${genderAndClassTypeArrays.gender[0].toLowerCase()}${genderAndClassTypeArrays.class[0].toLowerCase()}${category[
+        index
+      ].toLowerCase()}${temperamentAbbr.toLowerCase()}`;
     });
     console.log(filePatterns);
     return filePatterns;
