@@ -9,7 +9,7 @@
 // Final Result String Pattern: Language, Age, Gender, Class, Category, Temperament, Compulsive modifier (compulsive or not. Not all will have it)
 //
 
-const generateFilePattern = (language, age, score) => {
+const generateFilePattern = (language, age, gender, classType, score) => {
   const categoryArray = ["Social", "Leadership", "Relationship"];
 
   const temperaments = [
@@ -108,14 +108,30 @@ const generateFilePattern = (language, age, score) => {
     parseInt(scoreStr.slice(4, 6)),
   ];
 
+  let pdfBuildsArr = [];
+
   let filePatterns = categoryArray.map((category, index) => {
     let temperament = temperaments.find((temp) =>
       temp.ranges.includes(scoreParts[index])
     );
     let temperamentAbbr = temperament ? temperament.abbreviation : "unknown";
-    //return `${language[0]},${age[0]},${gender[0]},${userClass[0]},${category[0]},${temperamentAbbr}`;
-    return `${language[0].toLowerCase()}${age[0].toLowerCase()}${category[0].toLowerCase()}${temperamentAbbr.toLowerCase()}`;
+    return `${language[0].toLowerCase()}${age[0].toLowerCase()}${gender[0].toLowerCase()}${classType[0].toLowerCase()}${category[
+      index
+    ].toLowerCase()}${temperamentAbbr.toLowerCase()}`;
+  });
+
+  filePatterns.forEach((e, i) => {
+    let objectBuild = {
+      classDirectory: `Class${classType}`,
+      languageDirectory: language,
+      ageDirectory: age,
+      genderDirectory: gender,
+      categoryDirectory: categoryArray[i],
+      file: e,
+    };
+    pdfBuildsArr.push(objectBuild);
   });
   console.log(filePatterns);
+  console.log(pdfBuildsArr);
   return filePatterns;
 };

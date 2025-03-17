@@ -35,10 +35,6 @@ export class ScorePdfMappingService {
     score: any
   ) {
     const categoryArray = ["Social", "Leadership", "Relationship"];
-    const genderAndClassTypeArrays = {
-      gender: Array.from(gender),
-      class: Array.from(classType),
-    };
 
     const temperaments = [
       {
@@ -136,17 +132,31 @@ export class ScorePdfMappingService {
       parseInt(scoreStr.slice(4, 6)),
     ];
 
+    let pdfBuildsArr = [];
+
     let filePatterns = categoryArray.map((category, index) => {
       let temperament = temperaments.find((temp) =>
         temp.ranges.includes(scoreParts[index])
       );
       let temperamentAbbr = temperament ? temperament.abbreviation : "unknown";
-      //return `${language[0]},${age[0]},${gender[0]},${userClass[0]},${category[0]},${temperamentAbbr}`;
-      return `${language[0].toLowerCase()}${age[0].toLowerCase()}${genderAndClassTypeArrays.gender[0].toLowerCase()}${genderAndClassTypeArrays.class[0].toLowerCase()}${category[
+      return `${language[0].toLowerCase()}${age[0].toLowerCase()}${gender[0].toLowerCase()}${classType[0].toLowerCase()}${category[
         index
       ].toLowerCase()}${temperamentAbbr.toLowerCase()}`;
     });
+
+    filePatterns.forEach((e, i) => {
+      let objectBuild = {
+        classDirectory: `Class${classType}`,
+        languageDirectory: language,
+        ageDirectory: age,
+        genderDirectory: gender,
+        categoryDirectory: categoryArray[i],
+        file: e,
+      };
+      pdfBuildsArr.push(objectBuild);
+    });
     console.log(filePatterns);
+    console.log(pdfBuildsArr);
     return filePatterns;
   }
 }
