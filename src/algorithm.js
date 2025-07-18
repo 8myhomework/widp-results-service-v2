@@ -7,14 +7,13 @@
 // Take age for range (youth or adult)
 // Take language
 // Final Result String Pattern: Language, Age, Gender, Class, Category, Temperament, Compulsive modifier (compulsive or not. Not all will have it)
-//
 
 const generateFilePattern = (language, age, gender, classType, score) => {
   const categoryArray = ["Social", "Leadership", "Relationship"];
 
   const temperaments = [
     {
-      temperament: "Cleric",
+      temperament: "Choleric",
       abbreviation: "c",
       ranges: [63, 73, 83, 93, 62, 72, 82, 92, 61, 71, 81, 60, 70],
     },
@@ -49,7 +48,7 @@ const generateFilePattern = (language, age, gender, classType, score) => {
       ranges: [65, 75, 85, 95],
     },
     {
-      temperament: "Cleric/Phlegmatic",
+      temperament: "Choleric/Phlegmatic",
       abbreviation: "cp",
       ranges: [64, 74, 84, 94],
     },
@@ -59,22 +58,22 @@ const generateFilePattern = (language, age, gender, classType, score) => {
       ranges: [4, 14, 24, 34],
     },
     {
-      temperament: "Melancholy/Cleric",
+      temperament: "Melancholy/Choleric",
       abbreviation: "mc",
       ranges: [0, 1, 10],
     },
     {
-      temperament: "Cleric/Cleric",
+      temperament: "Choleric/Choleric",
       abbreviation: "cc",
       ranges: [80, 90, 91],
     },
     {
-      temperament: "Sanguine/Cleric",
+      temperament: "Sanguine/Choleric",
       abbreviation: "sc",
       ranges: [89, 99, 98],
     },
     {
-      temperament: "Introverted Sanguine/Cleric",
+      temperament: "Introverted Sanguine/Choleric",
       abbreviation: "isc",
       ranges: [8, 9, 19],
     },
@@ -84,7 +83,7 @@ const generateFilePattern = (language, age, gender, classType, score) => {
       ranges: [59, 58, 57, 56],
     },
     {
-      temperament: "Phlegmatic/Cleric",
+      temperament: "Phlegmatic/Choleric",
       abbreviation: "pc",
       ranges: [52, 53, 51, 50],
     },

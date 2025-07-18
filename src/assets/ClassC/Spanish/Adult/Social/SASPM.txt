@@ -1,0 +1,67 @@
+<p>CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL:</p>
+
+<div class="row">
+<div class="column">Tranquilo<br />
+Amistoso<br />
+Objetivo<br />
+Diplomático<br />
+Práctico<br />
+Humorístico<br />
+Fiable</div>
+
+<div class="column">Creativo<br />
+Analítico<br />
+Talentoso<br />
+Abnegado<br />
+Compasivo<br />
+Perfeccionista<br />
+Disciplinado</div>
+</div>
+
+<p>NECESIDADES Y DESEOS SOCIALES:<br />
+Buenas habilidades sociales; puede ser extrovertido y personable. Flexible, puede adaptarse fácilmente a la soledad o a la socialización con la gente. Puede verse como que quiere más contacto de lo que realmente quiere; necesita solamente unos pocos amigos íntimos, aunque puede conocer a mucha gente casualmente. Necesita la aceptación y la aprobación de los demás, pero la preocupación sobre el rechazo le impide involucrarse demasiado con la gente. Tiende a ver la vida como una serie de tareas que realizar; comprende las tareas pero puede experimentar dificultad entendiendo a la gente. Baja reserva de energía; escoge gastar la energía disponible en la tareas y no en las actividades sociales. Estima su privacidad; puede necesitar tiempo solo cada día para oponer la tensión que le causa la interacción con la gente. Fuerte necesidad de mantener un estilo de vida pacífico y que no exige mucho;fuerte orientación hacia la familia.</p>
+
+<p>CRITERIO PARA LAS AMISTADES:<br />
+Parece amistoso y sociable, pero raras veces inicia la interacción social o las amistades. Evita la interacción social extensa; la gente tiende a quitarle energía. Mantiene una actitud de observador en la vida en vez de un participante activo. Leal y fiel a las pocas personas que escoge como amigos; demuestra vulnerabilidad solamente con alguna gente cuidadosamente seleccionada. Fiable, rápido en sacrificarse por los amigos. Tiende a evaluar a la gente intelectualmente en vez de emocionalmente; estima a aquéllos que comparten su acercamiento racional a la vida. Evita el conflicto en las relaciones interpersonales; generalmente evita a la gente agresiva o a la gente que quiere controlarlo.</p>
+
+<p>PERCEPCION DE SI MISMO:<br />
+Proyecta a los demás un buen concepto de sí mismo, pero tiende a tener algún miedo al rechazo y duda de sus habilidades. A pesar de sus talentos y sus dones, puede ser pesimista en cuanto a su potencial en la vida. Puede ser introspectivo y puede criticarse a sí mismo; puede, con frecuencia, analizar su comportamiento y sus defectos percibidos. A menudo se enfoca hacia adentro en sus pensamientos en vez de hacia afuera en la gente y los eventos. Puede sentirse inferior a los demás; puede fijar estándares perfeccionistas para sí mismo. Se siente seguro en creer que sus opiniones y percepciones son correctas. Mantiene un acercamiento práctico a la vida.</p>
+
+<p>PERCEPCION POR LOS DEMAS:<br />
+Proyecta una imagen de estabilidad y competencia; siente algún miedo de cometer errores y recibir crítica. Tranquilo y estable, aún bajo presión. Se relaciona bien con la mayoría de la gente. Compasivo y sensible a las necesidades de la gente; resuelve los conflictos al presentar soluciones racionales. Puede parecer más sociable de lo que realmente es; protector de su privacidad. Lógico y práctico; puede ser directo y le puede faltar el tacto a veces. No se afirma  y evita las confrontaciones; puede usar el humor sarcástico como defensa. Evita involucrarse demasiado en la vida y actividades de los demás.</p>
+
+<p>PERCEPCION DE LOS DEMAS:<br />
+Tiende a evaluar a la gente lógicamente en vez de emocionalmente; puede tener poca comprensión de la gente emocionalmente expresiva. Mantiene una visión objetiva de la vida. Tiende a juzgar o sospechar de la gente; puede ponerse silencioso o retirarse si percibe el rechazo. Aunque no inicia el contacto con la gente fácilmente, puede ser responsivo a sus problemas y necesidades. Puede llegar a criticar a la gente que intenta cambiarlo o controlarlo.</p>
+
+<p>ORIENTACION INTELECTUAL:<br />
+Posee un cerebro altamente analítico; un pensador creativo. Buena capacidad para adquirir nuevos conocimientos y habilidades. Lógico y analítico en su acercamiento a la vida; frecuentemente hace preguntas para conseguir todos los datos. Colecciona datos antes de tomar decisiones. Muy observador de la gente y su ambiente. Está pensando, evaluando, cuestionando constantemente; puede ser creativo. Fuerte voluntad; puede ser obstinado. Excelente habilidad de identificar problemas e injusticias; inspira a los demás a desarrollar las soluciones.</p>
+
+<p>ORIENTACION EMOCIONAL:<br />
+Es compasivo y demuestra simpatía hacia los demás, pero poco dispuesto a compartir sus emociones. Disciplinado en su expresión emocional; generalmente tranquilo y estable. Puede cambiar de humor o sentirse pesimista a veces, especialmente si sus pensamientos se quedan en lo negativo. Buena habilidad de controlarse en las situaciones de mucha presión. Puede usar su sentido del humor o el sarcasmo como una defensa en vez de la expresión emocional. Tiende a internalizar el enojo; puede sentir el resentimiento en vez de resolver el problema. Usualmente evita la confrontación; trata de mantener la paz en cada situación. Puede llegar a sentir ansiedad si le critican o si la gente le pone exigencias excesivas encima.</p>
+
+<p>ORIENTACION AL TRABAJO:<br />
+Se orienta hacia las tareas en vez de hacia la gente. Analítico; se acerca a las tareas de una forma lógica y organizada.  Puede visualizar los proyectos desde su comienzo hasta su fin; fija y cumple con metas realistas. Fiable y consistente en la realización del trabajo. Perfeccionista; puede verificar su trabajo hasta el detalle más pequeño para asegurarse de que está libre de errores. Auto-disciplinado; trabaja bien independientemente. Puede delegar y compartir las responsabilidades uno a uno o en grupos pequeños. Buenas habilidades de mandar, pero muchas veces no busca papeles de líder; motiva a los demás con su propio ejemplo de excelencia y persistencia. Puede procrastinar cuando tiene que tomar decisiones hasta que haya recogido todos los hechos; puede parecer indeciso a veces. Estima el orden en su ambiente de trabajo; funciona bien en una rutina diaria estructurada.</p>
+
+<p>MOTIVACION:<br />
+Se motiva por su propia cuenta; necesita que le convenzan intelectualmente antes de tomar cualquier acción. Pocas veces se motiva por la recompensa o el castigo. Fuerte deseo de evitar el conflicto o el cambio; puede ser obstinado y puede resistir el cambio.</p>
+
+<p>RETRATO DE ACEPTACION/ RECHAZO:<br />
+Algunas preocupaciones internas sobre el rechazo de los demás; puede defenderse del rechazo al mantener una distancia en la mayoría de sus relaciones. Su manera lógica puede ser percibida como el rechazo por alguna gente. Puede defenderse contra la gente hostil o la gente que no coopera al usar el sarcasmo o el humor.</p>
+
+<p>Resumen de los puntos fuertes PROBABLES:</p>
+
+<p>1. Talentoso intelectualmente; habilidades creativas.<br />
+2. Mente analítica y lógica; perfeccionista.<br />
+3. Sensible y compasivo; fiel en las relaciones.<br />
+4. Práctico; acercamiento organizado y eficaz a las tareas.<br />
+5. Humorísticos; la habilidad de ver el lado más positivo de la vida.<br />
+6. Tranquilo y estable; raras veces se agita por la gente o las situaciones.</p>
+
+<p>Resumen de las debilidades POSIBLES:</p>
+
+<p>1. Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.<br />
+2. Indeciso; miedo de cometer errores; proscrastinación<br />
+3. Obstinado; resiste el cambio.<br />
+4. El enojo; el humor sarcástico como defensa.<br />
+5. Pesimismo; crítico de sí mismo y de otros.<br />
+6. Bajo nivel de amor propio.</p>

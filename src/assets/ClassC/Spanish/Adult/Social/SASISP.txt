@@ -1,0 +1,68 @@
+<p>CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL:</p>
+
+<div class="row">
+<div class="column">Orientado hacia la gente<br />
+Moderado<br />
+Diligente<br />
+Cariñoso<br />
+Compasivo<br />
+Presta apoyo<br />
+Leal</div>
+
+<div class="column">Tranquilo<br />
+Amistoso<br />
+Objetivo<br />
+Diplomático<br />
+Práctico<br />
+Humorístico<br />
+Fiable</div>
+</div>
+
+<p>NECESIDADES Y DESEOS SOCIALES:<br />
+Buenas habilidades sociales, pero puede parecer introvertido y tímido; raras veces inicia las amistades o la socialización. Sin embargo, necesita una cantidad moderada de interacción social; responde cuando los demás inician el contacto para establecer o mantener las amistades con él/ella. Llega a ser muy amistoso y extrovertido en las relaciones seguras. Necesita la aprobación y la aceptación de los demás, pero su miedo al rechazo lo impide  iniciar las relaciones. Puede experimentar algún conflicto entre su miedo al rechazo y su necesidad de interacción social. Siente una fuerte necesidad de seguridad en su vida y en las relaciones. Baja reserva de energía; evita involucrarse demasiado en muchas áreas de la vida. A menudo parece ser un observador en vez de un participante activo.</p>
+
+<p>CRITERIO PARA LAS AMISTADES:<br />
+A él/ella verdaderamente le gusta la gente. Necesidad moderada de socialización; Necesita que lo acepten y que lo incluyan. Tiende a ser cuidadoso y restringido hacia la gente; espera que los demás le aseguren de su aceptación antes de cometerse a las relaciones o las actividades. Muy responsivo una vez que se siente muy seguro; puede relacionarse muy bien con la mayoría de la gente. Fiel y cariñoso en las relaciones establecidas. Habilidad de estar contento con cualquier situación que encuentre; generalmente acepta el status quo en la vida. Prefiere un estilo de vida muy tranquilo y una rutina diaria muy estructurada.</p>
+
+<p>PERCEPCION DE SI MISMO:<br />
+Puede experimentar dificultades con un bajo nivel de amor propio y con las inseguridades. Tiende a faltarle confianza en sus habilidades. Puede vacilar en expresar sus necesidades a los demás; a veces espera que la gente sepa instintivamente lo que desea. Mantiene un acercamiento práctico a la vida y a la gente. Tiende a protegerse a sí mismo por su baja reserva de energía; evita involucrarse demasiado en las vidas y las actividades de los demás. Puede faltarle la motivación para realizar todo su potencial en la vida.</p>
+
+<p>PERCEPCION POR LOS DEMAS:<br />
+A menudo parece callado y pasivo en las situaciones sociales; puede dar la impresión de que esté desinteresado en la socialización. Amistoso y responsivo cuando le aseguran de su aceptación.  Habilidad de encontrar el humor en la mayoría de las situaciones. Puede relacionarse bien con la gente, incluso aquéllos que sean hostiles o difíciles. Diplomático y discreto con su socialización; negociador natural. Muy hábil en ayudar a la gente a resolver sus conflictos, aunque evita involucrarse personalmente. Tranquilo y estable, aún bajo presión. Evita las discusiones; raras veces expresa su desacuerdo con las opiniones de la gente. No desea las confrontaciones; puede expresar su desacuerdo a través del humor seco o el sarcasmo.</p>
+
+<p>PERCEPCION DE LOS DEMAS:<br />
+A él/ella verdaderamente le gusta la gente. Compasivo y comprende a la gente; escucha con simpatía. Generalmente acepta a la gente; tolera sus faltas y errores. Dispuesto a servir y ayudar a los demás; necesita el reconocimiento y la apreciación por sus esfuerzos. Cariñoso y amable con los amigos y los compañeros de trabajo. Tiende a evitar las situaciones competitivas; evita el conflicto y la agresión. Puede llegar a ser crítico de la gente que trate de ponerle exigencias encima o que trate de controlarlo.</p>
+
+<p>ORIENTACION INTELECTUAL:<br />
+Alta capacidad intelectual. Colecciona los hechos cuidadosamente y considera las opciones antes de tomar las decisiones; raras veces cambia de opinión una vez que la haya formado.  Objetivo y práctico; tiene mucha autodisciplina. Resiste la presión de los demás al llegar a ser obstinado y de fuerte voluntad. Buena habilidad de identificar los problemas e injusticias; puede inspirar a los demás a desarrollar las soluciones.</p>
+
+<p>ORIENTACION EMOCIONAL:<br />
+Estable emocionalmente; generalmente alegre y tranquilo. Responde muy bien a la aceptación; puede ser emocionalmente expresivo en las relaciones establecidas. Evita las confrontaciones; estima un ambiente pacífico; trata de resolver los conflictos rápidamente. Puede usar su sentido del humor, en vez de su expresión emocional, como defensa. Puede cambiar de humor a veces. Puede internalizar su enojo; llegar a ser crítico de los demás. Tiende a ponerse ansioso al enfrentarse con un cambio, o cuando le ponen muchas exigencias encima.</p>
+
+<p>ORIENTACION AL TRABAJO:<br />
+Se orienta hacia las tareas en vez de hacia las relaciones, pero se relaciona bien con la gente cuando es necesario.Un acercamiento bien organizado a las tareas. Acertado y preciso con su trabajo; perfeccionista en cuanto a los detalles. Puede manejar tareas rutinarias o tediosas con eficacia. Disciplinado y eficaz; ejecución consistente de trabajo. Dispuesto a acomodar a sus compañeros de trabajo; ayuda de buena gana cuando se lo piden. Generalmente se adapta muy bien a la gente que tiene la autoridad. Trabaja bien independientemente o como parte de un equipo. Generalmente no busca las posiciones de mandar, pero puede ser un líder capaz en un ambiente de trabajo que le preste apoyo. Puede buscar palabras tranquilizadoras antes de asumir las responsibilidades. Conservador en su acercamiento; es poco probable que tome riesgos. Puede procrastinar cuando tiene que hacer decisiones; puede ser obstinado y resistirse al cambio. Funciona mejor en un ambiente de trabajo previsible.</p>
+
+<p>MOTIVACION:<br />
+Se motiva por su propia cuenta; necesita que le convenzan intelectualmente antes de tomar cualquier acción. Fuerte deseo de evitar el conflicto o el cambio. A veces puede responder a la recompensa o al castigo; puede modificar su comportamiento para mantener la paz.</p>
+
+<p>RETRATO DE ACEPTACION/ RECHAZO:<br />
+Siente algún miedo al rechazo; puede defenderse de este miedo por medio de su postura pasiva y el humor sarcástico. Acepta a la gente sin tratar de cambiarla. Raras veces rechaza a la gente, pero la gente puede interpretar su falta de envolvimiento como el rechazo.</p>
+
+<p>Resumen de los puntos fuertes PROBABLES:</p>
+
+<p>1. Orientado a las relaciones; sociable; responsivo a la gente.<br />
+2. Cariñoso; moderado y amable; presta apoyo.<br />
+3. Diligente; trabajador consistente y fiable.<br />
+4. Compasivo; leal y fiel en las relaciones.<br />
+5. Objetivo; diplomático; pacificador natural.<br />
+6. Práctico; organizado; eficaz.</p>
+
+
+<p>Resumen de las debilidades POSIBLES:</p>
+
+<p>1. Bajo nivel de amor propio; inseguridades; miedo al rechazo.<br />
+2. No se afirma; comportamiento indirecto; procrastinación.<br />
+3. Falta de motivación; baja reserva de energía.<br />
+4. Se protege a sí mismo; evita el envolvimiento en la vida.<br />
+5. Obstinado; resiste el cambio.<br />
+6. El enojo; el humor sarcástico como defensa.</p>

@@ -1,6 +1,6 @@
 <div class="page-padding home-page-wrapper">
   <h2>Classifications</h2>
-  <p *ngFor="let item of typeRanges">{{ item.temperament }}</p>
+  <!-- <p *ngFor="let item of typeRanges">{{ item.temperament }}</p> -->
   <form
     class="home-page-wrapper__form"
     [formGroup]="myForm"
@@ -77,7 +77,28 @@
         </p>
       </div>
     </div>
-
+    <!-- Dynamically Rendered Questions -->
+    <div *ngFor="let q of questions">
+      <label [for]="'question_' + q.id">{{ q.question }}</label>
+      <!-- <select [formControlName]="'question_' + q.id" [id]="'question_' + q.id">
+        <option *ngFor="let opt of q.options" [value]="opt">{{ opt }}</option>
+      </select> -->
+      <input
+        type="number"
+        [formControlName]="'question_' + q.id"
+        [id]="'question_' + q.id"
+        [name]="'question_' + q.id"
+      />
+    </div>
     <button type="submit">Submit</button>
   </form>
+  <div [innerHTML]="pdfContent"></div>
+  <!-- <div class="pdf">
+    <div *ngFor="let item of pdfBuilderContent">{{ item }}</div>
+  </div> -->
+  <!-- <div class="res">
+    <p>File content</p>
+    <p *ngFor="let item of filesStringsReturnObj.classA">{{ item.filename }}</p>
+    <p *ngFor="let item of filesStringsReturnObj.classC">{{ item.filename }}</p>
+  </div> -->
 </div>
