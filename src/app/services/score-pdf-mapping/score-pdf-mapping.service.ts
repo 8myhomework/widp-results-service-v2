@@ -35,7 +35,6 @@ export class ScorePdfMappingService {
     classType: string,
     score: any
   ) {
-    // Ensure score is a six-digit string
     const scoreStr = score.toString().padStart(6, "0");
     const scoreParts = [
       parseInt(scoreStr.slice(0, 2)),
@@ -43,30 +42,43 @@ export class ScorePdfMappingService {
       parseInt(scoreStr.slice(4, 6)),
     ];
 
+    const langInitial = language[0].toLowerCase();
+    const ageInitial = age[0].toLowerCase();
+    const genderInitial = gender ? gender[0].toLowerCase() : "";
+    const classInitial = classType ? classType[0].toLowerCase() : "";
+
+    const needsGender = classType === "A" && language === "English";
+    const needsClass = classType === "A" && language !== "Portuguese";
+
     let pdfBuildsArr = [];
 
     let filePatterns = categories.map((category, index) => {
-      console.log("categories", category, category[0]);
       let temperament = temperaments.find((temp) =>
         temp.ranges.includes(scoreParts[index])
       );
       let temperamentAbbr = temperament ? temperament.abbreviation : "unknown";
-      return `${language[0].toLowerCase()}${age[0].toLowerCase()}${gender[0].toLowerCase()}${classType[0].toLowerCase()}${category[0].toLowerCase()}${temperamentAbbr.toLowerCase()}`;
-    });
+      const catInitial = category[0].toLowerCase();
 
-    filePatterns.forEach((e, i) => {
+      // Build pattern based on rules
+      let pattern = langInitial + ageInitial;
+      if (needsGender) pattern += genderInitial;
+      if (needsClass) pattern += classInitial;
+      pattern += catInitial + temperamentAbbr.toLowerCase();
+
       let objectBuild = {
         classDirectory: `Class${classType}`,
         languageDirectory: language,
         ageDirectory: age,
-        genderDirectory: gender,
-        categoryDirectory: categories[i],
-        file: e,
+        genderDirectory: needsGender ? gender : null,
+        categoryDirectory: category,
+        file: pattern,
       };
+
       pdfBuildsArr.push(objectBuild);
+      return pattern;
     });
-    console.log(filePatterns);
-    console.log(pdfBuildsArr);
+
+    console.log(filePatterns, pdfBuildsArr);
     return this.contentFinder.getMatchingContents(pdfBuildsArr);
   }
 }
