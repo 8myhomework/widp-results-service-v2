@@ -79,19 +79,6 @@
     </div>
     <button type="submit">Submit</button>
     <div class="results-display" [innerHTML]="pdfContent"></div>
-    <!-- Dynamically Rendered Questions -->
-    <div *ngFor="let q of questions">
-      <label [for]="'question_' + q.id">{{ q.question }}</label>
-      <!-- <select [formControlName]="'question_' + q.id" [id]="'question_' + q.id">
-        <option *ngFor="let opt of q.options" [value]="opt">{{ opt }}</option>
-      </select> -->
-      <input
-        type="number"
-        [formControlName]="'question_' + q.id"
-        [id]="'question_' + q.id"
-        [name]="'question_' + q.id"
-      />
-    </div>
   </form>
 
   <!-- <div class="pdf">

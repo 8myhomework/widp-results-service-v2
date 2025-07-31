@@ -85,7 +85,14 @@ export const temperaments = [
     ranges: [5, 15, 25, 35],
   },
 ];
+export const assessmentOptions = {
+  genders: ["Male", "Female", "Other"],
+  ageRanges: ["Youth", "Adult"],
+  languages: ["English", "Spanish", "Portuguese"],
+  classTypes: ["A", "C"],
+};
 
+// This order determines the sequence in which the categories are processed
 export const categories: any = ["Social", "Leadership", "Relationship"];
 // TODO: Delete later: Omar - 636146
 // TODO: Map answer values to temperament bucket

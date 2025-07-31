@@ -3,7 +3,7 @@ import { FormGroup, FormControl, Validators } from "@angular/forms";
 import { temperaments } from "src/app/data/classifications";
 import { ScorePdfMappingService } from "src/app/services/score-pdf-mapping/score-pdf-mapping.service";
 import { res } from "./result";
-import { questionnaire } from "./questionnaire_full.js";
+import { questionnaire } from "./questionnaire_full";
 import { DomSanitizer, SafeHtml } from "@angular/platform-browser";
 @Component({
   selector: "app-home-page",
@@ -40,12 +40,6 @@ export class HomePageComponent {
       language: new FormControl(null, Validators.required),
       class: new FormControl(null, Validators.required),
     });
-    this.questions.forEach((q) => {
-      this.myForm.addControl(
-        `question_${q.id}`,
-        new FormControl(null, Validators.required)
-      );
-    });
   }
 
   onSubmit(): void {
@@ -59,13 +53,13 @@ export class HomePageComponent {
     };
     // TODO: how do we map the values of the questions?
     //this.mappingService.mapping(assessmentData);
-    this.pdfBuilderContent = this.mappingService.generateFilePattern(
-      this.myForm.value.language,
-      this.myForm.value.ageRange,
-      this.myForm.value.gender,
-      this.myForm.value.class,
-      this.myForm.value.numberInput
-    );
+    // this.pdfBuilderContent = this.mappingService.generateFilePattern(
+    //   this.myForm.value.language,
+    //   this.myForm.value.ageRange,
+    //   this.myForm.value.gender,
+    //   this.myForm.value.class,
+    //   this.myForm.value.numberInput
+    // );
     this.pdfContent = this.sanitizer.bypassSecurityTrustHtml(
       this.pdfBuilderContent.join("")
     );

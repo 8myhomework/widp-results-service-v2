@@ -1,8 +1,4 @@
-import {
-  ResultMap,
-  InputItem,
-  ResultItem,
-} from "src/app/services/content-finder/content-finder.service";
+import { ResultMap } from "src/app/services/content-finder/content-finder.service";
 import { resultsA } from "./results-a";
 import { resultsC } from "./results-c";
 

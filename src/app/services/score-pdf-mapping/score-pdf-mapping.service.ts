@@ -33,39 +33,47 @@ export class ScorePdfMappingService {
     age: string,
     gender: string,
     classType: string,
-    score: any
+    answers: { value: number; behaviorArea: "L" | "S" | "R" }[]
   ) {
-    const scoreStr = score.toString().padStart(6, "0");
-    const scoreParts = [
-      parseInt(scoreStr.slice(0, 2)),
-      parseInt(scoreStr.slice(2, 4)),
-      parseInt(scoreStr.slice(4, 6)),
-    ];
+    const areaTotals = { L: 0, S: 0, R: 0 };
+
+    for (const answer of answers) {
+      if (
+        ["L", "S", "R"].includes(answer.behaviorArea) &&
+        typeof answer.value === "number"
+      ) {
+        areaTotals[answer.behaviorArea] += answer.value;
+      }
+    }
+
+    const scoreParts = [areaTotals.L, areaTotals.S, areaTotals.R];
 
     const langInitial = language[0].toLowerCase();
     const ageInitial = age[0].toLowerCase();
     const genderInitial = gender ? gender[0].toLowerCase() : "";
     const classInitial = classType ? classType[0].toLowerCase() : "";
 
-    const needsGender = classType === "A" && language === "English";
-    const needsClass = classType === "A" && language !== "Portuguese";
+    const classTypeLower = classType?.toLowerCase();
+    const languageLower = language?.toLowerCase();
 
-    let pdfBuildsArr = [];
+    const needsGender = classTypeLower === "a" && languageLower === "english";
+    const needsClass = classTypeLower === "a" && languageLower !== "portuguese";
 
-    let filePatterns = categories.map((category, index) => {
-      let temperament = temperaments.find((temp) =>
+    const pdfBuildsArr = categories.map((category, index) => {
+      const temperament = temperaments.find((temp) =>
         temp.ranges.includes(scoreParts[index])
       );
-      let temperamentAbbr = temperament ? temperament.abbreviation : "unknown";
+      const temperamentAbbr = temperament
+        ? temperament.abbreviation.toLowerCase()
+        : "unknown";
       const catInitial = category[0].toLowerCase();
 
-      // Build pattern based on rules
       let pattern = langInitial + ageInitial;
       if (needsGender) pattern += genderInitial;
       if (needsClass) pattern += classInitial;
-      pattern += catInitial + temperamentAbbr.toLowerCase();
+      pattern += catInitial + temperamentAbbr;
 
-      let objectBuild = {
+      return {
         classDirectory: `Class${classType}`,
         languageDirectory: language,
         ageDirectory: age,
@@ -73,12 +81,13 @@ export class ScorePdfMappingService {
         categoryDirectory: category,
         file: pattern,
       };
-
-      pdfBuildsArr.push(objectBuild);
-      return pattern;
     });
 
-    console.log(filePatterns, pdfBuildsArr);
+    console.log(
+      "Patterns:",
+      pdfBuildsArr.map((p) => p.file),
+      pdfBuildsArr
+    );
     return this.contentFinder.getMatchingContents(pdfBuildsArr);
   }
 }

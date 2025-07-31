@@ -6,9 +6,10 @@ import { AppComponent } from "./app.component";
 import { HomePageComponent } from "./home-page/home-page/home-page.component";
 import { ReactiveFormsModule } from "@angular/forms";
 import { HttpClientModule } from "@angular/common/http";
+import { QuestionairePageComponent } from './pages/questionaire-page/questionaire-page.component';
 
 @NgModule({
-  declarations: [AppComponent, HomePageComponent],
+  declarations: [AppComponent, HomePageComponent, QuestionairePageComponent],
   imports: [
     BrowserModule,
     AppRoutingModule,
