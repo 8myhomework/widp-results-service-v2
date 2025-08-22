@@ -1,0 +1,17 @@
+form {
+  padding: 2rem;
+  .basic-info-wrapper {
+    display: flex;
+    flex-direction: column;
+    &__inputs {
+      margin: 0 0 1rem;
+      label {
+        display: block;
+        margin: 0 0 0.5rem;
+      }
+    }
+  }
+  button {
+    margin: 1rem 0;
+  }
+}

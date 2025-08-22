@@ -29,7 +29,6 @@ export class HomePageComponent {
   pdfContent: any;
 
   ngOnInit(): void {
-    //console.log(res);
     this.myForm = new FormGroup({
       numberInput: new FormControl("", [
         Validators.required,
@@ -43,7 +42,6 @@ export class HomePageComponent {
   }
 
   onSubmit(): void {
-    console.log(this.myForm.value);
     let assessmentData: any = {
       age: this.myForm.value.ageRange,
       score: this.myForm.value.numberInput,
@@ -63,12 +61,8 @@ export class HomePageComponent {
     this.pdfContent = this.sanitizer.bypassSecurityTrustHtml(
       this.pdfBuilderContent.join("")
     );
-    console.log(this.pdfBuilderContent);
+
     const questionResponses = this.getQuestionResponses();
-    console.log("Responses:", questionResponses);
-    if (this.myForm.valid) {
-      console.log(this.myForm.value);
-    }
   }
 
   getQuestionResponses(): { id: number; answer: any }[] {

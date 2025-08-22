@@ -4,6 +4,7 @@ import { questionnaire } from "../../home-page/home-page/questionnaire_full";
 import { ScorePdfMappingService } from "../../services/score-pdf-mapping/score-pdf-mapping.service";
 import { DomSanitizer } from "@angular/platform-browser";
 import { assessmentOptions } from "src/app/data/classifications";
+import { HttpClient } from "@angular/common/http";
 
 @Component({
   selector: "app-questionaire-page",
@@ -18,7 +19,8 @@ export class QuestionairePageComponent {
 
   constructor(
     private scorePdfMappingService: ScorePdfMappingService,
-    private sanitizer: DomSanitizer
+    private sanitizer: DomSanitizer,
+    private http: HttpClient
   ) {
     this.questionsForm = new FormGroup({
       gender: new FormControl(null, Validators.required),
@@ -26,11 +28,11 @@ export class QuestionairePageComponent {
       language: new FormControl(null, Validators.required),
       class: new FormControl(null, Validators.required),
     });
-    // Ensure questions is defined before iterating
+    // Ensure questions is defined before iterating1
     (this.questions ?? []).forEach((q) => {
       this.questionsForm.addControl(
         `question_${q.id}`,
-        new FormControl(null, Validators.required)
+        new FormControl(1, Validators.required)
       );
     });
   }
@@ -49,16 +51,27 @@ export class QuestionairePageComponent {
         });
       }
     });
-    console.log("Responses:", responses);
-    const pdfBuild = this.scorePdfMappingService.generateFilePattern(
-      this.questionsForm.value.language,
-      this.questionsForm.value.ageRange,
-      this.questionsForm.value.gender,
-      this.questionsForm.value.class,
-      responses
-    );
-    this.pdfContent = this.sanitizer.bypassSecurityTrustHtml(pdfBuild.join(""));
-    console.log("File Stuff:", this.pdfContent);
+
+    let prepPost = {
+      language: this.questionsForm.value.language,
+      ageRange: this.questionsForm.value.ageRange,
+      gender: this.questionsForm.value.gender,
+      class: this.questionsForm.value.class,
+      responseArray: responses,
+    };
+    const pdfBuild = this.scorePdfMappingService.generateFilePattern(prepPost);
+    console.log(pdfBuild);
+    this.http.post("/api/generate", prepPost).subscribe({
+      next: (response: any) => {
+        console.log(response.scores);
+        this.pdfContent = this.sanitizer.bypassSecurityTrustHtml(
+          response.pdfContent.join("")
+        );
+      },
+      error: (error) => {
+        console.error("Error generating PDF content:", error);
+      },
+    });
     return responses;
   }
 }

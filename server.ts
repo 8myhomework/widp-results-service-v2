@@ -6,7 +6,6 @@ import * as express from "express";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { AppServerModule } from "./src/main.server";
-import * as fs from "fs";
 import * as path from "path";
 import { routes } from "./backend/routes/routes"; // Import routes here
 
@@ -15,6 +14,7 @@ const assetsDir = path.join(__dirname, "src", "assets");
 // The Express app is exported so that it can be used by serverless Functions.
 export function app(): express.Express {
   const server = express();
+  server.use(express.json());
   const distFolder = join(process.cwd(), "dist/widp-results-service/browser");
   const indexHtml = existsSync(join(distFolder, "index.original.html"))
     ? "index.original.html"

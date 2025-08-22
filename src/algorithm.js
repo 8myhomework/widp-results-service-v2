@@ -130,7 +130,6 @@ const generateFilePattern = (language, age, gender, classType, score) => {
     };
     pdfBuildsArr.push(objectBuild);
   });
-  console.log(filePatterns);
-  console.log(pdfBuildsArr);
+
   return filePatterns;
 };
