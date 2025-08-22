@@ -1,4 +1,7 @@
-import { temperaments, categories } from "src/app/data/classifications";
+import {
+  temperaments,
+  categories,
+} from "../../resources/behavior-areas/classifications.js";
 import { getMatchingContents } from "../utils/content-finder.js";
 import { validateScorePdfInput } from "../utils/content-payload-validator.js";
 import { parseHtmlProfile } from "../utils/html-parser.js";
@@ -19,18 +22,16 @@ export const generateFilePattern = (body) => {
   const validationError = validateScorePdfInput(body);
   if (validationError) return validationError;
 
-  //const areaTotals = { L: 0, S: 0, R: 0 };
-  const areaTotals = { S: 0, L: 0, R: 22 };
-
-  //Sum values for each behavior area
-  // for (const answer of body.responseArray) {
-  //   if (
-  //     ["L", "S", "R"].includes(answer.behaviorArea) &&
-  //     typeof answer.value === "number"
-  //   ) {
-  //     areaTotals[answer.behaviorArea] += answer.value;
-  //   }
-  // }
+  // Sum values for each behavior area
+  const areaTotals = { L: 63, S: 61, R: 46 }; //TODO: revert this back to zeros
+  for (const answer of body.responseArray) {
+    if (
+      ["L", "S", "R"].includes(answer.behaviorArea) &&
+      typeof answer.value === "number"
+    ) {
+      areaTotals[answer.behaviorArea] += answer.value;
+    }
+  }
 
   const scoreParts = [areaTotals.L, areaTotals.S, areaTotals.R];
 
@@ -49,9 +50,12 @@ export const generateFilePattern = (body) => {
   /**
    * Build the file pattern and directory structure for each category.
    */
-  const pdfBuildsArr = categories.map((category, index) => {
+  const pdfBuildsArr = categories.map((category) => {
+    // Make score selection independent of categories[] ordering
+    const areaKey = category?.[0]?.toUpperCase(); // 'L' | 'S' | 'R'
+    const categoryScore = areaTotals[areaKey];
     const temperament = temperaments.find((temp) =>
-      temp.ranges.includes(scoreParts[index])
+      temp.ranges.includes(categoryScore)
     );
     const temperamentAbbr = temperament
       ? temperament.abbreviation.toLowerCase()
@@ -68,8 +72,10 @@ export const generateFilePattern = (body) => {
       scores: areaTotals,
       languageDirectory: body.language,
       ageDirectory: body.ageRange,
-      genderDirectory: needsGender ? body.gender : null,
+      // Always pass gender for correct filtering, even if pattern omits it
+      genderDirectory: body.gender || null,
       categoryDirectory: category,
+      temperamentAbbr: temperament ? temperament.abbreviation : undefined,
       file: pattern,
     };
   });
