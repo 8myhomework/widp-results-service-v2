@@ -231,16 +231,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that people seek her approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -297,16 +297,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that people seek her approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -363,16 +363,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -429,16 +429,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her.  Her indirect manner may appear rejecting to others, when in reality she is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -495,16 +495,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her.  Her indirect manner may appear rejecting to others, when in reality she is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -561,16 +561,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by her passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret her lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -627,16 +627,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause her to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of her work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Disciplined and organized; precise in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
@@ -693,16 +693,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause her to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of her work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -759,16 +759,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships. Usually adheres to rules and policies as a defense against making mistakes and being criticized.  Her logical manner may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -829,8 +829,8 @@ export const resultsC = [
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -887,16 +887,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -953,16 +953,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that she is accepted by friends and coworkers.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -1019,16 +1019,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  Her logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -1085,16 +1085,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, she usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -1151,16 +1151,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when her efforts produce approval and appreciation from people. Rejection or criticism by others may trigger her dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -1217,16 +1217,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when her efforts produce approval and appreciation from people. Rejection or criticism by others may trigger her dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -1283,16 +1283,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; may have difficulty taking stands contrary to popular opinion.  Usually does not fear rejection.  Prefers to receive approval from people; remains stable even when rejected.  Accepts people without attempting to change them. Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -1345,16 +1345,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that people seek her approval.  Usually unaware that some of her independent behaviors could lead to difficulties in her close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -1407,16 +1407,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that people seek her approval.  Usually unaware that some of her independent behaviors could lead to difficulties in her close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -1469,16 +1469,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -1531,16 +1531,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her.  Her indirect manner may communicate rejection to her loved ones, when in reality she is very accepting of people.  Loving and faithful in secure relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -1589,16 +1589,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; sensitive to indications that loved ones disapprove of her.  Directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her.  Her indirect manner may communicate rejection to her loved ones, when in reality she is very accepting of people. Loving and faithful in established relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -1651,16 +1651,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by her passive stance and sarcastic humor.  Generally confident in her close relationships.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret her lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -1713,16 +1713,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause her to feel rejected.  Concerned about appearing incompetent and being criticized for her mistakes.  Depends on her few close relationships to meet all her acceptance needs."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -1775,16 +1775,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause her to feel rejected.  Concerned about appearing incompetent and being criticized for her mistakes.  Depends on her few close relationships to meet all her acceptance needs.  However, despite the expressed love and assurances of others, she may never feel completely loved and accepted by anyone."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -1837,16 +1837,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  Her logical manner may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -1899,16 +1899,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others.  Does not deliberately reject loved ones, but her lack of involvement can be perceived by them as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -1961,16 +1961,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -2023,16 +2023,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Tends to fear rejection by those close to her.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -2085,16 +2085,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  Her logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -2147,16 +2147,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, she usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -2209,16 +2209,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from her close relationships.  If her needs are frustrated, she usually tries harder to win approval; if rejected, she quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -2271,16 +2271,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from her close relationships.  If her needs are frustrated, she usually tries harder to win approval; if rejected, she quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -2333,16 +2333,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances, may express fear of rejection.  Usually does not fear rejection; confident in close relationships.  Prefers to receive approval from people; remains stable even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -2395,16 +2395,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that people seek her approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -2461,16 +2461,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that people seek her approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -2527,16 +2527,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -2593,16 +2593,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her.  Her indirect manner may appear rejecting to others, when in reality she is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -2659,16 +2659,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her; may never feel secure in their acceptance.  Her indirect manner may appear rejecting to others, when in reality she is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -2725,16 +2725,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by her passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret her lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -2791,16 +2791,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause her to feel rejected.  Concerned about appearing incompetent and being criticized for her mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -2853,16 +2853,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; defensive; avoids people and situations that cause her to feel rejected.  Never convinced that people sincerely like and accept her, despite their assurances; may never feel completely secure in any relationship.  Concerned about appearing incompetent and being criticized for her mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -2919,16 +2919,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  Her logical manner may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -2985,16 +2985,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.2.  PROCRASTINATION.",
         "paragraph": "3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -3051,16 +3051,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -3117,16 +3117,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that she is accepted by friends and coworkers.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -3183,16 +3183,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  Her logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -3249,16 +3249,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, she usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -3315,16 +3315,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, she quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -3381,16 +3381,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, she quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -3447,16 +3447,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; usually does not fear rejection.  Prefers to receive approval from people; remains stable even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -3513,16 +3513,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -3579,16 +3579,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -3645,16 +3645,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -3711,16 +3711,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -3777,16 +3777,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -3843,16 +3843,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -3909,16 +3909,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause him to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of his work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Disciplined and organized; precise in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
@@ -3975,16 +3975,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause him to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of his work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -4041,16 +4041,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships. Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His logical manner may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -4111,8 +4111,8 @@ export const resultsC = [
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -4169,16 +4169,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -4235,16 +4235,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that he is accepted by friends and coworkers.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -4301,16 +4301,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -4367,16 +4367,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -4433,16 +4433,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when his efforts produce approval and appreciation from people. Rejection or criticism by others may trigger his dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -4499,16 +4499,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when his efforts produce approval and appreciation from people. Rejection or criticism by others may trigger his dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -4565,16 +4565,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; may have difficulty taking stands contrary to popular opinion.  Usually does not fear rejection.  Prefers to receive approval from people; remains stable even when rejected.  Accepts people without attempting to change them. Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -4715,16 +4715,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -4781,16 +4781,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -4847,16 +4847,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -4913,16 +4913,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -4979,16 +4979,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -5045,16 +5045,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -5111,16 +5111,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause him to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of his work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Disciplined and organized; precise in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
@@ -5177,16 +5177,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause him to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of his work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -5243,16 +5243,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships. Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His logical manner may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -5313,8 +5313,8 @@ export const resultsC = [
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -5371,16 +5371,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -5437,16 +5437,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that he is accepted by friends and coworkers.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -5503,16 +5503,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -5569,16 +5569,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -5635,16 +5635,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when his efforts produce approval and appreciation from people. Rejection or criticism by others may trigger his dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -5701,16 +5701,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when his efforts produce approval and appreciation from people. Rejection or criticism by others may trigger his dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -5767,16 +5767,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; may have difficulty taking stands contrary to popular opinion.  Usually does not fear rejection.  Prefers to receive approval from people; remains stable even when rejected.  Accepts people without attempting to change them. Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -5829,16 +5829,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval.  Usually unaware that some of his independent behaviors could lead to difficulties in his close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -5891,16 +5891,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval.  Usually unaware that some of his independent behaviors could lead to difficulties in his close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -5953,16 +5953,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -6015,16 +6015,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may communicate rejection to his loved ones, when in reality he is very accepting of people.  Loving and faithful in secure relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -6073,16 +6073,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; sensitive to indications that loved ones disapprove of him.  Directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may communicate rejection to his loved ones, when in reality he is very accepting of people. Loving and faithful in established relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -6135,16 +6135,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Generally confident in his close relationships.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -6197,16 +6197,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes.  Depends on his few close relationships to meet all his acceptance needs."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -6259,16 +6259,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes.  Depends on his few close relationships to meet all his acceptance needs.  However, despite the expressed love and assurances of others, he may never feel completely loved and accepted by anyone."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -6321,16 +6321,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His logical manner may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -6383,16 +6383,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others.  Does not deliberately reject loved ones, but his lack of involvement can be perceived by them as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -6445,16 +6445,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -6507,16 +6507,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Tends to fear rejection by those close to him.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -6569,16 +6569,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -6631,16 +6631,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -6693,16 +6693,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from his close relationships.  If his needs are frustrated, he usually tries harder to win approval; if rejected, he quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -6755,16 +6755,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from his close relationships.  If his needs are frustrated, he usually tries harder to win approval; if rejected, he quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -6817,16 +6817,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances, may express fear of rejection.  Usually does not fear rejection; confident in close relationships.  Prefers to receive approval from people; remains stable even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -6879,16 +6879,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -6945,16 +6945,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -7011,16 +7011,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -7077,16 +7077,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -7143,16 +7143,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him; may never feel secure in their acceptance.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -7209,16 +7209,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -7275,16 +7275,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -7337,16 +7337,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Never convinced that people sincerely like and accept him, despite their assurances; may never feel completely secure in any relationship.  Concerned about appearing incompetent and being criticized for his mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -7403,16 +7403,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His logical manner may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -7469,16 +7469,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.2.  PROCRASTINATION.",
         "paragraph": "3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -7535,16 +7535,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -7601,16 +7601,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that he is accepted by friends and coworkers.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -7667,16 +7667,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -7733,16 +7733,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -7799,16 +7799,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, he quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -7865,16 +7865,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, he quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -7931,16 +7931,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; usually does not fear rejection.  Prefers to receive approval from people; remains stable even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -7993,16 +7993,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval.  Usually unaware that some of his independent behaviors could lead to difficulties in his close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -8055,16 +8055,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval.  Usually unaware that some of his independent behaviors could lead to difficulties in his close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -8117,16 +8117,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -8179,16 +8179,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may communicate rejection to his loved ones, when in reality he is very accepting of people.  Loving and faithful in secure relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -8237,16 +8237,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; sensitive to indications that loved ones disapprove of him.  Directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may communicate rejection to his loved ones, when in reality he is very accepting of people. Loving and faithful in established relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -8299,16 +8299,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Generally confident in his close relationships.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -8361,16 +8361,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes.  Depends on his few close relationships to meet all his acceptance needs."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -8423,16 +8423,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes.  Depends on his few close relationships to meet all his acceptance needs.  However, despite the expressed love and assurances of others, he may never feel completely loved and accepted by anyone."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -8485,16 +8485,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His logical manner may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -8547,16 +8547,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others.  Does not deliberately reject loved ones, but his lack of involvement can be perceived by them as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -8609,16 +8609,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -8671,16 +8671,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Tends to fear rejection by those close to him.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -8733,16 +8733,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -8795,16 +8795,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -8857,16 +8857,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from his close relationships.  If his needs are frustrated, he usually tries harder to win approval; if rejected, he quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -8919,16 +8919,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from his close relationships.  If his needs are frustrated, he usually tries harder to win approval; if rejected, he quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -8981,16 +8981,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances, may express fear of rejection.  Usually does not fear rejection; confident in close relationships.  Prefers to receive approval from people; remains stable even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -9043,16 +9043,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -9109,16 +9109,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP ABILITIES.",
@@ -9175,16 +9175,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -9241,16 +9241,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -9307,16 +9307,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him; may never feel secure in their acceptance.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -9373,16 +9373,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -9439,16 +9439,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -9501,16 +9501,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Never convinced that people sincerely like and accept him, despite their assurances; may never feel completely secure in any relationship.  Concerned about appearing incompetent and being criticized for his mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -9567,16 +9567,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His logical manner may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -9633,16 +9633,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.2.  PROCRASTINATION.",
         "paragraph": "3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -9699,16 +9699,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -9765,16 +9765,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that he is accepted by friends and coworkers.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -9831,16 +9831,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INTELLECTUALLY GIFTED; CREATIVE ABILITIES.",
@@ -9897,16 +9897,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -9963,16 +9963,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, he quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -10029,16 +10029,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, he quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -10095,16 +10095,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; usually does not fear rejection.  Prefers to receive approval from people; remains stable even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -10261,16 +10261,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that peers seek her approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2. Self-sufficient; difficulty delegating to others. 3. Impetuous; may assume more responsibilities than she can realistically handle. 4. Domineering; can be manipulative. 5. Anger; hostility; sarcasm; inability to forgive. 6. Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -10327,16 +10327,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that peers seek her approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -10393,16 +10393,16 @@ export const resultsC = [
         "paragraph": "Tends to be self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2. Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -10459,16 +10459,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her.  Her indirect manner may appear rejecting to others, when in reality she is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -10525,16 +10525,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her.  Her indirect manner may appear rejecting to others, when in reality she is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -10591,16 +10591,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by her passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret her lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -10657,16 +10657,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause her to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of her work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Tends to be disciplined and organized; careful in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "SUMMARY OF POTENTIAL WEAKNESSES:1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
-        "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": "1.  Moody; tendency to be depressed; pessimistic.<br />2.  Indecisive; fears making mistakes.<br />3.  Introspective; self-centered and self-critical.<br />4.  Critical; high expectations of people; impossible to please.<br />5.  Sensitivity to hurt and rejection.<br />6.  Introverted; tends to be a loner; suspicious of people."
       }
     ]
   },
@@ -10719,16 +10719,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause her to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of her work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitive to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -10785,16 +10785,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining her distance in most relationships. Usually adheres to rules and policies as a defense against making mistakes and being criticized.  Her focus on reason may be perceived as rejection by some people; although she is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. GOOD THINKER; CREATIVE ABILITIES.",
@@ -10847,16 +10847,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  APT TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -10913,16 +10913,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -10979,16 +10979,16 @@ export const resultsC = [
         "paragraph": "Experiences some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that she is accepted by friends and family.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -11045,16 +11045,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  Her focus on reason may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -11111,16 +11111,16 @@ export const resultsC = [
         "paragraph": "Experiences some fear of rejection; needs to please people and avoid their disapproval.  If rejected, she usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -11177,16 +11177,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when her efforts produce approval and appreciation from people. Rejection or criticism by others may trigger her dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -11243,16 +11243,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when her efforts produce approval and appreciation from people. Rejection or criticism by others may trigger her dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -11310,16 +11310,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their efforts; unaware that people seek her approval.  Usually unaware that some of her independent behaviors could lead to difficulties in her close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty sharing responsibility. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP APTITUDE.",
@@ -11372,16 +11372,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their efforts; unaware that people seek her approval.  Usually unaware that some of her independent behaviors could lead to difficulties in her close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty sharing responsibility. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP APTITUDE.",
@@ -11434,16 +11434,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STEADY; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -11496,16 +11496,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her.  Her indirect manner may communicate rejection to her loved ones, when in reality she is very accepting of people.  Loving and faithful in secure relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -11558,16 +11558,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; sensitive to indications that loved ones disapprove of her.  Directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her.  Her indirect manner may communicate rejection to her loved ones, when in reality she is very accepting of people. Loving and faithful in established relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -11620,16 +11620,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by her passive stance and sarcastic humor.  Generally confident in her close relationships.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret her lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -11682,16 +11682,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause her to feel rejected.  Concerned about appearing incompetent and being criticized for her mistakes.  Depends on her few close relationships to meet all her acceptance needs."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -11744,16 +11744,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause her to feel rejected.  Concerned about appearing incompetent and being criticized for her mistakes.  Depends on her few close relationships to meet all her acceptance needs.  However, despite the expressed love and assurances of others, she may never feel completely loved and accepted by anyone."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -11806,16 +11806,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  Her focus on reason may be perceived as rejection by some people, although this youth is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -11868,16 +11868,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others.  Does not deliberately reject loved ones, but her lack of involvement can be perceived by them as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  APT TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -11930,16 +11930,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STEADY; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -11992,16 +11992,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Tends to fear rejection by those close to her.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -12054,16 +12054,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  Her intellectual leaning may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -12116,16 +12116,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, she usually recovers quickly and tries harder to gain approval.  Strong tendency to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -12178,16 +12178,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from her close relationships.  If her needs are frustrated, she usually tries harder to win approval; if rejected, she quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -12236,16 +12236,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from her close relationships.  If her needs are frustrated, she usually tries harder to win approval; if rejected, she quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -12298,16 +12298,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances, may express fear of rejection.  Usually does not fear rejection; confident in close relationships.  Prefers to receive approval from people, but often finds it possible to retain self- image and respect even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -12364,16 +12364,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that peers seek her approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -12430,16 +12430,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of her accomplishments.  Can be rejecting of people who oppose her plans.  May not easily compliment others or recognize their work; unaware that people seek her approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than she can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -12496,16 +12496,16 @@ export const resultsC = [
         "paragraph": "Tends to be self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -12558,16 +12558,16 @@ export const resultsC = [
         "paragraph": "Motivated by the threat of punishment; may be highly responsive to emotional punishment such as guilt, rejection and loss of recognition.  Also, can be motivated by the reward of approval and appreciation for her accomplishments.  Willing to modify her behavior to avoid negative consequences or to gain approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -12624,16 +12624,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to her; may never feel secure in their acceptance.  Her indirect manner may appear rejecting to others, when in reality she is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -12690,16 +12690,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by her passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret her lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -12756,16 +12756,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause her to feel rejected.  Concerned about appearing incompetent and being criticized for her mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.   GOOD THINKER; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Tends to be disciplined and organized; careful in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
@@ -12827,16 +12827,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  Her focus on reason may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. GOOD THINKER; CREATIVE ABILITIES.",
@@ -12893,16 +12893,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -12959,16 +12959,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  APT TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -13025,16 +13025,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  Her logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -13091,16 +13091,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  Her logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -13157,16 +13157,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, she usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -13223,16 +13223,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, she quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -13289,16 +13289,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, she quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -13355,16 +13355,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; usually does not fear rejection.  Prefers to receive approval from people but may demonstrate an ability to feel secure even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
         "paragraph": "2.  Apt to be stable; cheerful; rarely agitated by people or situations. 3.  Loving; emotionally expressive. 4.  Compassionate; diplomatic; develops good communication skills. 5.  Humorous; ability to see the lighter side of life. 6.  Dependable; practical; faithful to relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
@@ -13421,16 +13421,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that peers seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2. Self-sufficient; difficulty delegating to others. 3. Impetuous; may assume more responsibilities than he can realistically handle. 4. Domineering; can be manipulative. 5. Anger; hostility; sarcasm; inability to forgive. 6. Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -13487,16 +13487,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that peers seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -13553,16 +13553,16 @@ export const resultsC = [
         "paragraph": "Tends to be self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2. Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -13619,16 +13619,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -13685,16 +13685,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -13751,16 +13751,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -13817,16 +13817,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause him to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of his work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Tends to be disciplined and organized; careful in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "SUMMARY OF POTENTIAL WEAKNESSES:1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
-        "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": "1.  Moody; tendency to be depressed; pessimistic.<br />2.  Indecisive; fears making mistakes.<br />3.  Introspective; self-centered and self-critical.<br />4.  Critical; high expectations of people; impossible to please.<br />5.  Sensitivity to hurt and rejection.<br />6.  Introverted; tends to be a loner; suspicious of people."
       }
     ]
   },
@@ -13879,16 +13879,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause him to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of his work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitive to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -13945,16 +13945,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining his distance in most relationships. Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His focus on reason may be perceived as rejection by some people; although he is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. GOOD THINKER; CREATIVE ABILITIES.",
@@ -14007,16 +14007,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  APT TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -14073,16 +14073,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -14139,16 +14139,16 @@ export const resultsC = [
         "paragraph": "Experiences some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that he is accepted by friends and family.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -14205,16 +14205,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His focus on reason may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -14271,16 +14271,16 @@ export const resultsC = [
         "paragraph": "Experiences some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -14337,16 +14337,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when his efforts produce approval and appreciation from people. Rejection or criticism by others may trigger his dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -14403,16 +14403,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when his efforts produce approval and appreciation from people. Rejection or criticism by others may trigger his dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -14469,16 +14469,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; may have difficulty taking stands contrary to popular opinion.  Usually does not fear rejection.  Prefers to receive approval from people;  may demonstrate an ability to feel secure, even when rejected.  Accepts people without attempting to change them. Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -14635,16 +14635,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that peers seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2. Self-sufficient; difficulty delegating to others. 3. Impetuous; may assume more responsibilities than he can realistically handle. 4. Domineering; can be manipulative. 5. Anger; hostility; sarcasm; inability to forgive. 6. Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -14701,16 +14701,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that peers seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -14767,16 +14767,16 @@ export const resultsC = [
         "paragraph": "Tends to be self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2. Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -14833,16 +14833,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -14899,16 +14899,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -14965,16 +14965,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -15031,16 +15031,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause him to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of his work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Tends to be disciplined and organized; careful in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "SUMMARY OF POTENTIAL WEAKNESSES:1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
-        "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": "1.  Moody; tendency to be depressed; pessimistic.<br />2.  Indecisive; fears making mistakes.<br />3.  Introspective; self-centered and self-critical.<br />4.  Critical; high expectations of people; impossible to please.<br />5.  Sensitivity to hurt and rejection.<br />6.  Introverted; tends to be a loner; suspicious of people."
       }
     ]
   },
@@ -15093,16 +15093,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; avoids people and situations that cause him to feel rejected. Concerned about appearing incompetent.  Draws self-esteem from the accuracy and pragmatic application of his work; can become defensive if criticized or corrected."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitive to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -15159,16 +15159,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining his distance in most relationships. Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His focus on reason may be perceived as rejection by some people; although he is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. GOOD THINKER; CREATIVE ABILITIES.",
@@ -15221,16 +15221,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  APT TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -15287,16 +15287,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -15353,16 +15353,16 @@ export const resultsC = [
         "paragraph": "Experiences some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that he is accepted by friends and family.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -15419,16 +15419,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His focus on reason may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -15485,16 +15485,16 @@ export const resultsC = [
         "paragraph": "Experiences some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -15551,16 +15551,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when his efforts produce approval and appreciation from people. Rejection or criticism by others may trigger his dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -15617,16 +15617,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  Remains independent and productive when his efforts produce approval and appreciation from people. Rejection or criticism by others may trigger his dependent behavior."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -15683,16 +15683,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; may have difficulty taking stands contrary to popular opinion.  Usually does not fear rejection.  Prefers to receive approval from people;  may demonstrate an ability to feel secure, even when rejected.  Accepts people without attempting to change them. Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -15745,16 +15745,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their efforts; unaware that people seek his approval.  Usually unaware that some of his independent behaviors could lead to difficulties in his close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty sharing responsibility. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP APTITUDE.",
@@ -15807,16 +15807,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their efforts; unaware that people seek his approval.  Usually unaware that some of his independent behaviors could lead to difficulties in his close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty sharing responsibility. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP APTITUDE.",
@@ -15869,16 +15869,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STEADY; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -15931,16 +15931,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may communicate rejection to his loved ones, when in reality he is very accepting of people.  Loving and faithful in secure relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -15993,16 +15993,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; sensitive to indications that loved ones disapprove of him.  Directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may communicate rejection to his loved ones, when in reality he is very accepting of people. Loving and faithful in established relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -16055,16 +16055,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Generally confident in his close relationships.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -16117,16 +16117,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes.  Depends on his few close relationships to meet all his acceptance needs."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -16179,16 +16179,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes.  Depends on his few close relationships to meet all his acceptance needs.  However, despite the expressed love and assurances of others, he may never feel completely loved and accepted by anyone."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -16241,16 +16241,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His focus on reason may be perceived as rejection by some people, although this youth is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -16303,16 +16303,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others.  Does not deliberately reject loved ones, but his lack of involvement can be perceived by them as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  APT TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -16365,16 +16365,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STEADY; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -16427,16 +16427,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Tends to fear rejection by those close to him.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -16489,16 +16489,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His intellectual leaning may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -16551,16 +16551,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Strong tendency to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -16613,16 +16613,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from his close relationships.  If his needs are frustrated, he usually tries harder to win approval; if rejected, he quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -16671,16 +16671,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from his close relationships.  If his needs are frustrated, he usually tries harder to win approval; if rejected, he quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -16733,16 +16733,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances, may express fear of rejection.  Usually does not fear rejection; confident in close relationships.  Prefers to receive approval from people, but often finds it possible to retain self- image and respect even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -16799,16 +16799,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that peers seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -16865,16 +16865,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -16931,16 +16931,16 @@ export const resultsC = [
         "paragraph": "Tends to be self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -16993,16 +16993,16 @@ export const resultsC = [
         "paragraph": "Motivated by the threat of punishment; may be highly responsive to emotional punishment such as guilt, rejection and loss of recognition.  Also, can be motivated by the reward of approval and appreciation for his accomplishments.  Willing to modify his behavior to avoid negative consequences or to gain approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -17059,16 +17059,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him; may never feel secure in their acceptance.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -17125,16 +17125,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -17191,16 +17191,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.   GOOD THINKER; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Tends to be disciplined and organized; careful in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
@@ -17257,16 +17257,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Never convinced that people sincerely like and accept him, despite their assurances; may never feel completely secure in any relationship.  Concerned about appearing incompetent and being criticized for his mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.   GOOD THINKER; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Tends to be disciplined and organized; careful in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
@@ -17323,16 +17323,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His focus on reason may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. GOOD THINKER; CREATIVE ABILITIES.",
@@ -17389,16 +17389,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -17455,16 +17455,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  APT TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -17521,16 +17521,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that he is accepted by friends and family.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -17587,16 +17587,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -17653,16 +17653,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -17719,16 +17719,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, he quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -17785,16 +17785,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, he quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -17851,16 +17851,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; usually does not fear rejection.  Prefers to receive approval from people but may demonstrate an ability to feel secure even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
         "paragraph": "2.  Apt to be stable; cheerful; rarely agitated by people or situations. 3.  Loving; emotionally expressive. 4.  Compassionate; diplomatic; develops good communication skills. 5.  Humorous; ability to see the lighter side of life. 6.  Dependable; practical; faithful to relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
@@ -17913,16 +17913,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their efforts; unaware that people seek his approval.  Usually unaware that some of his independent behaviors could lead to difficulties in his close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty sharing responsibility. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP APTITUDE.",
@@ -17975,16 +17975,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their efforts; unaware that people seek his approval.  Usually unaware that some of his independent behaviors could lead to difficulties in his close interpersonal relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty sharing responsibility. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP APTITUDE.",
@@ -18037,16 +18037,16 @@ export const resultsC = [
         "paragraph": "Usually self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STEADY; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -18099,16 +18099,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may communicate rejection to his loved ones, when in reality he is very accepting of people.  Loving and faithful in secure relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -18161,16 +18161,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; sensitive to indications that loved ones disapprove of him.  Directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him.  His indirect manner may communicate rejection to his loved ones, when in reality he is very accepting of people. Loving and faithful in established relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -18223,16 +18223,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Generally confident in his close relationships.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -18285,16 +18285,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes.  Depends on his few close relationships to meet all his acceptance needs."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -18347,16 +18347,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes.  Depends on his few close relationships to meet all his acceptance needs.  However, despite the expressed love and assurances of others, he may never feel completely loved and accepted by anyone."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
         "paragraph": "2.  Indecisive; fears making mistakes. 3.  Introspective; self-centered and self-critical. 4.  Critical; high expectations of people; impossible to please. 5.  Sensitivity to hurt and rejection. 6.  Introverted; tends to be a loner; suspicious of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -18409,16 +18409,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His focus on reason may be perceived as rejection by some people, although this youth is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -18471,16 +18471,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others.  Does not deliberately reject loved ones, but his lack of involvement can be perceived by them as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  APT TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -18533,16 +18533,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  CALM AND STEADY; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -18595,16 +18595,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Tends to fear rejection by those close to him.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -18657,16 +18657,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His intellectual leaning may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -18719,16 +18719,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Strong tendency to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -18781,16 +18781,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from his close relationships.  If his needs are frustrated, he usually tries harder to win approval; if rejected, he quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -18839,16 +18839,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  May feel rejected without daily assurances of love from his close relationships.  If his needs are frustrated, he usually tries harder to win approval; if rejected, he quickly forms new relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -18901,16 +18901,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances, may express fear of rejection.  Usually does not fear rejection; confident in close relationships.  Prefers to receive approval from people, but often finds it possible to retain self- image and respect even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -18967,16 +18967,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that peers seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -19033,16 +19033,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments.  Can be rejecting of people who oppose his plans.  May not easily compliment others or recognize their work; unaware that people seek his approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; INSENSITIVITY TO PEOPLE'S FEELINGS.",
         "paragraph": "2.  Self-sufficient; difficulty delegating to others. 3.  Impetuous; may assume more responsibilities than he can realistically handle. 4.  Domineering; can be manipulative. 5.  Anger; hostility; sarcasm; inability to forgive. 6.  Workaholic tendencies; susceptible to burnout."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  INDEPENDENT; STRONG LEADERSHIP POTENTIAL.",
@@ -19099,16 +19099,16 @@ export const resultsC = [
         "paragraph": "Tends to be self-confident and self-sufficient.  Shows little concern about rejection or acceptance by others; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -19161,16 +19161,16 @@ export const resultsC = [
         "paragraph": "Motivated by the threat of punishment; may be highly responsive to emotional punishment such as guilt, rejection and loss of recognition.  Also, can be motivated by the reward of approval and appreciation for his accomplishments.  Willing to modify his behavior to avoid negative consequences or to gain approval."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2. Reluctance to initiate friendships; isolation. 3. Dependent/independent conflict. 4. Non-assertive; reluctance to refuse requests from others. 5. Indirect behavior; can appear manipulative or controlling. 6. Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -19227,16 +19227,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance.  Needs frequent reassurances of love and affection from those close to him; may never feel secure in their acceptance.  His indirect manner may appear rejecting to others, when in reality he is very accepting of people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Reluctance to initiate friendships; isolation. 3.  Dependent/independent conflict. 4.  Non-assertive; reluctance to refuse requests from others. 5.  Indirect behavior; can appear manipulative or controlling. 6.  Internalized anger; anxiety; depression."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; RESPONSIVE TO PEOPLE.",
@@ -19293,16 +19293,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor.  Accepting of people without attempting to change them.  Rarely rejects others, but they may interpret his lack of involvement as rejection."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -19359,16 +19359,16 @@ export const resultsC = [
         "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Concerned about appearing incompetent and being criticized for his mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.   GOOD THINKER; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Tends to be disciplined and organized; careful in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
@@ -19425,16 +19425,16 @@ export const resultsC = [
         "paragraph": "Compulsive fear of rejection; defensive; avoids people and situations that cause him to feel rejected.  Never convinced that people sincerely like and accept him, despite their assurances; may never feel completely secure in any relationship.  Concerned about appearing incompetent and being criticized for his mistakes."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.   GOOD THINKER; CREATIVE ABILITIES.",
         "paragraph": "2.  Analytical; detail-oriented; perfectionistic. 3.  Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines. 4.  Tends to be disciplined and organized; careful in communications. 5.  Faithful in relationships; committed and dependable. 6.  Sensitive and compassionate toward people."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  MOODY; TENDENCY TO BE DEPRESSED; PESSIMISTIC.",
@@ -19491,16 +19491,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns about rejection; may defend against rejection by maintaining distance in most relationships.  Usually adheres to rules and policies as a defense against making mistakes and being criticized.  His focus on reason may be perceived as rejection by some people; is usually accepting of others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1. SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2. Indecisive; fears making mistakes; procrastination. 3. Stubborn; resistant to change. 4. Anger; sarcastic humor as a defense. 5. Pessimism; critical of self and others. 6. Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. GOOD THINKER; CREATIVE ABILITIES.",
@@ -19557,16 +19557,16 @@ export const resultsC = [
         "paragraph": "Usually does not fear rejection or need acceptance by others.  Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SLOW-PACED; LACK OF MOTIVATION; RARELY DOES MORE THAN IS EXPECTED.",
         "paragraph": "2.  Procrastination. 3.  Self-centered; self-protective; avoids involvement whenever possible. 4.  Stubborn; resistant to change. 5.  Indecisive; avoids situations that require action. 6.  Sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  TENDS TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -19623,16 +19623,16 @@ export const resultsC = [
         "paragraph": "Self-confident.  Does not fear rejection by others or need their acceptance; does not take rejection personally."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  UNEMOTIONAL; TASK-ORIENTED RATHER THAN PEOPLE-ORIENTED.",
         "paragraph": "2.  Stubborn; resistant to change. 3.  Self-protective; self-centered; avoids involvement. 4.  Anger; hostility; sarcastic humor. 5.  Procrastination. 6.  Low energy reserve."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  APT TO BE CALM AND STABLE; CHEERFUL; RARELY AGITATED BY PEOPLE OR SITUATIONS.",
@@ -19689,16 +19689,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  Needs frequent assurances that he is accepted by friends and family.  Accepting of people; rarely rejects others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LOW SELF-ESTEEM; INSECURITIES; FEAR OF REJECTION.",
         "paragraph": "2.  Non-assertive; indirect behavior; procrastination. 3.  Lack of motivation; low energy reserve. 4.  Self-protective; avoids involvement in life. 5.  Stubborn; resistant to change. 6.  Anger; sarcastic humor as a defense."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  RELATIONSHIP-ORIENTED; SOCIABLE; RESPONSIVE TO PEOPLE.",
@@ -19755,16 +19755,16 @@ export const resultsC = [
         "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships.  His logical manner may be perceived as rejection by some people.  May defend against hostile or uncooperative people by using sarcasm or humor."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  SELF-CENTERED; SELF-PROTECTIVE; AVOIDS INVOLVEMENT.",
         "paragraph": "2.  Indecisive; fears making mistakes; procrastination. 3.  Stubborn; resistant to change. 4.  Anger; sarcastic humor as a defense. 5.  Pessimism; critical of self and others. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  GOOD THINKER; CREATIVE ABILITIES.",
@@ -19821,16 +19821,16 @@ export const resultsC = [
         "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval.  If rejected, he usually recovers quickly and tries harder to gain approval.  Good ability to make people feel accepted; rarely rejecting of them."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
         "paragraph": "2.  Low energy reserve; avoids involvement. 3.  Procrastination; can be undisciplined. 4.  Indecisive; avoids situations that require action. 5.  Sarcastic humor as a defense. 6.  Low self-esteem."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
@@ -19887,16 +19887,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, he quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -19953,16 +19953,16 @@ export const resultsC = [
         "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval.  Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance.  If rejected, he quickly forms new friendships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  LACK OF DISCIPLINE; DISORGANIZED; SHORT ATTENTION SPAN.",
         "paragraph": "2.  Emotionally volatile; mood swings. 3.  Impractical; inability to focus energies productively. 4.  Egotistical; needs to be the center of attention; use of negative behaviors to gain attention. 5.  Conflicting needs for dependence/independence. 6.  Indirect behavior; can be manipulative and controlling."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTED; OUTGOING; PEOPLE-ORIENTED.",
@@ -20019,16 +20019,16 @@ export const resultsC = [
         "paragraph": "Under certain circumstances may express some fear of rejection; usually does not fear rejection.  Prefers to receive approval from people but may demonstrate an ability to feel secure even when rejected.  Accepts people without attempting to change them.  Strong need to make people feel accepted; usually does not reject others."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of PROBABLE strengths:"
+        "headline": "SUMMARY OF PROBABLE STRENGTHS",
+        "paragraph": ""
       },
       {
         "headline": "1.  OUTGOING; PEOPLE-ORIENTED; WARM AND FRIENDLY.",
         "paragraph": "2.  Apt to be stable; cheerful; rarely agitated by people or situations. 3.  Loving; emotionally expressive. 4.  Compassionate; diplomatic; develops good communication skills. 5.  Humorous; ability to see the lighter side of life. 6.  Dependable; practical; faithful to relationships."
       },
       {
-        "headline": "",
-        "paragraph": "Summary of POTENTIAL weaknesses:"
+        "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
+        "paragraph": ""
       },
       {
         "headline": "1.  STUBBORN; RESISTANT TO CHANGE.",
@@ -27037,16 +27037,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTES DOTES DE MANDO.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -27103,16 +27103,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTES DOTES DE MANDO.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -27169,16 +27169,16 @@ export const resultsC = [
         "paragraph": "Generalmente seguro de sí mismo y auto-suficiente. Demuestra poca preocupación por el rechazo o la aceptación de los demás; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; RARAS VECES SE MOLESTA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buenos dotes de mando. 4. Fuerte voluntad; determinado; no vacila bajo presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; habilidad de ver el lado positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -27235,16 +27235,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta puede parecerle a los demás como un rechazo, cuando en realidad acepta a la gente de buena gana."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO HACIA LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -27301,16 +27301,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta puede parecerle a los demás como un rechazo, cuando en realidad acepta a la gente de buena gana."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO HACIA LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -27367,16 +27367,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo al rechazo; puede defenderse de este miedo por medio de su postura pasiva y el humor sarcástico. Acepta a la gente sin tratar de cambiarla. Raras veces rechaza a la gente, pero la gente puede interpretar su falta de envolvimiento como el rechazo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Cariñoso; moderado y amable; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -27433,16 +27433,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere verse incompetente, esto le preocupa. Saca amor propio de la certeza y la aplicación pragmática de su trabajo; puede ponerse defensivo si le critican o si le corrigen."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Disciplinado y organizado; preciso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -27499,16 +27499,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere verse incompetente, esto le preocupa. Saca amor propio de la certeza y la aplicación pragmática de su trabajo; puede ponerse defensivo si le critican o si le corrigen."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Disciplinado y organizado; preciso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -27565,16 +27565,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo; puede defenderse en contra del rechazo al mantener la distancia en la mayoría de las relaciones. Usualmente obedece las reglas y las políticas como una defensa para no hacer errores y no ser criticado. Su manera lógica puede parecerle un  rechazo a alguna gente; generalmente acepta a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en la relaciones. 4. Acercamiento práctico, organizado y eficaz a las tareas. 5. Humorístico; habilidad de ver el lado positivo de la vida. 6. Tranquilo y estable; raras veces se molesta por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA; SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO.",
@@ -27627,16 +27627,16 @@ export const resultsC = [
         "paragraph": "Usualmente no teme el rechazo y no necesita la aceptación de los demás. No ve el rechazo como algo personal. Buena habilidad de hacerle a la gente sentirse aceptada; raras veces usa el rechazo contra los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; compasivo y amable con la gente. 3. Objetivo; diplomático; pacificador natural en los conflictos. 4. Fiable y consistente; fiel a la gente y las responsibilidades. 5. Humorísticos; tiene la habilidad de ver el lado más positivo de la vida. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. PASO LENTO; FALTA DE MOTIVACIÓN; RARAS VECES HACE MÁS DE LO QUE SE ESPERA.DE ÉL",
@@ -27693,16 +27693,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buenos dotes de mando. 4. Fuerte voluntad; determinado; no vacila bajo la presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; la habilidad de ver el lado más positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. POCO EMOTIVO; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -27755,16 +27755,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Necesita que sus amigos y compañeros de trabajo le aseguren frecuentemente en términos de su aceptación. Acepta  a la gente de buena gana; muy raras veces la rechaza."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso; cariñoso; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -27821,16 +27821,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo de los demás; puede defenderse del rechazo al mantener una distancia en la mayoría de sus relaciones. Su manera lógica puede ser percibida como el rechazo por alguna gente. Puede defenderse contra la gente hostil o la gente que no coopera al usar el sarcasmo o el humor."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en las relaciones. 4. Práctico; acercamiento organizado y eficaz a las tareas. 5. Humorísticos; la habilidad de ver el lado más positivo de la vida. 6. Tranquilo y estable; raras veces se agita por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA, SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO CUANDO POSIBLE.",
@@ -27887,16 +27887,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Si lo rechazan, generalmente se recupera rápido y trata de ganar más aprobación. Buena habilidad de hacer que la gente se sienta aceptada; los rechaza en raras ocasiones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -27949,16 +27949,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Se mantiene independiente y productivo cuando sus esfuerzos producen aprobación y apreciación de la gente. El rechazo o la crítica pueden iniciar su comportamiento dependiente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente 5. Compasivo; moderado y amable. 6. Afectuoso; emocionalmente expresivo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -28015,16 +28015,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Se queda independiente y productivo cuando sus esfuerzos producen aprobación y apreciación de la gente. El rechazo o la crítica puede iniciar su comportamiento dependiente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente. 5. Compasivo; moderado y amable. 6. Afectuoso; emocionalmente expresivo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -28081,16 +28081,16 @@ export const resultsC = [
         "paragraph": "Bajo ciertas circunstancias, puede expresar algún miedo al rechazo; puede experimentar dificultades con tomar una posición que va en contra de la opinión popular. Generalmente no tiene miedo al rechazo. Prefiere recibir la aprobación de la gente; se queda estable aún cuando lo rechazan. Acepta a la gente sin tratar de cambiarla. Siente una fuerte necesidad de hacerle a la gente sentirse aceptada; generalmente no rechaza a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -28143,16 +28143,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación. Generalmente no se da cuenta de que algunos de sus comportamientos independientes pueden causar dificultades en las relaciones interpersonales."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTES HABILIDADES DE MANDAR.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -28205,16 +28205,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación. Generalmente no se da cuenta de que algunos de sus comportamientos independientes pueden causar dificultades en sus relaciones interpersonales."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTES HABILIDADES DE MANDAR.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -28267,16 +28267,16 @@ export const resultsC = [
         "paragraph": "Generalmente seguro de sí mismo y auto-suficiente. Demuestra poca preocupación por el rechazo o la aceptación de los demás; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; RARAS VECES SE MOLESTA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buenas habilidades de mandar. 4. Fuerte voluntad; determinado; no vacila bajo presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; habilidad de ver el lado positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -28329,16 +28329,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta les puede comunicar el rechazo a los seres queridos, cuando en realidad acepta a la gente de buena gana. Cariñoso y fiel en las relaciones seguras."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO HACIA LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -28391,16 +28391,16 @@ export const resultsC = [
         "paragraph": "Miedo compulsivo del rechazo; sensible a la indicaciones que los seres queridos no concuerdan con él/ella. Dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta les puede comunicar el rechazo a los seres queridos, cuando en realidad acepta a la gente de buena gana. Cariñoso y fiel en las relaciones establecidas."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO HACIA LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -28453,16 +28453,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo al rechazo; puede defenderse de este miedo por medio de su postura pasiva y el humor sarcástico. Generalmente tiene confianza en sus relaciones íntimas. Acepta a la gente sin tratar de cambiarla. Raras veces rechaza a la gente, pero la gente puede interpretar su falta de envolvimiento como el rechazo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Cariñoso; moderado y amable; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -28519,16 +28519,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; defensivo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere parecer incompetente ni ser criticado por sus errores; esto le causa preocupación. Depende de sus pocas relaciones íntimas para cumplir con todas sus necesidades de aceptación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Disciplinado y organizado; preciso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -28581,16 +28581,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; defensivo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere parecer incompetente ni ser criticado por sus errores; esto le causa preocupación. Depende de sus pocas relaciones íntimas para cumplir con todas sus necesidades de aceptación. Sin embargo, a pesar de que le aseguren y le expresen cariño, puede nunca sentirse completamente amado o aceptado por nadie."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Disciplinado y organizado; preciso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -28643,16 +28643,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo; puede defenderse en contra del rechazo al mantener la distancia en la mayoría de las relaciones. Usualmente obedece las reglas y las políticas como una defensa para no hacer errores y no ser criticado. Su manera lógica puede parecerle un  rechazo a alguna gente; generalmente acepta a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en la relaciones. 4. Acercamiento práctico, organizado y eficaz a las tareas. 5. Humorístico; habilidad de ver el lado positivo de la vida. 6. Tranquilo y estable; raras veces se molesta por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA; SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO.",
@@ -28705,16 +28705,16 @@ export const resultsC = [
         "paragraph": "Usualmente no teme el rechazo y no necesita la aceptación de los demás. No ve el rechazo como algo personal. Buena habilidad de hacerle a la gente sentirse aceptada; raras veces usa el rechazo contra los demás. No rechaza a los seres queridos conscientemente, pero su falta de envolvimiento puede ser percibida como un rechazo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; compasivo y amable con la gente. 3. Objetivo; diplomático; pacificador natural en los conflictos. 4. Fiable y consistente; fiel a la gente y las responsibilidades. 5. Humorísticos; tiene la habilidad de ver el lado más positivo de la vida. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. PASO LENTO; FALTA DE MOTIVACIÓN; RARAS VECES HACE MÁS DE LO QUE SE ESPERA.DE ÉL",
@@ -28767,16 +28767,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buenas habilidades de mandar. 4. Fuerte voluntad; determinado; no vacila bajo la presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; la habilidad de ver el lado más positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. POCO EMOTIVO; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -28829,16 +28829,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Tiende a tener miedo al rechazo de la gente cerca de él/ella. Acepta  a la gente de buena gana; muy raras veces la rechaza."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso; cariñoso; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -28891,16 +28891,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo de los demás; puede defenderse del rechazo al mantener una distancia en la mayoría de sus relaciones. Su manera lógica puede ser percibida como el rechazo por alguna gente. Puede defenderse contra la gente hostil o la gente que no coopera al usar el sarcasmo o el humor."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en las relaciones. 4. Práctico; acercamiento organizado y eficaz a las tareas. 5. Humorísticos; la habilidad de ver el lado más positivo de la vida. 6. Tranquilo y estable; raras veces se agita por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA, SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO CUANDO POSIBLE.",
@@ -28953,16 +28953,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Si lo rechazan, generalmente se recupera rápido y trata de ganar más aprobación. Buena habilidad de hacer que la gente se sienta aceptada; los rechaza en raras ocasiones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -29015,16 +29015,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Puede sentirse rechazado si no le aseguran diariamente de su amor en las relaciones íntimas. Si se frustran sus necesidades, generalmente trata con más intensidad de ganar aprobación; si lo rechazan, forma nuevas amistades rápidamente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente. 5. Compasivo; moderado y amable. 6. Afectuoso; emocionalmente expresivo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -29077,16 +29077,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Puede sentirse rechazado si no le aseguran diariamente de su amor en las relaciones íntimas. Si se frustran sus necesidades, generalmente trata con más intensidad de ganar su aprobación; si lo rechazan, forma nuevas amistades rápidamente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente 5. Compasivo; moderado y amable. 6. Afectuoso; emocionalmente expresivo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -29139,16 +29139,16 @@ export const resultsC = [
         "paragraph": "Bajo ciertas circunstancias, puede expresar algún miedo al rechazo. Generalmente no tiene miedo al rechazo; tiene confianza en las relaciones íntimas. Prefiere recibir la aprobación de la gente; se queda estable aún cuando lo rechazan. Acepta a la gente sin tratar de cambiarla. Siente una fuerte necesidad de hacerle a la gente sentirse aceptada; generalmente no rechaza a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -29205,16 +29205,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTES HABILIDADES DE MANDAR.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -29271,16 +29271,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTES HABILIDADES DE MANDAR.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -29337,16 +29337,16 @@ export const resultsC = [
         "paragraph": "Generalmente seguro de sí mismo y auto-suficiente. Demuestra poca preocupación por el rechazo o la aceptación de los demás; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; RARAS VECES SE MOLESTA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buenas habilidades de mandar. 4. Fuerte voluntad; determinado; no vacila bajo presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; habilidad de ver el lado positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -29403,16 +29403,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta puede parecerle a los demás como un rechazo, cuando en realidad acepta a la gente de buena gana."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y los problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -29469,16 +29469,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto; puede nunca sentirse seguro de su aceptación. Su manera indirecta puede parecerle a los demás como un rechazo, cuando en realidad acepta a la gente de buena gana."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO HACIA LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -29535,16 +29535,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo al rechazo; puede defenderse de este miedo por medio de su postura pasiva y el humor sarcástico. Acepta a la gente sin tratar de cambiarla. Raras veces rechaza a la gente, pero la gente puede interpretar su falta de envolvimiento como el rechazo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Cariñoso; moderado y amable; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -29601,16 +29601,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; defensivo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere parecer incompetente ni ser criticado por sus errores; esto le causa preocupación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Disciplinado y organizado; preciso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -29667,16 +29667,16 @@ export const resultsC = [
         "paragraph": "Un miedo compulsivo al rechazo; defensivo; evita a la gente y las situaciones que le hacen sentirse rechazado. Nunca se convence de que la gente lo acepte completamente, ni que a la gente verdaderamente le guste, a pesar de que lo haya asegurado de esto; puede nunca sentirse completamente seguro en ninguna relación. No quiere parecer incompetente ni ser criticado por sus errores; esto le causa preocupación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Disciplinado y organizado; preciso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -29733,16 +29733,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo; puede defenderse en contra del rechazo al mantener la distancia en la mayoría de las relaciones. Usualmente obedece las reglas y las políticas como una defensa para no hacer errores y no ser criticado. Su manera lógica puede parecerle un  rechazo a alguna gente; generalmente acepta a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en la relaciones. 4. Acercamiento práctico, organizado y eficaz a las tareas. 5. Humorístico; habilidad de ver el lado positivo de la vida. 6. Tranquilo y estable; raras veces se molesta por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA; SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO.",
@@ -29799,16 +29799,16 @@ export const resultsC = [
         "paragraph": "Usualmente no teme el rechazo y no necesita la aceptación de los demás. No ve el rechazo como algo personal. Buena habilidad de hacerle a la gente sentirse aceptada; raras veces usa el rechazo contra los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; compasivo y amable con la gente. 3. Objetivo; diplomático; pacificador natural en los conflictos. 4. Fiable y consistente; fiel a la gente y las responsibilidades. 5. Humorísticos; tiene la habilidad de ver el lado más positivo de la vida. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. PASO LENTO; FALTA DE MOTIVACIÓN; RARAS VECES HACE MÁS DE LO QUE SE ESPERA.DE ÉL",
@@ -29865,16 +29865,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buenas habilidades de mandar. 4. Fuerte voluntad; determinado; no vacila bajo la presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; la habilidad de ver el lado más positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. POCO EMOTIVO; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -29931,16 +29931,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Necesita que sus amigos y compañeros de trabajo le aseguren frecuentemente en términos de su aceptación. Acepta  a la gente de buena gana; muy raras veces la rechaza."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso; cariñoso; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -29997,16 +29997,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo de los demás; puede defenderse del rechazo al mantener una distancia en la mayoría de sus relaciones. Su manera lógica puede ser percibida como el rechazo por alguna gente. Puede defenderse contra la gente hostil o la gente que no coopera al usar el sarcasmo o el humor."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en las relaciones. 4. Práctico; acercamiento organizado y eficaz a las tareas. 5. Humorísticos; la habilidad de ver el lado más positivo de la vida. 6. Tranquilo y estable; raras veces se agita por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA, SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO CUANDO POSIBLE.",
@@ -30063,16 +30063,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Si lo rechazan, generalmente se recupera rápido y trata de ganar más aprobación. Buena habilidad de hacer que la gente se sienta aceptada; los rechaza en raras ocasiones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -30129,16 +30129,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Si lo rechazan, forma nuevas amistades rápidamente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente 5. Compasivo; moderado y amable. 6. Afectuoso; emocionalmente expresivo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -30195,16 +30195,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Si lo rechazan, forma nuevas amistades rápidamente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente. 5. Compasivo; moderado y amable. 6. Afectuoso; expresivo emocionalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -30261,16 +30261,16 @@ export const resultsC = [
         "paragraph": "Bajo ciertas circunstancias, puede expresar algún miedo al rechazo; generalmente no tiene miedo al rechazo. Prefiere recibir la aprobación de la gente; se queda estable aún cuando lo rechazan. Acepta a la gente sin tratar de cambiarla. Siente una fuerte necesidad de hacerle a la gente sentirse aceptada; generalmente no rechaza a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -30327,16 +30327,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTE POTENCIAL DE SER LÍDER.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; es probable que sea organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -30393,16 +30393,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTE POTENCIAL DE SER LÍDER.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; es probable que sea organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -30459,16 +30459,16 @@ export const resultsC = [
         "paragraph": "Generalmente seguro de sí mismo y auto-suficiente. Demuestra poca preocupación por el rechazo o la aceptación de los demás; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TIENDE A SER TRANQUILO Y ESTABLE; RARAS VECES SE MOLESTA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buen potencial de ser líder. 4. Fuerte voluntad; determinado; no vacila bajo presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; habilidad de ver el lado positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -30525,16 +30525,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta puede parecerle a los demás como un rechazo, cuando en realidad acepta a la gente de buena gana."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO HACIA LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -30591,16 +30591,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta puede parecerle a los demás como un rechazo, cuando en realidad acepta a la gente de buena gana."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO HACIA LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -30657,16 +30657,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo al rechazo; puede defenderse de este miedo por medio de su postura pasiva y el humor sarcástico. Acepta a la gente sin tratar de cambiarla. Raras veces rechaza a la gente, pero la gente puede interpretar su falta de envolvimiento como el rechazo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Cariñoso; moderado y amable; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -30723,16 +30723,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere verse incompetente, esto le preocupa. Saca amor propio de la certeza y la aplicación pragmática de su trabajo; puede ponerse defensivo si le critican o si le corrigen."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BUEN PENSADOR; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Tiende a ser disciplinado y organizado; cuidadoso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -30789,16 +30789,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere verse incompetente, esto le preocupa. Saca amor propio de la certeza y la aplicación pragmática de su trabajo; puede ponerse defensivo si le critican o si le corrigen."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BUEN PENSADOR; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Tiende a ser disciplinado y organizado; cuidadoso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -30855,16 +30855,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo; puede defenderse en contra del rechazo al mantener la distancia en la mayoría de las relaciones. Usualmente obedece las reglas y las políticas como una defensa para no hacer errores y no ser criticado. Su enfoque en la razón puede parecerle un  rechazo a alguna gente; generalmente acepta a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BUEN PENSADOR; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en la relaciones. 4. Acercamiento práctico, es probable que tenga un acercamiento organizado y eficaz a las tareas. 5. Humorístico; habilidad de ver el lado positivo de la vida. 6. Tiende a ser tranquilo y estable; raras veces se molesta por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA; SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO.",
@@ -30921,16 +30921,16 @@ export const resultsC = [
         "paragraph": "Usualmente no teme el rechazo y no necesita la aceptación de los demás. No ve el rechazo como algo personal. Buena habilidad de hacerle a la gente sentirse aceptada; raras veces usa el rechazo contra los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ES PROBABLE QUE SEA TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; compasivo y amable con la gente. 3. Objetivo; diplomático; pacificador natural en los conflictos. 4. Fiable y consistente; fiel a la gente y las responsibilidades. 5. Humorísticos; tiene la habilidad de ver el lado más positivo de la vida. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. PASO LENTO; FALTA DE MOTIVACIÓN; RARAS VECES HACE MÁS DE LO QUE SE ESPERA.DE ÉL",
@@ -30987,16 +30987,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TIENDE A SER TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buen potencial de ser líder. 4. Fuerte voluntad; determinado; no vacila bajo la presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; la habilidad de ver el lado más positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. POCO EMOTIVO; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -31053,16 +31053,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Necesita que sus amigos y su familia le aseguren frecuentemente en términos de su aceptación. Acepta  a la gente de buena gana; muy raras veces la rechaza."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso; cariñoso; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -31119,16 +31119,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo de los demás; puede defenderse del rechazo al mantener una distancia en la mayoría de sus relaciones. Su enfoque en la razón puede ser percibido como el rechazo por alguna gente. Puede defenderse contra la gente hostil o la gente que no coopera al usar el sarcasmo o el humor."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BUEN PENSADOR; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en las relaciones. 4. Práctico; acercamiento organizado y eficaz a las tareas. 5. Humorísticos; la habilidad de ver el lado más positivo de la vida. 6. Tiende a ser tranquilo y estable; raras veces se agita por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA, SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO CUANDO POSIBLE.",
@@ -31185,16 +31185,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Si lo rechazan, generalmente se recupera rápido y trata de ganar más aprobación. Buena habilidad de hacer que la gente se sienta aceptada; los rechaza en raras ocasiones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Es probable que sea estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; desarrolla buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -31251,16 +31251,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Se mantiene independiente y productivo cuando sus esfuerzos producen aprobación y apreciación de la gente. El rechazo o la crítica pueden iniciar su comportamiento dependiente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, desarrolla excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente. 5. Compasivo; moderado y amable. 6. Afectuoso; emocionalmente expresivo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -31317,16 +31317,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Se mantiene independiente y productivo cuando sus esfuerzos producen aprobación y apreciación de la gente. El rechazo o la crítica pueden iniciar su comportamiento dependiente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, desarrolla excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente. 5. Compasivo; moderado y amable. 6. Afectuoso; emocionalmente expresivo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -31383,16 +31383,16 @@ export const resultsC = [
         "paragraph": "Bajo ciertas circunstancias, puede expresar algún miedo al rechazo; puede experimentar dificultades con tomar una posición que va en contra de la opinión popular. Generalmente no tiene miedo al rechazo. Prefiere recibir la aprobación de la gente; puede demostrar una habilidad de sentirse seguro, aún cuando lo rechazan. Acepta a la gente sin tratar de cambiarla. Siente una fuerte necesidad de hacerle a la gente sentirse aceptada; generalmente no rechaza a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Es probable que sea estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; desarrolla buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -31445,16 +31445,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca sus esfuerzos; no se da cuenta de que la gente busca su aprobación. Generalmente no se da cuenta de que algunos de sus comportamientos independientes pueden causar dificultades en las relaciones interpersonales."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTE POTENCIAL DE SER LÍDER.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; adquiere fuertes habilidades de organización. 5. Decidido; llega a ser juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -31507,16 +31507,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca sus esfuerzos; no se da cuenta de que la gente busca su aprobación. Generalmente no se da cuenta de que algunos de sus comportamientos independientes pueden causar dificultades en las relaciones interpersonales."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTE POTENCIAL DE SER LÍDER.",
         "paragraph": "2. Fuerte voluntad; determinado; no vacila bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; adquiere fuertes habilidades de organización. 5. Decidido; llega a ser juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -31569,16 +31569,16 @@ export const resultsC = [
         "paragraph": "Generalmente seguro de sí mismo y auto-suficiente. Demuestra poca preocupación por el rechazo o la aceptación de los demás; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; RARAS VECES SE MOLESTA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buen potencial de ser líder. 4. Fuerte voluntad; determinado; no vacila bajo presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; habilidad de ver el lado positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -31631,16 +31631,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta les puede comunicar el rechazo a los seres queridos, cuando en realidad acepta a la gente de buena gana. Cariñoso y fiel en las relaciones seguras."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO HACIA LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -31693,16 +31693,16 @@ export const resultsC = [
         "paragraph": "Miedo compulsivo del rechazo; sensible a la indicaciones que los seres queridos no concuerdan con él/ella. Dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta les puede comunicar el rechazo a los seres queridos, cuando en realidad acepta a la gente de buena gana. Cariñoso y fiel en las relaciones establecidas."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO HACIA LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -31755,16 +31755,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo al rechazo; puede defenderse de este miedo por medio de su postura pasiva y el humor sarcástico. Generalmente tiene confianza en sus relaciones íntimas. Acepta a la gente sin tratar de cambiarla. Raras veces rechaza a la gente, pero la gente puede interpretar su falta de envolvimiento como el rechazo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Cariñoso; moderado y amable; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -31817,16 +31817,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; defensivo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere parecer incompetente ni ser criticado por sus errores; esto le causa preocupación. Depende de sus pocas relaciones íntimas para cumplir con todas sus necesidades de aceptación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Disciplinado y organizado; cuidadoso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -31879,16 +31879,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; defensivo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere parecer incompetente ni ser criticado por sus errores; esto le causa preocupación. Depende de sus pocas relaciones íntimas para cumplir con todas sus necesidades de aceptación. Sin embargo, a pesar de que le aseguren y le expresen cariño, puede nunca sentirse completamente amado o aceptado por nadie."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Disciplinado y organizado; preciso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -31941,16 +31941,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo; puede defenderse en contra del rechazo al mantener la distancia en la mayoría de las relaciones. Usualmente obedece las reglas y las políticas como una defensa para no hacer errores y no ser criticado. Su enfoque en la razón puede parecerle un  rechazo a alguna gente, a pesar de que este joven generalmente acepta a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BUEN PENSADOR; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en la relaciones. 4. Acercamiento práctico, organizado y eficaz a las tareas. 5. Humorístico; habilidad de ver el lado positivo de la vida. 6. Tranquilo y estable; raras veces se molesta por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA; SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO.",
@@ -32003,16 +32003,16 @@ export const resultsC = [
         "paragraph": "Usualmente no teme el rechazo y no necesita la aceptación de los demás. No ve el rechazo como algo personal. Buena habilidad de hacerle a la gente sentirse aceptada; raras veces usa el rechazo contra los demás. No rechaza a los seres queridos conscientemente, pero su falta de envolvimiento puede ser percibida como un rechazo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TIENDE A SER TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; compasivo y amable con la gente. 3. Objetivo; diplomático; pacificador natural en los conflictos. 4. Fiable y consistente; fiel a la gente y las responsibilidades. 5. Humorísticos; tiene la habilidad de ver el lado más positivo de la vida. 6. Práctico; tiende a ser organizado y eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. PASO LENTO; FALTA DE MOTIVACIÓN; RARAS VECES HACE MÁS DE LO QUE SE ESPERA.DE ÉL",
@@ -32065,16 +32065,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buen potencial de ser líder. 4. Fuerte voluntad; determinado; no vacila bajo la presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; la habilidad de ver el lado más positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. POCO EMOTIVO; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -32127,16 +32127,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Tiende a tener miedo al rechazo de la gente cerca de él/ella. Acepta  a la gente de buena gana; muy raras veces la rechaza."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso; cariñoso; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -32189,16 +32189,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo de los demás; puede defenderse del rechazo al mantener una distancia en la mayoría de sus relaciones. Su manera lógica puede ser percibida como el rechazo por alguna gente. Puede defenderse contra la gente hostil o la gente que no coopera al usar el sarcasmo o el humor."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TALENTOSO INTELECTUALMENTE; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en las relaciones. 4. Práctico; tiende a tomar un acercamiento organizado y eficaz a las tareas. 5. Humorísticos; la habilidad de ver el lado más positivo de la vida. 6. Tiende a ser tyranquilo y estable; raras veces se agita por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA, SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO CUANDO POSIBLE.",
@@ -32251,16 +32251,16 @@ export const resultsC = [
         "paragraph": "Bajo ciertas circunstancias, puede expresar algún miedo al rechazo. Generalmente no tiene miedo al rechazo; tiene confianza en las relaciones íntimas. Prefiere recibir la aprobación de la gente, pero a menudo puede mantener su auto-imagen y respeto aún cuando lo rechazan. Acepta a la gente sin tratar de cambiarla. Siente una fuerte necesidad de hacerle a la gente sentirse aceptada; generalmente no rechaza a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Tiende a ser estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; desarrolla buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de las situaciones. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -32313,16 +32313,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Puede sentirse rechazado si no le aseguran diariamente de su amor en las relaciones íntimas. Si se frustran sus necesidades, generalmente trata con más intensidad de ganar aprobación; si lo rechazan, forma nuevas amistades rápidamente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, desarrollará excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente. 5. Compasivo; moderado y amable. 6. Afectuoso; emocionalmente expresivo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -32375,16 +32375,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Puede sentirse rechazado si no le aseguran diariamente de su amor en las relaciones íntimas. Si se frustran sus necesidades, generalmente trata con más intensidad de ganar aprobación; si lo rechazan, forma nuevas amistades rápidamente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, desarrollará excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente. 5. Compasivo; moderado y amable. 6. Afectuoso; emocionalmente expresivo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -32437,16 +32437,16 @@ export const resultsC = [
         "paragraph": "Bajo ciertas circunstancias, puede expresar algún miedo al rechazo. Generalmente no tiene miedo al rechazo; tiene confianza en las relaciones íntimas. Prefiere recibir la aprobación de la gente, pero a menudo puede mantener su auto-imagen y respeto aún cuando lo rechazan. Acepta a la gente sin tratar de cambiarla. Siente una fuerte necesidad de hacerle a la gente sentirse aceptada; generalmente no rechaza a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Tiende a ser estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; desarrolla buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de las situaciones. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -32503,16 +32503,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTES HABILIDADES DE MANDAR.",
         "paragraph": "2. Fuerte voluntad; determinado; es probable que no vacile bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; tiende a ser organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -32569,16 +32569,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. INDEPENDIENTE; FUERTES HABILIDADES DE MANDAR.",
         "paragraph": "2. Fuerte voluntad; determinado; es probable que no vacile bajo presión. 3. Visionario; le estimula lo deconocido; se orienta hacia las metas. 4. Práctico; tiende a ser organizado. 5. Decidido; juez intuitivo de la gente y de las situaciones. 6. Disciplinado; altamente productivo; le encanta la actividad."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; INSENSIBLE A LOS SENTIMIENTOS DE LA GENTE.",
@@ -32635,16 +32635,16 @@ export const resultsC = [
         "paragraph": "Tiende a ser seguro de sí mismo y auto-suficiente. Demuestra poca preocupación por el rechazo o la aceptación de los demás; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TIENDE A SER TRANQUILO Y ESTABLE; RARAS VECES SE MOLESTA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buen potencial de mandar. 4. Fuerte voluntad; determinado; no vacila bajo presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; habilidad de ver el lado positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. NO EMOCIONAL; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -32701,16 +32701,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto. Su manera indirecta puede parecerle a los demás como un rechazo, cuando en realidad acepta a la gente de buena gana."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y los problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -32767,16 +32767,16 @@ export const resultsC = [
         "paragraph": "Miedo severo del rechazo; dirige mucho de su comportamiento hacia evitar el rechazo y ganar la aprobación. Necesita que la gente cerca de él/ella le asegure frecuentemente en términos del amor y el afecto; puede nunca sentirse seguro de su aceptación. Su manera indirecta puede parecerle a los demás como un rechazo, cuando en realidad acepta a la gente de buena gana."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES, RESPONDE BIEN A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso con los demás; cariñoso. 3. Compasivo; sensible a las necesidades y problemas de otra gente. 4. Leal y fiel con la familia y con sus amigos. 5. Diligente; trabajador infatigable y fiable. 6. Presta apoyo; dispuesto a ayudar a la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO DEL RECHAZO.",
@@ -32833,16 +32833,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo al rechazo; puede defenderse de este miedo por medio de su postura pasiva y el humor sarcástico. Acepta a la gente sin tratar de cambiarla. Raras veces rechaza a la gente, pero la gente puede interpretar su falta de envolvimiento como el rechazo."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Cariñoso; moderado y amable; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -32899,16 +32899,16 @@ export const resultsC = [
         "paragraph": "Un miedo severo al rechazo; defensivo; evita a la gente y las situaciones que le hacen sentirse rechazado. No quiere parecer incompetente ni ser criticado por sus errores; esto le causa preocupación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BUEN PENSADOR; HABILIDADES CREATIVAS.",
         "paragraph": "1. Analítico; se orienta hacia los detalles; perfeccionista. 2. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 3. Tiende a ser disciplinado y organizado; cuidadoso en las comunicaciones. 4. Fiel en las relaciones; leal y fiable. 5. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -32965,16 +32965,16 @@ export const resultsC = [
         "paragraph": "Un miedo compulsivo al rechazo; defensivo; evita a la gente y las situaciones que le hacen sentirse rechazado. Nunca se convence de que a la gente realmente le guste, ni que la gente lo acepte completamente, a pesar de que lo aseguran; puede nunca sentirse completamente seguro en ninguna relación. No quiere parecer incompetente ni ser criticado por sus errores; esto le causa preocupación."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BUEN PENSADOR; HABILIDADES CREATIVAS.",
         "paragraph": "2. Analítico; se orienta hacia los detalles; perfeccionista. 3. Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite. 4. Tiende a ser disciplinado y organizado; cuidadoso en las comunicaciones. 5. Fiel en las relaciones; leal y fiable. 6. Sensible y compasivo con la gente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. DE HUMOR CAMBIADIZO; TENDENCIA A DEPRIMIRSE; PESIMISTA.",
@@ -33031,16 +33031,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo; puede defenderse en contra del rechazo al mantener la distancia en la mayoría de las relaciones. Usualmente obedece las reglas y las políticas como una defensa para no hacer errores y no ser criticado. Su enfoque en la razón puede parecerle un rechazo a alguna gente; generalmente acepta a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BUEN PENSADOR; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en la relaciones. 4. Tiende a tomar un acercamiento práctico, organizado y eficaz a las tareas. 5. Humorístico; habilidad de ver el lado positivo de la vida. 6. Es probable que sea tranquilo y estable; raras veces se molesta por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA; SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO.",
@@ -33097,16 +33097,16 @@ export const resultsC = [
         "paragraph": "Usualmente no teme el rechazo y no necesita la aceptación de los demás. No ve el rechazo como algo personal. Buena habilidad de hacerle a la gente sentirse aceptada; raras veces usa el rechazo contra los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. TIENDE A SER TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; compasivo y amable con la gente. 3. Objetivo; diplomático; pacificador natural en los conflictos. 4. Fiable y consistente; fiel a la gente y las responsibilidades. 5. Humorísticos; tiene la habilidad de ver el lado más positivo de la vida. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. PASO LENTO; FALTA DE MOTIVACIÓN; RARAS VECES HACE MÁS DE LO QUE SE ESPERA DE ÉL.",
@@ -33159,16 +33159,16 @@ export const resultsC = [
         "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; no toma el rechazo personalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. PROBABLEMENTE TRANQUILO Y ESTABLE; ALEGRE; RARAS VECES SE AGITA POR LA GENTE O LAS SITUACIONES.",
         "paragraph": "2. Sociable; amistoso; fiel a la gente y a las responsabilidades. 3. Independiente; buenas habilidades de mandar. 4. Fuerte voluntad; determinado; no vacila bajo la presión. 5. Lógico; objetivo; práctico; se orienta hacia las metas. 6. Humorístico; la habilidad de ver el lado más positivo de la vida."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. POCO EMOTIVO; SE ORIENTA HACIA LAS TAREAS EN VEZ DE HACIA LA GENTE.",
@@ -33225,16 +33225,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Necesita que sus amigos y la familia le aseguren frecuentemente en términos de su aceptación. Acepta a la gente de buena gana; muy raras veces la rechaza."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. ORIENTADO A LAS RELACIONES; SOCIABLE; RESPONSIVO A LA GENTE.",
         "paragraph": "2. Moderado y bondadoso; cariñoso; presta apoyo. 3. Diligente; trabajador consistente y fiable. 4. Compasivo; leal y fiel en las relaciones. 5. Objetivo; diplomático; pacificador natural. 6. Práctico; organizado; eficaz."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BAJO NIVEL DE AMOR PROPIO; INSEGURIDADES; MIEDO AL RECHAZO.",
@@ -33291,16 +33291,16 @@ export const resultsC = [
         "paragraph": "Algunas preocupaciones internas sobre el rechazo de los demás; puede defenderse del rechazo al mantener una distancia en la mayoría de sus relaciones. Su manera lógica puede ser percibida como el rechazo por alguna gente. Puede defenderse contra la gente hostil o la gente que no coopera al usar el sarcasmo o el humor."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. BUEN PENSADOR; HABILIDADES CREATIVAS.",
         "paragraph": "2. Mente analítica y lógica; perfeccionista. 3. Sensible y compasivo; fiel en las relaciones. 4. Práctico; acercamiento organizado y eficaz a las tareas. 5. Humorísticos; la habilidad de ver el lado más positivo de la vida. 6. Tiende a ser tranquilo y estable; raras veces se agita por la gente o las situaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EGOÍSTA, SE PROTEGE A SÍ MISMO; EVITA EL ENVOLVIMIENTO CUANDO POSIBLE.",
@@ -33357,16 +33357,16 @@ export const resultsC = [
         "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Si lo rechazan, generalmente se recupera rápido y trata de ganar más aprobación. Buena habilidad de hacer que la gente se sienta aceptada; los rechaza en raras ocasiones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",
@@ -33423,16 +33423,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Si lo rechazan, forma nuevas amistades rápidamente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, desarrolla excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente. 5. Compasivo; moderado y amable. 6. Afectuoso; expresivo emocionalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -33489,16 +33489,16 @@ export const resultsC = [
         "paragraph": "Fuerte miedo al rechazo; necesita una interacción social extensiva para cumplir con su necesidad constante de aprobación. No está dispuesto a hacerle daño a la gente por rechazarla; demuestra la aceptación y el amor sin condiciones. Si lo rechazan, forma nuevas amistades rápidamente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE.",
         "paragraph": "2. Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca. 3. Hablador, desarrolla excelentes habilidades de comunicación. 4. Entusiástico; optimista; vive para el presente. 5. Compasivo; moderado y amable. 6. Afectuoso; expresivo emocionalmente."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. FALTA DE DISCIPLINA; DESORGANIZADO; CORTA DURACIÓN DE ATENCIÓN.",
@@ -33555,16 +33555,16 @@ export const resultsC = [
         "paragraph": "Bajo ciertas circunstancias, puede expresar algún miedo al rechazo; generalmente no tiene miedo al rechazo. Prefiere recibir la aprobación de la gente; pero puede demostrar una habilidad de quedarse estable aún cuando lo rechazan. Acepta a la gente sin tratar de cambiarla. Siente una fuerte necesidad de hacerle a la gente sentirse aceptada; generalmente no rechaza a los demás."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de los puntos fuertes PROBABLES:"
+        "headline": "RESUMEN DE LOS PUNTOS FUERTES PROBABLES",
+        "paragraph": ""
       },
       {
         "headline": "1. EXTROVERTIDO; ORIENTADO HACIA LA GENTE; CARIÑOSO Y SOCIABLE.",
         "paragraph": "2. Es probable que sea estable; alegre; se agita pocas veces por las situaciones o por la gente. 3. Cariñoso; emocionalmente expresivo. 4. Compasivo; diplomático; desarrolla buenas habilidades de comunicación. 5. Humorístico; habilidad de ver el lado más positivo de la vida. 6. Fiable; práctico; fiel a las relaciones."
       },
       {
-        "headline": "",
-        "paragraph": "Resumen de las debilidades POSIBLES:"
+        "headline": "RESUMEN DE LAS DEBILIDADES POSIBLES",
+        "paragraph": ""
       },
       {
         "headline": "1. OBSTINADO; RESISTE EL CAMBIO.",

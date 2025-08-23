@@ -22,6 +22,17 @@ function parseHtmlProfile(html) {
       .replace(/\r?\n/g, "")
       .trim()
       .replace(/<(?!br\b)[^>]+>/gi, "");
+    // If paragraph starts with a summary label, move it to headline
+    const summaryMatch = inner.match(
+      /^\s*((Summary of [^:]{1,100}:)|(Resumen de [^:]{1,100}:)|(Resumo de [^:]{1,100}:))/i
+    );
+    if (summaryMatch) {
+      const rawHeadline = summaryMatch[1].replace(/:$/, "");
+      const headline = rawHeadline.toUpperCase();
+      const paragraph = inner.slice(summaryMatch[0].length).trim();
+      result.push({ headline, paragraph });
+      continue;
+    }
     const parts = inner
       .split(/<br\s*\/?\>/i)
       .map((p) => p.trim())
