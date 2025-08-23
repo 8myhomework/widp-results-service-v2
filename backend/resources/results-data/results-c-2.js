@@ -188,7 +188,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -240,7 +241,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -251,7 +253,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -268,7 +271,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -320,7 +324,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -331,7 +336,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -348,7 +354,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -407,7 +414,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -418,7 +426,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -435,7 +444,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -487,7 +497,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -498,7 +509,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -515,7 +527,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -567,7 +580,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -578,7 +592,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -595,7 +610,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -654,7 +670,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -665,7 +682,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -682,7 +700,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP  PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -734,7 +753,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -745,7 +765,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -762,7 +783,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -814,7 +836,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -825,7 +848,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -842,7 +866,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -901,7 +926,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -912,7 +938,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -929,7 +956,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -981,7 +1009,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -992,7 +1021,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -1009,7 +1039,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -1068,7 +1099,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -1079,7 +1111,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -1096,7 +1129,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -1155,7 +1189,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -1166,7 +1201,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -1183,7 +1219,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -1242,7 +1279,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -1253,7 +1291,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -1270,7 +1309,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -1329,7 +1369,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -1340,7 +1381,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -1357,7 +1399,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -1409,7 +1452,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -1420,7 +1464,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -1437,7 +1482,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -1489,7 +1535,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -1500,7 +1547,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -1517,7 +1565,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -1576,7 +1625,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -1587,7 +1637,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -1604,7 +1655,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -1652,7 +1704,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -1663,7 +1716,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -1680,7 +1734,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -1728,7 +1783,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -1739,7 +1795,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -1756,7 +1813,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -1811,7 +1869,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -1822,7 +1881,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -1839,7 +1899,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -1887,7 +1948,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -1898,7 +1960,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -1915,7 +1978,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -1959,7 +2023,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -1970,7 +2035,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -1987,7 +2053,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -2042,7 +2109,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -2053,7 +2121,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -2070,7 +2139,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -2118,7 +2188,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -2129,7 +2200,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -2146,7 +2218,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -2194,7 +2267,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -2205,7 +2279,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -2222,7 +2297,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -2277,7 +2353,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -2288,7 +2365,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -2305,7 +2383,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -2353,7 +2432,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -2364,7 +2444,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -2381,7 +2462,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -2436,7 +2518,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -2447,7 +2530,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -2464,7 +2548,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -2519,7 +2604,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -2530,7 +2616,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -2547,7 +2634,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -2602,7 +2690,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -2613,7 +2702,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -2630,7 +2720,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -2685,7 +2776,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -2696,7 +2788,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -2713,7 +2806,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -2761,7 +2855,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -2772,7 +2867,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -2789,7 +2885,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -2837,7 +2934,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -2848,7 +2946,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted;  freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -2865,7 +2964,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -2920,7 +3020,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -2931,7 +3032,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -2948,7 +3050,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -2996,7 +3099,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -3007,7 +3111,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -3024,7 +3129,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -3076,7 +3182,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -3087,7 +3194,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -3104,7 +3212,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -3163,7 +3272,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -3174,7 +3284,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -3191,7 +3302,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -3243,7 +3355,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -3254,7 +3367,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -3271,7 +3385,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -3323,7 +3438,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -3334,7 +3450,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -3351,7 +3468,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -3410,7 +3528,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -3421,7 +3540,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -3438,7 +3558,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -3490,7 +3611,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -3501,7 +3623,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -3518,7 +3641,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -3566,7 +3690,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -3577,7 +3702,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -3594,7 +3720,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -3653,7 +3780,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -3664,7 +3792,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -3681,7 +3810,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -3733,7 +3863,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.2.  Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
           "Stubborn; resistant to change.",
@@ -3743,7 +3874,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -3760,7 +3892,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -3819,7 +3952,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -3830,7 +3964,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -3847,7 +3982,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -3906,7 +4042,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -3917,7 +4054,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -3934,7 +4072,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -3993,7 +4132,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -4004,7 +4144,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -4021,7 +4162,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -4080,7 +4222,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -4091,7 +4234,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -4108,7 +4252,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -4160,7 +4305,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -4171,7 +4317,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -4188,7 +4335,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -4240,7 +4388,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -4251,7 +4400,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -4268,7 +4418,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -4327,7 +4478,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -4338,7 +4490,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -4355,7 +4508,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -4407,7 +4561,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -4418,7 +4573,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -4435,7 +4591,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -4487,7 +4644,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -4498,7 +4656,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -4515,7 +4674,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -4574,7 +4734,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -4585,7 +4746,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -4602,7 +4764,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -4654,7 +4817,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -4665,7 +4829,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -4682,7 +4847,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -4734,7 +4900,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -4745,7 +4912,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -4762,7 +4930,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -4821,7 +4990,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -4832,7 +5002,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -4849,7 +5020,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP  PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -4901,7 +5073,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -4912,7 +5085,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -4929,7 +5103,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -4981,7 +5156,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -4992,7 +5168,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -5009,7 +5186,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -5068,7 +5246,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -5079,7 +5258,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -5096,7 +5276,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -5148,7 +5329,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -5159,7 +5341,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -5176,7 +5359,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -5235,7 +5419,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -5246,7 +5431,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -5263,7 +5449,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -5322,7 +5509,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -5333,7 +5521,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -5350,7 +5539,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -5409,7 +5599,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -5420,7 +5611,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -5437,7 +5629,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -5496,7 +5689,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -5507,7 +5701,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -5524,7 +5719,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -5576,7 +5772,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -5587,7 +5784,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -5604,7 +5802,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -5656,7 +5855,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -5667,7 +5867,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -5684,7 +5885,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -5743,7 +5945,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -5754,7 +5957,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -5855,7 +6059,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -5907,7 +6112,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -5918,7 +6124,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -5935,7 +6142,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -5987,7 +6195,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -5998,7 +6207,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -6015,7 +6225,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -6074,7 +6285,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -6085,7 +6297,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -6102,7 +6315,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -6154,7 +6368,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -6165,7 +6380,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -6182,7 +6398,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -6234,7 +6451,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -6245,7 +6463,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -6262,7 +6481,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -6321,7 +6541,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -6332,7 +6553,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -6349,7 +6571,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP  PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -6401,7 +6624,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -6412,7 +6636,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -6429,7 +6654,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -6481,7 +6707,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -6492,7 +6719,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -6509,7 +6737,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -6568,7 +6797,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -6579,7 +6809,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -6596,7 +6827,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -6648,7 +6880,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -6659,7 +6892,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -6676,7 +6910,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -6735,7 +6970,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -6746,7 +6982,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -6763,7 +7000,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -6822,7 +7060,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -6833,7 +7072,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -6850,7 +7090,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -6909,7 +7150,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -6920,7 +7162,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -6937,7 +7180,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -6996,7 +7240,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -7007,7 +7252,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -7024,7 +7270,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -7076,7 +7323,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -7087,7 +7335,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -7104,7 +7353,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -7156,7 +7406,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -7167,7 +7418,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -7184,7 +7436,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -7243,7 +7496,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -7254,7 +7508,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -7271,7 +7526,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -7319,7 +7575,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -7330,7 +7587,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -7347,7 +7605,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -7395,7 +7654,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -7406,7 +7666,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -7423,7 +7684,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -7478,7 +7740,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -7489,7 +7752,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -7506,7 +7770,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -7554,7 +7819,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -7565,7 +7831,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -7582,7 +7849,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -7626,7 +7894,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -7637,7 +7906,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -7654,7 +7924,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -7709,7 +7980,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -7720,7 +7992,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -7737,7 +8010,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -7785,7 +8059,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -7796,7 +8071,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -7813,7 +8089,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -7861,7 +8138,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -7872,7 +8150,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -7889,7 +8168,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -7944,7 +8224,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -7955,7 +8236,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -7972,7 +8254,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -8020,7 +8303,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -8031,7 +8315,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -8048,7 +8333,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -8103,7 +8389,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -8114,7 +8401,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -8131,7 +8419,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -8186,7 +8475,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -8197,7 +8487,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -8214,7 +8505,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -8269,7 +8561,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -8280,7 +8573,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -8337,7 +8631,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -8348,7 +8643,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -8365,7 +8661,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -8413,7 +8710,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -8424,7 +8722,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -8441,7 +8740,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -8489,7 +8789,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -8500,7 +8801,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted;  freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -8517,7 +8819,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -8572,7 +8875,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -8583,7 +8887,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -8600,7 +8905,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -8648,7 +8954,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -8659,7 +8966,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -8676,7 +8984,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -8728,7 +9037,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -8739,7 +9049,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -8756,7 +9067,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -8815,7 +9127,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -8826,7 +9139,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -8843,7 +9157,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -8895,7 +9210,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -8906,7 +9222,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -8923,7 +9240,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -8975,7 +9293,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -8986,7 +9305,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -9003,7 +9323,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -9062,7 +9383,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -9073,7 +9395,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -9090,7 +9413,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -9142,7 +9466,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -9153,7 +9478,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -9170,7 +9496,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -9218,7 +9545,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -9229,7 +9557,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -9246,7 +9575,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -9305,7 +9635,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -9316,7 +9647,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -9333,7 +9665,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -9385,7 +9718,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.2.  Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
           "Stubborn; resistant to change.",
@@ -9395,7 +9729,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -9412,7 +9747,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -9471,7 +9807,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -9482,7 +9819,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -9499,7 +9837,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -9558,7 +9897,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -9569,7 +9909,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -9586,7 +9927,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -9645,7 +9987,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -9656,7 +9999,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -9673,7 +10017,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -9732,7 +10077,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -9743,7 +10089,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -9760,7 +10107,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -9812,7 +10160,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -9823,7 +10172,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -9840,7 +10190,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -9892,7 +10243,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -9903,7 +10255,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -9920,7 +10273,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -9979,7 +10333,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -9990,7 +10345,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -10007,7 +10363,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -10055,7 +10412,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -10066,7 +10424,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -10083,7 +10442,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -10131,7 +10491,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -10142,7 +10503,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -10159,7 +10521,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -10214,7 +10577,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -10225,7 +10589,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -10242,7 +10607,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -10290,7 +10656,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -10301,7 +10668,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -10318,7 +10686,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -10362,7 +10731,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -10373,7 +10743,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -10390,7 +10761,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -10445,7 +10817,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -10456,7 +10829,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -10473,7 +10847,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -10521,7 +10896,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -10532,7 +10908,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -10549,7 +10926,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical\nGifted",
           "Self-sacrificing",
@@ -10596,7 +10974,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -10607,7 +10986,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -10624,7 +11004,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -10679,7 +11060,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -10690,7 +11072,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -10707,7 +11090,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -10755,7 +11139,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -10766,7 +11151,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -10783,7 +11169,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -10838,7 +11225,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -10849,7 +11237,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -10866,7 +11255,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -10921,7 +11311,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -10932,7 +11323,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -10949,7 +11341,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -11004,7 +11397,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -11015,7 +11409,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -11072,7 +11467,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -11083,7 +11479,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -11100,7 +11497,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -11148,7 +11546,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -11159,7 +11558,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -11176,7 +11576,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -11224,7 +11625,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -11235,7 +11637,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted;  freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -11252,7 +11655,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -11307,7 +11711,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -11318,7 +11723,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -11335,7 +11741,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -11383,7 +11790,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -11394,7 +11802,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -11411,7 +11820,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -11463,7 +11873,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -11474,7 +11885,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership abilities.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -11491,7 +11903,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -11550,7 +11963,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -11561,7 +11975,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -11578,7 +11993,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -11630,7 +12046,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -11641,7 +12058,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -11658,7 +12076,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -11710,7 +12129,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -11721,7 +12141,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -11738,7 +12159,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -11797,7 +12219,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -11808,7 +12231,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -11825,7 +12249,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -11877,7 +12302,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -11888,7 +12314,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -11905,7 +12332,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -11953,7 +12381,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -11964,7 +12393,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -11981,7 +12411,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -12040,7 +12471,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -12051,7 +12483,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -12068,7 +12501,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -12120,7 +12554,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.2.  Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
           "Stubborn; resistant to change.",
@@ -12130,7 +12565,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -12147,7 +12583,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -12206,7 +12643,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -12217,7 +12655,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership abilities.",
@@ -12234,7 +12673,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -12293,7 +12733,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -12304,7 +12745,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -12321,7 +12763,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -12380,7 +12823,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -12391,7 +12835,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intellectually gifted; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -12408,7 +12853,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -12467,7 +12913,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -12478,7 +12925,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -12495,7 +12943,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -12547,7 +12996,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -12558,7 +13008,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -12575,7 +13026,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -12627,7 +13079,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -12638,7 +13091,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; excellent communication skills.",
@@ -12655,7 +13109,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -12714,7 +13169,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -12725,7 +13181,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -12842,7 +13299,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -12894,7 +13352,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -12905,7 +13364,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -12922,7 +13382,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -12974,7 +13435,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -12985,7 +13447,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -13002,7 +13465,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -13061,7 +13525,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -13072,7 +13537,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -13089,7 +13555,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -13141,7 +13608,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -13152,7 +13620,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -13169,7 +13638,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -13221,7 +13691,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -13232,7 +13703,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -13249,7 +13721,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -13308,7 +13781,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -13319,7 +13793,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -13336,7 +13811,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP  PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -13388,7 +13864,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -13399,7 +13876,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -13416,7 +13894,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -13468,7 +13947,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -13479,7 +13959,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -13496,7 +13977,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -13555,7 +14037,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -13566,7 +14049,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -13583,7 +14067,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -13631,7 +14116,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -13642,7 +14128,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -13659,7 +14146,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -13718,7 +14206,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -13729,7 +14218,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -13746,7 +14236,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -13805,7 +14296,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -13816,7 +14308,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -13833,7 +14326,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -13892,7 +14386,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -13903,7 +14398,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -13920,7 +14416,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -13979,7 +14476,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -13990,7 +14488,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Prone to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -14007,7 +14506,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -14059,7 +14559,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -14070,7 +14571,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -14087,7 +14589,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -14139,7 +14642,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -14150,7 +14654,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -14172,7 +14677,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -14220,7 +14726,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty sharing responsibility.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -14231,7 +14738,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership aptitude.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -14248,7 +14756,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -14296,7 +14805,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty sharing responsibility.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -14307,7 +14817,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership aptitude.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -14324,7 +14835,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -14379,7 +14891,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -14390,7 +14903,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and steady; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -14407,7 +14921,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -14455,7 +14970,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -14466,7 +14982,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -14483,7 +15000,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -14531,7 +15049,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -14542,7 +15061,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -14559,7 +15079,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -14614,7 +15135,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -14625,7 +15147,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -14642,7 +15165,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -14690,7 +15214,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -14701,7 +15226,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -14718,7 +15244,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -14766,7 +15293,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -14777,7 +15305,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -14794,7 +15323,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -14849,7 +15379,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -14860,7 +15391,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -14877,7 +15409,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -14925,7 +15458,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -14936,7 +15470,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; natural peacemaker in conflicts.",
@@ -14953,7 +15488,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -15008,7 +15544,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -15019,7 +15556,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and steady; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -15036,7 +15574,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -15091,7 +15630,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -15102,7 +15642,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -15119,7 +15660,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -15174,7 +15716,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -15185,7 +15728,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -15202,7 +15746,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -15257,7 +15802,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -15268,7 +15814,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Prone to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -15285,7 +15832,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -15333,7 +15881,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -15344,7 +15893,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; will develop excellent communication skills.",
@@ -15361,7 +15911,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -15405,7 +15956,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -15416,7 +15968,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted;  freely gives compliments, hugs and touches.",
           "Talkative; will develop excellent communication skills.",
@@ -15433,7 +15986,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -15488,7 +16042,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -15499,7 +16054,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Prone to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -15516,7 +16072,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -15568,7 +16125,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -15579,7 +16137,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -15596,7 +16155,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -15648,7 +16208,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than she can realistically handle.",
@@ -15659,7 +16220,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -15676,7 +16238,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -15735,7 +16298,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -15746,7 +16310,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -15763,7 +16328,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -15811,7 +16377,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -15822,7 +16389,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -15839,7 +16407,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -15891,7 +16460,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -15902,7 +16472,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -15919,7 +16490,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -15978,7 +16550,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -15989,7 +16562,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Apt to become a diligent, dependable and consistent worker.",
@@ -16006,7 +16580,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -16058,7 +16633,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -16069,7 +16645,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -16091,7 +16668,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -16150,7 +16728,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -16161,7 +16740,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -16178,7 +16758,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -16230,7 +16811,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -16241,7 +16823,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -16258,7 +16841,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -16317,7 +16901,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -16328,7 +16913,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -16345,7 +16931,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -16404,7 +16991,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -16415,7 +17003,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -16432,7 +17021,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -16491,7 +17081,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -16502,7 +17093,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -16519,7 +17111,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -16578,7 +17171,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -16589,7 +17183,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Tends to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -16606,7 +17201,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -16658,7 +17254,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -16669,7 +17266,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -16686,7 +17284,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -16738,7 +17337,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -16749,7 +17349,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -16766,7 +17367,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -16825,7 +17427,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Apt to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -16836,7 +17439,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -16853,7 +17457,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -16905,7 +17510,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -16916,7 +17522,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -16933,7 +17540,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -16985,7 +17593,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -16996,7 +17605,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -17013,7 +17623,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -17072,7 +17683,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -17083,7 +17695,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -17100,7 +17713,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -17152,7 +17766,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -17163,7 +17778,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -17180,7 +17796,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -17232,7 +17849,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -17243,7 +17861,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -17260,7 +17879,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -17319,7 +17939,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -17330,7 +17951,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -17347,7 +17969,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP  PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -17399,7 +18022,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -17410,7 +18034,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -17427,7 +18052,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -17479,7 +18105,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -17490,7 +18117,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -17507,7 +18135,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -17565,7 +18194,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -17576,7 +18206,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -17593,7 +18224,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -17641,7 +18273,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -17652,7 +18285,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -17669,7 +18303,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -17728,7 +18363,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -17739,7 +18375,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -17756,7 +18393,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -17815,7 +18453,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -17826,7 +18465,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -17843,7 +18483,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -17902,7 +18543,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -17913,7 +18555,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -17930,7 +18573,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -17989,7 +18633,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -18000,7 +18645,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Prone to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -18017,7 +18663,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -18069,7 +18716,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -18080,7 +18728,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -18097,7 +18746,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -18149,7 +18799,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -18160,7 +18811,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -18177,7 +18829,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -18236,7 +18889,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -18247,7 +18901,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Apt to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -18364,7 +19019,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -18416,7 +19072,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -18427,7 +19084,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -18444,7 +19102,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -18496,7 +19155,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -18507,7 +19167,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -18524,7 +19185,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -18583,7 +19245,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -18594,7 +19257,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -18611,7 +19275,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -18663,7 +19328,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -18674,7 +19340,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -18691,7 +19358,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -18743,7 +19411,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -18754,7 +19423,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -18771,7 +19441,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -18830,7 +19501,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -18841,7 +19513,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -18858,7 +19531,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP  PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -18910,7 +19584,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -18921,7 +19596,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -18938,7 +19614,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -18990,7 +19667,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -19001,7 +19679,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -19018,7 +19697,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -19076,7 +19756,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -19087,7 +19768,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -19104,7 +19786,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -19152,7 +19835,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -19163,7 +19847,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -19180,7 +19865,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -19239,7 +19925,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -19250,7 +19937,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -19267,7 +19955,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -19326,7 +20015,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -19337,7 +20027,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -19354,7 +20045,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -19413,7 +20105,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -19424,7 +20117,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -19441,7 +20135,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -19500,7 +20195,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -19511,7 +20207,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Prone to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -19528,7 +20225,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -19580,7 +20278,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -19591,7 +20290,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -19608,7 +20308,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -19660,7 +20361,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -19671,7 +20373,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -19688,7 +20391,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -19747,7 +20451,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -19758,7 +20463,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Apt to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -19775,7 +20481,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -19823,7 +20530,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty sharing responsibility.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -19834,7 +20542,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership aptitude.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -19851,7 +20560,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -19899,7 +20609,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty sharing responsibility.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -19910,7 +20621,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership aptitude.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -19927,7 +20639,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -19982,7 +20695,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -19993,7 +20707,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and steady; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -20010,7 +20725,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -20058,7 +20774,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -20069,7 +20786,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -20086,7 +20804,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -20134,7 +20853,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -20145,7 +20865,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -20162,7 +20883,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -20217,7 +20939,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -20228,7 +20951,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -20245,7 +20969,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -20293,7 +21018,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -20304,7 +21030,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -20321,7 +21048,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -20369,7 +21097,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -20380,7 +21109,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -20397,7 +21127,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -20452,7 +21183,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -20463,7 +21195,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -20480,7 +21213,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -20528,7 +21262,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -20539,7 +21274,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; natural peacemaker in conflicts.",
@@ -20556,7 +21292,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -20611,7 +21348,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -20622,7 +21360,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and steady; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -20639,7 +21378,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -20694,7 +21434,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -20705,7 +21446,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -20722,7 +21464,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -20777,7 +21520,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -20788,7 +21532,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -20805,7 +21550,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -20860,7 +21606,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -20871,7 +21618,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Prone to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -20888,7 +21636,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -20936,7 +21685,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -20947,7 +21697,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; will develop excellent communication skills.",
@@ -20964,7 +21715,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -21008,7 +21760,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -21019,7 +21772,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted;  freely gives compliments, hugs and touches.",
           "Talkative; will develop excellent communication skills.",
@@ -21036,7 +21790,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -21091,7 +21846,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -21102,7 +21858,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Prone to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -21119,7 +21876,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -21171,7 +21929,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -21182,7 +21941,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -21199,7 +21959,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -21251,7 +22012,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -21262,7 +22024,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -21279,7 +22042,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -21338,7 +22102,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -21349,7 +22114,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -21366,7 +22132,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -21414,7 +22181,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -21425,7 +22193,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -21442,7 +22211,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -21494,7 +22264,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -21505,7 +22276,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -21522,7 +22294,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -21581,7 +22354,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -21592,7 +22366,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Apt to become a diligent, dependable and consistent worker.",
@@ -21609,7 +22384,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -21661,7 +22437,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -21672,7 +22449,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -21689,7 +22467,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -21741,7 +22520,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -21752,7 +22532,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -21769,7 +22550,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -21828,7 +22610,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -21839,7 +22622,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -21856,7 +22640,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -21908,7 +22693,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -21919,7 +22705,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -21936,7 +22723,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -21995,7 +22783,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -22006,7 +22795,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -22023,7 +22813,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -22082,7 +22873,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -22093,7 +22885,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -22110,7 +22903,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -22169,7 +22963,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -22180,7 +22975,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -22197,7 +22993,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -22256,7 +23053,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -22267,7 +23065,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Tends to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -22284,7 +23083,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -22336,7 +23136,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -22347,7 +23148,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -22364,7 +23166,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -22416,7 +23219,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -22427,7 +23231,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -22444,7 +23249,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -22503,7 +23309,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Apt to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -22514,7 +23321,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -22531,7 +23339,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -22579,7 +23388,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty sharing responsibility.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -22590,7 +23400,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership aptitude.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -22607,7 +23418,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -22655,7 +23467,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty sharing responsibility.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -22666,7 +23479,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership aptitude.",
           "Strong-willed; determined; does not vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -22683,7 +23497,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -22738,7 +23553,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -22749,7 +23565,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and steady; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -22766,7 +23583,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -22814,7 +23632,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -22825,7 +23644,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -22842,7 +23662,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -22890,7 +23711,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -22901,7 +23723,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -22918,7 +23741,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -22973,7 +23797,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -22984,7 +23809,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -23001,7 +23827,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -23049,7 +23876,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -23060,7 +23888,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -23077,7 +23906,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -23125,7 +23955,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -23136,7 +23967,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -23153,7 +23985,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -23208,7 +24041,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -23219,7 +24053,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -23236,7 +24071,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -23284,7 +24120,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -23295,7 +24132,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; natural peacemaker in conflicts.",
@@ -23312,7 +24150,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -23367,7 +24206,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -23378,7 +24218,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm and steady; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -23395,7 +24236,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -23450,7 +24292,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -23461,7 +24304,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -23478,7 +24322,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -23533,7 +24378,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -23544,7 +24390,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -23561,7 +24408,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -23616,7 +24464,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -23627,7 +24476,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Prone to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -23644,7 +24494,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -23692,7 +24543,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -23703,7 +24555,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; will develop excellent communication skills.",
@@ -23720,7 +24573,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -23764,7 +24618,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -23775,7 +24630,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted;  freely gives compliments, hugs and touches.",
           "Talkative; will develop excellent communication skills.",
@@ -23792,7 +24648,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -23847,7 +24704,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -23858,7 +24716,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Prone to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -23875,7 +24734,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -23927,7 +24787,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -23938,7 +24799,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -23955,7 +24817,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -24007,7 +24870,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; insensitivity to people's feelings.",
           "Self-sufficient; difficulty delegating to others.",
           "Impetuous; may assume more responsibilities than he can realistically handle.",
@@ -24018,7 +24882,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent; strong leadership potential.",
           "Strong-willed; determined;  unlikely to vacillate under pressure.",
           "Visionary; challenged by the unknown; goal-oriented.",
@@ -24035,7 +24900,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS  YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independent",
           "Visionary",
           "Productive",
@@ -24094,7 +24960,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -24105,7 +24972,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -24122,7 +24990,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -24170,7 +25039,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -24181,7 +25051,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -24198,7 +25069,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -24250,7 +25122,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Reluctance to initiate friendships; isolation.",
           "Dependent/independent conflict.",
@@ -24261,7 +25134,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; responsive to people.",
           "Kind and gentle to others; loving.",
           "Compassionate; sensitive to people's needs and problems.",
@@ -24278,7 +25152,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "People-oriented",
           "Gentle",
           "Diligent",
@@ -24337,7 +25212,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -24348,7 +25224,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Apt to become a diligent, dependable and consistent worker.",
@@ -24365,7 +25242,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -24417,7 +25295,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -24428,7 +25307,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -24445,7 +25325,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -24497,7 +25378,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical; detail-oriented; perfectionistic.",
           "Self-sacrificing; diligent; works tirelessly to achieve goals and meet deadlines.",
@@ -24508,7 +25390,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Moody; tendency to be depressed; pessimistic.",
           "Indecisive; fears making mistakes.",
           "Introspective; self-centered and self-critical.",
@@ -24525,7 +25408,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Creative",
           "Analytical",
           "Gifted",
@@ -24584,7 +25468,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -24595,7 +25480,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -24612,7 +25498,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -24664,7 +25551,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Slow-paced; lack of motivation; rarely does more than is expected.",
           "Procrastination.",
           "Self-centered; self-protective; avoids involvement whenever possible.",
@@ -24675,7 +25563,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tends to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; sympathetic and kind to people.",
           "Objective; diplomatic; natural peacemaker in conflicts.",
@@ -24692,7 +25581,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -24751,7 +25641,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Unemotional; task-oriented rather than people-oriented.",
           "Stubborn; resistant to change.",
           "Self-protective; self-centered; avoids involvement.",
@@ -24762,7 +25653,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
           "Sociable; friendly; faithful to people and responsibilities.",
           "Independent; good leadership potential.",
@@ -24779,7 +25671,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -24838,7 +25731,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Low self-esteem; insecurities; fear of rejection.",
           "Non-assertive; indirect behavior; procrastination.",
           "Lack of motivation; low energy reserve.",
@@ -24849,7 +25743,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Relationship-oriented; sociable; responsive to people.",
           "Loving; kind and gentle; supportive.",
           "Diligent; dependable and consistent worker.",
@@ -24866,7 +25761,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -24925,7 +25821,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Self-centered; self-protective; avoids involvement.",
           "Indecisive; fears making mistakes; procrastination.",
           "Stubborn; resistant to change.",
@@ -24936,7 +25833,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Good thinker; creative abilities.",
           "Analytical and logical mind; perfectionistic.",
           "Sensitive and compassionate; faithful in relationships.",
@@ -24953,7 +25851,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calm",
           "Friendly",
           "Objective",
@@ -25012,7 +25911,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -25023,7 +25923,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Tends to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -25040,7 +25941,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -25092,7 +25994,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -25103,7 +26006,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -25120,7 +26024,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -25172,7 +26077,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Lack of discipline; disorganized; short attention span.",
           "Emotionally volatile; mood swings.",
           "Impractical; inability to focus energies productively.",
@@ -25183,7 +26089,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extroverted; outgoing; people-oriented.",
           "Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
           "Talkative; develops excellent communication skills.",
@@ -25200,7 +26107,8 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing",
           "People-oriented",
           "Enthusiastic",
@@ -25259,7 +26167,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF PROBABLE STRENGTHS",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Outgoing; people-oriented; warm and friendly.",
           "Apt to be stable; cheerful; rarely agitated by people or situations.",
           "Loving; emotionally expressive.",
@@ -25270,7 +26179,8 @@ export const resultsC = [
       },
       {
         "headline": "SUMMARY OF POTENTIAL WEAKNESSES",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Stubborn; resistant to change.",
           "Low energy reserve; avoids involvement.",
           "Procrastination; can be undisciplined.",
@@ -25519,7 +26429,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Autossuficiente; dificuldade para delegar a outros.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -25534,7 +26445,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; fortes habilidades de liderança.",
           "Obstinado; resoluto; não vacila sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -25599,7 +26511,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para delegar a outros.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -25614,7 +26527,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; fortes habilidades de liderança.",
           "Obstinado; resoluto; não vacila sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -25679,7 +26593,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -25694,7 +26609,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; boas habilidades de liderança.",
@@ -25759,7 +26675,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -25774,7 +26691,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -25839,7 +26757,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -25854,7 +26773,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -25919,7 +26839,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -25934,7 +26855,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Diligente; trabalhador confiável e consistente",
@@ -25999,7 +26921,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -26014,7 +26937,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -26079,7 +27003,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -26094,7 +27019,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -26159,7 +27085,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -26174,7 +27101,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -26239,7 +27167,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
           "Procrastinação.",
           "Egocêntrico; auto-protetor; evita o envolvimento sempre que possível.",
@@ -26254,7 +27183,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; simpático e gentil com as pessoas.",
           "Objetivo; diplomático; pacificador natural em conflitos.",
@@ -26319,7 +27249,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -26334,7 +27265,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; boas habilidades de liderança.",
@@ -26399,7 +27331,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -26414,7 +27347,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Diligente; trabalhador confiável e consistente",
@@ -26479,7 +27413,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -26494,7 +27429,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -26559,7 +27495,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso; resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimento.",
           "Procrastinação; pode ser indisciplinado.",
@@ -26574,7 +27511,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Diligente; trabalhador confiável e consistente",
@@ -26635,7 +27573,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -26650,7 +27589,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; excelentes habilidades de comunicação.",
@@ -26715,7 +27655,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -26730,7 +27671,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; excelentes habilidades de comunicação.",
@@ -26795,7 +27737,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso, resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimentos.",
           "Procrastinação; pode ser indisciplinado.",
@@ -26810,7 +27753,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
           "Estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -26871,7 +27815,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para delegar a outros.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -26886,7 +27831,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; fortes habilidades de liderança.",
           "Obstinado; resoluto; não vacila sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -26947,7 +27893,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para delegar a outros.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -26962,7 +27909,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; fortes habilidades de liderança.",
           "Obstinado; resoluto; não vacila sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -27023,7 +27971,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -27038,7 +27987,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; boas habilidades de liderança.",
@@ -27099,7 +28049,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -27114,7 +28065,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -27175,7 +28127,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -27190,7 +28143,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -27251,7 +28205,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -27266,7 +28221,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Diligente; trabalhador confiável e consistente",
@@ -27327,7 +28283,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -27342,7 +28299,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -27403,7 +28361,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -27418,7 +28377,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -27479,7 +28439,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -27494,7 +28455,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -27555,7 +28517,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
           "Procrastinação.",
           "Egocêntrico; auto-protetor; evita o envolvimento sempre que possível.",
@@ -27570,7 +28533,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; simpático e gentil com as pessoas.",
           "Objetivo; diplomático; pacificador natural em conflitos.",
@@ -27631,7 +28595,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -27646,7 +28611,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; boas habilidades de liderança.",
@@ -27707,7 +28673,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -27722,7 +28689,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Diligente; trabalhador confiável e consistente",
@@ -27783,7 +28751,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -27798,7 +28767,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -27859,7 +28829,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso; resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimento.",
           "Procrastinação; pode ser indisciplinado.",
@@ -27874,7 +28845,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
           "Estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -27935,7 +28907,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -27950,7 +28923,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; excelentes habilidades de comunicação.",
@@ -28011,7 +28985,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -28026,7 +29001,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; excelentes habilidades de comunicação.",
@@ -28087,7 +29063,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso; resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimentos.",
           "Procrastinação; pode ser indisciplinado.",
@@ -28102,7 +29079,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
           "Estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -28167,7 +29145,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para delegar a outros.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -28182,7 +29161,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; fortes habilidades de liderança.",
           "Obstinado; resoluto; não vacila sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -28247,7 +29227,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para delegar a outros.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -28262,7 +29243,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; fortes habilidades de liderança.",
           "Obstinado; resoluto; não vacila sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -28327,7 +29309,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -28342,7 +29325,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; boas habilidades de liderança.",
@@ -28407,7 +29391,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -28422,7 +29407,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -28487,7 +29473,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -28502,7 +29489,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -28567,7 +29555,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -28582,7 +29571,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Diligente; trabalhador confiável e consistente",
@@ -28647,7 +29637,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -28662,7 +29653,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -28727,7 +29719,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -28742,7 +29735,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -28807,7 +29801,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -28822,7 +29817,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -28887,7 +29883,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
           "Procrastinação.",
           "Egocêntrico; auto-protetor; evita o envolvimento sempre que possível.",
@@ -28902,7 +29899,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; simpático e gentil com as pessoas.",
           "Objetivo; diplomático; pacificador natural em conflitos.",
@@ -28967,7 +29965,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -28982,7 +29981,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -29047,7 +30047,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -29062,7 +30063,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Diligente; trabalhador confiável e consistente",
@@ -29127,7 +30129,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -29142,7 +30145,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -29207,7 +30211,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso; resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimento.",
           "Procrastinação; pode ser indisciplinado.",
@@ -29222,7 +30227,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
           "Estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -29287,7 +30293,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -29302,7 +30309,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; excelentes habilidades de comunicação.",
@@ -29367,7 +30375,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -29382,7 +30391,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; excelentes habilidades de comunicação.",
@@ -29447,7 +30457,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso, resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimentos.",
           "Procrastinação; pode ser indisciplinado.",
@@ -29462,7 +30473,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
           "Estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -29527,7 +30539,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para compartilhar responsabilidades.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -29542,7 +30555,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; forte aptidão para liderança.",
           "Obstinado; resoluto; improvável que vacile sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -29607,7 +30621,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para compartilhar responsabilidades.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -29622,7 +30637,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; forte aptidão para liderança.",
           "Obstinado; resoluto; improvável que vacile sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -29687,7 +30703,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -29702,7 +30719,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; bom potencial de liderança.",
@@ -29767,7 +30785,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -29782,7 +30801,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -29847,7 +30867,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -29862,7 +30883,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -29927,7 +30949,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -29942,7 +30965,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Apto a se tornar diligente; trabalhador confiável e consistente",
@@ -30007,7 +31031,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -30022,7 +31047,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -30087,7 +31113,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -30102,7 +31129,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -30167,7 +31195,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -30182,7 +31211,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -30247,7 +31277,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
           "Procrastinação.",
           "Egocêntrico; auto-protetor; evita o envolvimento sempre que possível.",
@@ -30262,7 +31293,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; simpático e gentil com as pessoas.",
           "Objetivo; diplomático; pacificador natural em conflitos.",
@@ -30327,7 +31359,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -30342,7 +31375,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; bom potencial de liderança.",
@@ -30407,7 +31441,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -30422,7 +31457,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Apto a se tornar diligente; trabalhador confiável e consistente",
@@ -30487,7 +31523,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -30502,7 +31539,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -30567,7 +31605,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso; resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimento.",
           "Procrastinação; pode ser indisciplinado.",
@@ -30582,7 +31621,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
           "Apto a ser estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -30647,7 +31687,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -30662,7 +31703,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; desenvolverá excelentes habilidades de comunicação.",
@@ -30727,7 +31769,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -30742,7 +31785,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; desenvolverá excelentes habilidades de comunicação.",
@@ -30807,7 +31851,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso, resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimentos.",
           "Procrastinação; pode ser indisciplinado.",
@@ -30822,7 +31867,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
           "Apto a ser estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -30883,7 +31929,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para compartilhar responsabilidades.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -30898,7 +31945,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; forte aptidão para liderança.",
           "Obstinado; resoluto; improvável que vacile sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -30959,7 +32007,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para compartilhar responsabilidades.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -30974,7 +32023,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; forte aptidão para liderança.",
           "Obstinado; resoluto; improvável que vacile sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -31035,7 +32085,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -31050,7 +32101,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; bom potencial de liderança.",
@@ -31111,7 +32163,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -31126,7 +32179,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -31187,7 +32241,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -31202,7 +32257,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -31263,7 +32319,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -31278,7 +32335,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Apto a se tornar diligente; trabalhador confiável e consistente",
@@ -31339,7 +32397,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -31354,7 +32413,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -31415,7 +32475,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -31430,7 +32491,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -31491,7 +32553,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -31506,7 +32569,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -31567,7 +32631,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
           "Procrastinação.",
           "Egocêntrico; auto-protetor; evita o envolvimento sempre que possível.",
@@ -31582,7 +32647,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; simpático e gentil com as pessoas.",
           "Objetivo; diplomático; pacificador natural em conflitos.",
@@ -31643,7 +32709,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -31658,7 +32725,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; bom potencial de liderança.",
@@ -31719,7 +32787,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -31734,7 +32803,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Apto a se tornar diligente; trabalhador confiável e consistente",
@@ -31795,7 +32865,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -31810,7 +32881,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -31871,7 +32943,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso; resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimento.",
           "Procrastinação; pode ser indisciplinado.",
@@ -31886,7 +32959,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
           "Apto a ser estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -31947,7 +33021,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -31962,7 +33037,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; desenvolverá excelentes habilidades de comunicação.",
@@ -32023,7 +33099,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -32038,7 +33115,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; desenvolverá excelentes habilidades de comunicação.",
@@ -32099,7 +33177,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso; resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimentos.",
           "Procrastinação; pode ser indisciplinado.",
@@ -32114,7 +33193,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
           "Apto a ser estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -32179,7 +33259,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para compartilhar responsabilidades.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -32194,7 +33275,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; forte aptidão para liderança.",
           "Obstinado; resoluto; improvável que vacile sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -32255,7 +33337,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
           "Auto-suficiente; dificuldade para compartilhar responsabilidades.",
           "Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
@@ -32270,7 +33353,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independente; forte aptidão para liderança.",
           "Obstinado; resoluto; improvável que vacile sob pressão.",
           "Visionário; desafiado pelo desconhecido; voltado para objetivos.",
@@ -32335,7 +33419,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -32350,7 +33435,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; bom potencial de liderança.",
@@ -32415,7 +33501,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -32430,7 +33517,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -32495,7 +33583,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Relutante em iniciar amizades; isolamento.",
           "Conflito dependente/independente.",
@@ -32510,7 +33599,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
           "Afável e gentil com os outros; afetuoso.",
           "Compassivo; sensível às necessidades e aos problemas das pessoas.",
@@ -32575,7 +33665,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -32590,7 +33681,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Apto a se tornar diligente; trabalhador confiável e consistente",
@@ -32655,7 +33747,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -32670,7 +33763,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -32735,7 +33829,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
           "Indeciso; teme cometer erros.",
           "Introspectivo; centrado em si mesmo e auto-crítico.",
@@ -32750,7 +33845,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Analítico; voltado para os detalhes; perfeccionista.",
           "Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
@@ -32815,7 +33911,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -32830,7 +33927,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -32895,7 +33993,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
           "Procrastinação.",
           "Egocêntrico; auto-protetor; evita o envolvimento sempre que possível.",
@@ -32910,7 +34009,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; simpático e gentil com as pessoas.",
           "Objetivo; diplomático; pacificador natural em conflitos.",
@@ -32975,7 +34075,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
           "Teimoso; resistente a mudanças.",
           "Auto-protetor; egocêntrico; evita o envolvimento.",
@@ -32990,7 +34091,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
           "Sociável; amistoso; fiel a pessoas e responsabilidades.",
           "Independente; bom potencial de liderança.",
@@ -33051,7 +34153,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
           "Não assertivo; comportamento indireto; procrastinação.",
           "Falta de motivação; baixa reserva de energia.",
@@ -33066,7 +34169,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
           "Afetuoso; afável e gentil; apoiador.",
           "Apto a se tornar diligente; trabalhador confiável e consistente",
@@ -33131,7 +34235,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
           "Indeciso; teme cometer erros; procrastinação.",
           "Teimoso; resistente a mudanças.",
@@ -33146,7 +34251,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bom pensador; habilidades criativas.",
           "Mente analítica e lógica; perfeccionista.",
           "Sensível e compassivo; fiel nos relacionamentos.",
@@ -33211,7 +34317,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso; resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimento.",
           "Procrastinação; pode ser indisciplinado.",
@@ -33226,7 +34333,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
           "Apto a ser estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -33291,7 +34399,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -33306,7 +34415,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; desenvolverá excelentes habilidades de comunicação.",
@@ -33371,7 +34481,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
           "Emocionalmente volátil; oscilações de estado de ânimo.",
           "Não prático; incapacidade de focalizar as energias de modo produtivo.",
@@ -33386,7 +34497,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
           "Caloroso e amigável; faz as pessoas se sentirem aceitas; livremente distribui cumprimentos, abraços e contatos físicos.",
           "Loquaz; desenvolverá excelentes habilidades de comunicação.",
@@ -33451,7 +34563,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Teimoso, resistente a mudanças.",
           "Baixa reserva de energia; evita envolvimentos.",
           "Procrastinação; pode ser indisciplinado.",
@@ -33466,7 +34579,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
           "Apto a ser estável; alegre; raramente agitado por pessoas ou situações.",
           "Afetuoso; emocionalmente expressivo.",
@@ -33715,7 +34829,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuertes dotes de mando.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -33730,7 +34845,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -33795,7 +34911,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuertes dotes de mando.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -33810,7 +34927,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -33875,7 +34993,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; raras veces se molesta por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buenos dotes de mando.",
@@ -33890,7 +35009,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Se protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -33955,7 +35075,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado hacia las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -33970,7 +35091,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -34035,7 +35157,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado hacia las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -34050,7 +35173,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -34115,7 +35239,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Cariñoso; moderado y amable; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -34130,7 +35255,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -34195,7 +35321,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -34210,7 +35337,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -34275,7 +35403,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -34290,7 +35419,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -34355,7 +35485,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en la relaciones.",
@@ -34370,7 +35501,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta; se protege a sí mismo; evita el envolvimiento.",
           "Indeciso; tiene miedo de cometer los errores; procrastinación.",
           "Obstinado; resiste el cambio.",
@@ -34431,7 +35563,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; compasivo y amable con la gente.",
           "Objetivo; diplomático; pacificador natural en los conflictos.",
@@ -34446,7 +35579,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Paso lento; falta de motivación; raras veces hace más de lo que se espera.de él",
           "Procrastinación",
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
@@ -34511,7 +35645,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buenos dotes de mando.",
@@ -34526,7 +35661,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Poco emotivo; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -34587,7 +35723,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Moderado y bondadoso; cariñoso; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -34602,7 +35739,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -34667,7 +35805,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en las relaciones.",
@@ -34682,7 +35821,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
           "Indeciso; miedo de cometer errores; proscrastinación",
           "Obstinado; resiste el cambio.",
@@ -34747,7 +35887,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -34762,7 +35903,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinación; es posible que le falte la disciplina.",
@@ -34823,7 +35965,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, excelentes habilidades de comunicación.",
@@ -34838,7 +35981,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -34903,7 +36047,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, excelentes habilidades de comunicación.",
@@ -34918,7 +36063,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -34983,7 +36129,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -34998,7 +36145,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinador; es posible que le falte la disciplina.",
@@ -35059,7 +36207,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuertes habilidades de mandar.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -35074,7 +36223,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -35135,7 +36285,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuertes habilidades de mandar.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -35150,7 +36301,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -35211,7 +36363,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; raras veces se molesta por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buenas habilidades de mandar.",
@@ -35226,7 +36379,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Se protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -35287,7 +36441,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado hacia las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -35302,7 +36457,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -35363,7 +36519,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado hacia las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -35378,7 +36535,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -35439,7 +36597,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Cariñoso; moderado y amable; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -35454,7 +36613,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -35519,7 +36679,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -35534,7 +36695,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -35595,7 +36757,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -35610,7 +36773,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -35670,7 +36834,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en la relaciones.",
@@ -35685,7 +36850,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta; se protege a sí mismo; evita el envolvimiento.",
           "Indeciso; tiene miedo de cometer los errores; procrastinación.",
           "Obstinado; resiste el cambio.",
@@ -35746,7 +36912,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; compasivo y amable con la gente.",
           "Objetivo; diplomático; pacificador natural en los conflictos.",
@@ -35761,7 +36928,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Paso lento; falta de motivación; raras veces hace más de lo que se espera.de él",
           "Procrastinación",
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
@@ -35822,7 +36990,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buenas habilidades de mandar.",
@@ -35837,7 +37006,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Poco emotivo; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -35898,7 +37068,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Moderado y bondadoso; cariñoso; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -35913,7 +37084,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -35974,7 +37146,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en las relaciones.",
@@ -35989,7 +37162,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
           "Indeciso; miedo de cometer errores; proscrastinación",
           "Obstinado; resiste el cambio.",
@@ -36050,7 +37224,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -36065,7 +37240,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinación; es posible que le falte la disciplina.",
@@ -36126,7 +37302,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, excelentes habilidades de comunicación.",
@@ -36141,7 +37318,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -36202,7 +37380,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, excelentes habilidades de comunicación.",
@@ -36217,7 +37396,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -36278,7 +37458,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -36293,7 +37474,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinador; es posible que le falte la disciplina.",
@@ -36358,7 +37540,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuertes habilidades de mandar.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -36373,7 +37556,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -36438,7 +37622,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuertes habilidades de mandar.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -36453,7 +37638,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -36518,7 +37704,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; raras veces se molesta por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buenas habilidades de mandar.",
@@ -36533,7 +37720,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Se protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -36598,7 +37786,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y los problemas de otra gente.",
@@ -36613,7 +37802,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -36678,7 +37868,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado hacia las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -36693,7 +37884,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -36758,7 +37950,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Cariñoso; moderado y amable; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -36773,7 +37966,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -36838,7 +38032,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -36853,7 +38048,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -36917,7 +38113,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -36932,7 +38129,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -36997,7 +38195,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en la relaciones.",
@@ -37012,7 +38211,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta; se protege a sí mismo; evita el envolvimiento.",
           "Indeciso; tiene miedo de cometer los errores; procrastinación.",
           "Obstinado; resiste el cambio.",
@@ -37077,7 +38277,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; compasivo y amable con la gente.",
           "Objetivo; diplomático; pacificador natural en los conflictos.",
@@ -37092,7 +38293,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Paso lento; falta de motivación; raras veces hace más de lo que se espera.de él",
           "Procrastinación",
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
@@ -37157,7 +38359,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buenas habilidades de mandar.",
@@ -37172,7 +38375,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Poco emotivo; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -37237,7 +38441,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Moderado y bondadoso; cariñoso; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -37252,7 +38457,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -37317,7 +38523,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en las relaciones.",
@@ -37332,7 +38539,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
           "Indeciso; miedo de cometer errores; proscrastinación",
           "Obstinado; resiste el cambio.",
@@ -37397,7 +38605,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -37412,7 +38621,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinación; es posible que le falte la disciplina.",
@@ -37477,7 +38687,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, excelentes habilidades de comunicación.",
@@ -37492,7 +38703,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -37557,7 +38769,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, excelentes habilidades de comunicación.",
@@ -37572,7 +38785,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -37637,7 +38851,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -37652,7 +38867,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinador; es posible que le falte la disciplina.",
@@ -37717,7 +38933,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuerte potencial de ser líder.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -37732,7 +38949,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -37797,7 +39015,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuerte potencial de ser líder.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -37812,7 +39031,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -37877,7 +39097,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tiende a ser tranquilo y estable; raras veces se molesta por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buen potencial de ser líder.",
@@ -37892,7 +39113,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Se protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -37957,7 +39179,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado hacia las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -37972,7 +39195,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -38037,7 +39261,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado hacia las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -38052,7 +39277,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -38117,7 +39343,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Cariñoso; moderado y amable; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -38132,7 +39359,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -38197,7 +39425,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Buen pensador; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -38212,7 +39441,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -38277,7 +39507,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Buen pensador; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -38292,7 +39523,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -38357,7 +39589,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Buen pensador; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en la relaciones.",
@@ -38372,7 +39605,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta; se protege a sí mismo; evita el envolvimiento.",
           "Indeciso; tiene miedo de cometer los errores; procrastinación.",
           "Obstinado; resiste el cambio.",
@@ -38437,7 +39671,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Es probable que sea tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; compasivo y amable con la gente.",
           "Objetivo; diplomático; pacificador natural en los conflictos.",
@@ -38452,7 +39687,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Paso lento; falta de motivación; raras veces hace más de lo que se espera.de él",
           "Procrastinación",
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
@@ -38517,7 +39753,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tiende a ser tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buen potencial de ser líder.",
@@ -38532,7 +39769,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Poco emotivo; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -38597,7 +39835,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Moderado y bondadoso; cariñoso; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -38612,7 +39851,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -38676,7 +39916,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Buen pensador; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en las relaciones.",
@@ -38691,7 +39932,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
           "Indeciso; miedo de cometer errores; proscrastinación.",
           "Obstinado; resiste el cambio.",
@@ -38756,7 +39998,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Es probable que sea estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -38771,7 +40014,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinación; es posible que le falte la disciplina.",
@@ -38836,7 +40080,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, desarrolla excelentes habilidades de comunicación.",
@@ -38851,7 +40096,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -38915,7 +40161,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, desarrolla excelentes habilidades de comunicación.",
@@ -38930,7 +40177,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -38995,7 +40243,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Es probable que sea estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -39010,7 +40259,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinador; es posible que le falte la disciplina.",
@@ -39071,7 +40321,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuerte potencial de ser líder.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -39086,7 +40337,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -39147,7 +40399,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuerte potencial de ser líder.",
           "Fuerte voluntad; determinado; no vacila bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -39162,7 +40415,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -39223,7 +40477,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; raras veces se molesta por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buen potencial de ser líder.",
@@ -39238,7 +40493,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Se protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -39299,7 +40555,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado hacia las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -39314,7 +40571,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -39375,7 +40633,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado hacia las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -39390,7 +40649,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -39451,7 +40711,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Cariñoso; moderado y amable; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -39466,7 +40727,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -39526,7 +40788,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -39541,7 +40804,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -39601,7 +40865,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -39616,7 +40881,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -39677,7 +40943,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Buen pensador; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en la relaciones.",
@@ -39692,7 +40959,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta; se protege a sí mismo; evita el envolvimiento.",
           "Indeciso; tiene miedo de cometer los errores; procrastinación.",
           "Obstinado; resiste el cambio.",
@@ -39753,7 +41021,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tiende a ser tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; compasivo y amable con la gente.",
           "Objetivo; diplomático; pacificador natural en los conflictos.",
@@ -39768,7 +41037,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Paso lento; falta de motivación; raras veces hace más de lo que se espera.de él",
           "Procrastinación",
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
@@ -39829,7 +41099,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buen potencial de ser líder.",
@@ -39844,7 +41115,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Poco emotivo; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -39905,7 +41177,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Moderado y bondadoso; cariñoso; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -39920,7 +41193,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -39980,7 +41254,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Talentoso intelectualmente; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en las relaciones.",
@@ -39995,7 +41270,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
           "Indeciso; miedo de cometer errores; proscrastinación",
           "Obstinado; resiste el cambio.",
@@ -40055,7 +41331,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Tiende a ser estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -40070,7 +41347,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinador; es posible que le falte la disciplina.",
@@ -40131,7 +41409,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, desarrollará excelentes habilidades de comunicación.",
@@ -40146,7 +41425,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -40207,7 +41487,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, desarrollará excelentes habilidades de comunicación.",
@@ -40222,7 +41503,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -40283,7 +41565,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Tiende a ser estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -40298,7 +41581,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinador; es posible que le falte la disciplina.",
@@ -40363,7 +41647,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuertes habilidades de mandar.",
           "Fuerte voluntad; determinado; es probable que no vacile bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -40378,7 +41663,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -40443,7 +41729,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Independiente; fuertes habilidades de mandar.",
           "Fuerte voluntad; determinado; es probable que no vacile bajo presión.",
           "Visionario; le estimula lo deconocido; se orienta hacia las metas.",
@@ -40458,7 +41745,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; insensible a los sentimientos de la gente.",
           "Auto-suficiente; dificultad en delegar a los demás.",
           "Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
@@ -40523,7 +41811,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tiende a ser tranquilo y estable; raras veces se molesta por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buen potencial de mandar.",
@@ -40538,7 +41827,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "No emocional; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Se protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -40603,7 +41893,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y los problemas de otra gente.",
@@ -40618,7 +41909,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -40683,7 +41975,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones, responde bien a la gente.",
           "Moderado y bondadoso con los demás; cariñoso.",
           "Compasivo; sensible a las necesidades y problemas de otra gente.",
@@ -40698,7 +41991,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo del rechazo.",
           "Desgana de iniciar las amistades; aislamiento.",
           "Conflicto de dependencia/independencia.",
@@ -40763,7 +42057,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Cariñoso; moderado y amable; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -40778,7 +42073,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -40843,7 +42139,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Buen pensador; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -40858,7 +42155,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -40923,7 +42221,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Buen pensador; habilidades creativas.",
           "Analítico; se orienta hacia los detalles; perfeccionista.",
           "Se sacrifica a sí mismo; diligente, trabaja sin descansar para realizar metas o cumplir con una fecha límite.",
@@ -40938,7 +42237,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "De humor cambiadizo; tendencia a deprimirse; pesimista.",
           "Indeciso; tiene miedo de cometer errores.",
           "Introspectivo; egoísta y crítico de sí mismo.",
@@ -41003,7 +42303,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Buen pensador; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en la relaciones.",
@@ -41018,7 +42319,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta; se protege a sí mismo; evita el envolvimiento.",
           "Indeciso; tiene miedo de cometer los errores; procrastinación.",
           "Obstinado; resiste el cambio.",
@@ -41083,7 +42385,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Tiende a ser tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; compasivo y amable con la gente.",
           "Objetivo; diplomático; pacificador natural en los conflictos.",
@@ -41098,7 +42401,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Paso lento; falta de motivación; raras veces hace más de lo que se espera de él.",
           "Procrastinación",
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
@@ -41159,7 +42463,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Probablemente tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
           "Sociable; amistoso; fiel a la gente y a las responsabilidades.",
           "Independiente; buenas habilidades de mandar.",
@@ -41174,7 +42479,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Poco emotivo; se orienta hacia las tareas en vez de hacia la gente.",
           "Obstinado; resiste el cambio.",
           "Protege a sí mismo; egoísta; evita el envolvimiento.",
@@ -41239,7 +42545,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Orientado a las relaciones; sociable; responsivo a la gente.",
           "Moderado y bondadoso; cariñoso; presta apoyo.",
           "Diligente; trabajador consistente y fiable.",
@@ -41254,7 +42561,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Bajo nivel de amor propio; inseguridades; miedo al rechazo.",
           "No se afirma; comportamiento indirecto; procrastinación.",
           "Falta de motivación; baja reserva de energía.",
@@ -41319,7 +42627,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Buen pensador; habilidades creativas.",
           "Mente analítica y lógica; perfeccionista.",
           "Sensible y compasivo; fiel en las relaciones.",
@@ -41334,7 +42643,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Egoísta, se protege a sí mismo; evita el envolvimiento cuando posible.",
           "Indeciso; miedo de cometer errores; procrastinación",
           "Obstinado; resiste el cambio.",
@@ -41399,7 +42709,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -41414,7 +42725,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinación; es posible que le falte la disciplina.",
@@ -41479,7 +42791,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, desarrolla excelentes habilidades de comunicación.",
@@ -41494,7 +42807,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -41559,7 +42873,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente.",
           "Cariñoso; amistoso; hace que la gente se sienta aceptada; da los cumplidos libremente; abraza y toca.",
           "Hablador, desarrolla excelentes habilidades de comunicación.",
@@ -41574,7 +42889,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Falta de disciplina; desorganizado; corta duración de atención.",
           "Emocionalmente volátil; cambios de humor.",
           "Poco práctico; no puede enfocar su energía productivamente.",
@@ -41639,7 +42955,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Extrovertido; orientado hacia la gente; cariñoso y sociable.",
           "Es probable que sea estable; alegre; se agita pocas veces por las situaciones o por la gente.",
           "Cariñoso; emocionalmente expresivo.",
@@ -41654,7 +42971,8 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": [
+        "paragraph": "",
+        "attributes": [
           "Obstinado; resiste el cambio.",
           "Baja reserva de energía, evita el envolvimiento.",
           "Procrastinador; es posible que le falte la disciplina.",

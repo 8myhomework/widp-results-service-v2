@@ -113,9 +113,10 @@ function parseHtmlProfile(html) {
       );
       const last = result[result.length - 1];
       if (last && /\bSUMMARY OF\b/i.test(last.headline || "")) {
-        last.paragraph = items;
+        last.attributes = items;
+        last.paragraph = "";
       } else {
-        result.push({ headline: "", paragraph: items });
+        result.push({ headline: "", paragraph: "", attributes: items });
       }
       continue;
     }
@@ -123,7 +124,7 @@ function parseHtmlProfile(html) {
     if (/^\s*KEY CHARACTERISTICS/i.test(inner)) {
       const headline = inner.replace(/:$/, "").toUpperCase();
       const paragraph = Array.isArray(keyCharsList) ? keyCharsList : [];
-      result.push({ headline, paragraph });
+      result.push({ headline, paragraph: "", attributes: paragraph });
       continue;
     }
     // If paragraph starts with a summary label, move it to headline
@@ -136,7 +137,11 @@ function parseHtmlProfile(html) {
       const paragraph = normalizeNumberedParagraph(
         inner.slice(summaryMatch[0].length).trim()
       );
-      result.push({ headline, paragraph });
+      if (Array.isArray(paragraph)) {
+        result.push({ headline, paragraph: "", attributes: paragraph });
+      } else {
+        result.push({ headline, paragraph });
+      }
       continue;
     }
     const parts = inner
@@ -152,8 +157,13 @@ function parseHtmlProfile(html) {
         if (
           (Array.isArray(paragraph) && paragraph.length) ||
           (!Array.isArray(paragraph) && paragraph)
-        )
-          result.push({ headline: "", paragraph });
+        ) {
+          if (Array.isArray(paragraph)) {
+            result.push({ headline: "", paragraph: "", attributes: paragraph });
+          } else {
+            result.push({ headline: "", paragraph });
+          }
+        }
         continue;
       }
       const headline = parts[0].replace(/:$/, "").toUpperCase();
@@ -163,8 +173,13 @@ function parseHtmlProfile(html) {
       if (
         (Array.isArray(paragraph) && paragraph.length) ||
         (!Array.isArray(paragraph) && paragraph)
-      )
-        result.push({ headline, paragraph });
+      ) {
+        if (Array.isArray(paragraph)) {
+          result.push({ headline, paragraph: "", attributes: paragraph });
+        } else {
+          result.push({ headline, paragraph });
+        }
+      }
       continue;
     }
     const colonIdx = inner.indexOf(":");
@@ -181,7 +196,11 @@ function parseHtmlProfile(html) {
         (Array.isArray(paragraph) && paragraph.length) ||
         (!Array.isArray(paragraph) && paragraph)
       ) {
-        result.push({ headline, paragraph });
+        if (Array.isArray(paragraph)) {
+          result.push({ headline, paragraph: "", attributes: paragraph });
+        } else {
+          result.push({ headline, paragraph });
+        }
         continue;
       }
     }

@@ -135,6 +135,7 @@
     <div *ngFor="let item of structuredContent">
       <div *ngFor="let info of item">
         <h2>{{ info?.headline }}</h2>
+        <p *ngFor="let attribute of info.attributes">{{ attribute }}</p>
         <p>{{ info?.paragraph }}</p>
       </div>
     </div>
