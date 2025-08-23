@@ -123,5 +123,20 @@
     />
   </div>
   <button type="submit">Submit</button>
-  <div class="results-display" [innerHTML]="pdfContent"></div>
+  <div
+    *ngIf="questionsForm.value.responseType === 'html'"
+    class="results-display"
+    [innerHTML]="pdfContent"
+  ></div>
+  <div
+    *ngIf="questionsForm.value.responseType === 'json'"
+    class="results-display"
+  >
+    <div *ngFor="let item of structuredContent">
+      <div *ngFor="let info of item">
+        <h2>{{ info?.headline }}</h2>
+        <p>{{ info?.paragraph }}</p>
+      </div>
+    </div>
+  </div>
 </form>

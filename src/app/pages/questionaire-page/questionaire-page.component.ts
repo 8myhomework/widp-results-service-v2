@@ -19,7 +19,6 @@ export class QuestionairePageComponent {
   scores: any;
   questionsForm: FormGroup;
   responseTypeOptions = ["html", "json"];
-  show = false;
 
   constructor(
     private scorePdfMappingService: ScorePdfMappingService,
@@ -153,7 +152,6 @@ export class QuestionairePageComponent {
    * @param isJson Whether to treat the content as structured JSON.
    */
   private handleApiResponse(response: any, isJson: boolean): void {
-    console.log(response);
     this.scores = response?.scores;
     if (isJson) {
       this.structuredContent = response?.content;
@@ -164,7 +162,6 @@ export class QuestionairePageComponent {
       this.pdfContent = this.sanitizer.bypassSecurityTrustHtml(
         response?.content
       );
-      console.log(this.pdfContent);
     }
   }
 
