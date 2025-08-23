@@ -13,6 +13,20 @@ const TARGET = path.resolve(__dirname, "../results-c-2.js");
 function parseHtmlProfile(html) {
   if (typeof html !== "string") return [];
   const result = [];
+  // Helper: detect a Key Characteristics heading in multiple languages/variants
+  function isKeyCharacteristicsLabel(text) {
+    if (!text) return false;
+    const t = String(text).trim();
+    // Match examples:
+    //  - KEY CHARACTERISTICS
+    //  - CARACTERISTICAS CLAVES ... (Spanish)
+    //  - CARCTERISTICAS CLAVES ... (common missing 'A')
+    //  - Allow accents in CARACTERÍSTICAS
+    //  - CARACTERÍSTICAS CHAVES ... (Portuguese)
+    const re =
+      /^(KEY\s+CHARACTERISTICS|CAR(A)?CTER[ÍI]?STICAS\s+(CLAVES|CHAVES))/i;
+    return re.test(t);
+  }
   // Convert numbered paragraphs (1., 2., ...) into arrays for easier frontend use
   function normalizeNumberedParagraph(paragraph) {
     if (!paragraph || typeof paragraph !== "string") return paragraph;
@@ -29,11 +43,20 @@ function parseHtmlProfile(html) {
   // Extract KEY CHARACTERISTICS list from following columns, if present
   function extractKeyCharacteristicsParagraph(fullHtml) {
     try {
-      const pMatch = fullHtml.match(
-        /<p[^>]*>\s*KEY CHARACTERISTICS[^<]*<\/p>/i
+      // Find the <p> that contains a Key Characteristics label in any supported language/variant
+      const pBlocks = fullHtml.match(/<p\b[^>]*>[\s\S]*?<\/p>/gi) || [];
+      const pMatch = pBlocks.find((p) =>
+        isKeyCharacteristicsLabel(
+          p
+            .replace(/^<p[^>]*>/i, "")
+            .replace(/<\/p>$/i, "")
+            .replace(/<[^>]+>/g, "")
+            .trim()
+        )
       );
       if (!pMatch) return "";
-      const startIdx = pMatch.index + pMatch[0].length;
+      // Determine the slice after the matched <p> block
+      const startIdx = fullHtml.indexOf(pMatch) + pMatch.length;
       const afterP = fullHtml.slice(startIdx);
       // Limit search to content before the next paragraph to avoid over-capturing
       const untilNextP = afterP.split(/<p\b/i)[0] || afterP;
@@ -120,8 +143,8 @@ function parseHtmlProfile(html) {
       }
       continue;
     }
-    // Special-case: KEY CHARACTERISTICS headline should include the following columns as paragraph
-    if (/^\s*KEY CHARACTERISTICS/i.test(inner)) {
+    // Special-case: KEY CHARACTERISTICS (multi-language) headline should include the following columns as attributes
+    if (isKeyCharacteristicsLabel(inner)) {
       const headline = inner.replace(/:$/, "").toUpperCase();
       const paragraph = Array.isArray(keyCharsList) ? keyCharsList : [];
       result.push({ headline, paragraph: "", attributes: paragraph });

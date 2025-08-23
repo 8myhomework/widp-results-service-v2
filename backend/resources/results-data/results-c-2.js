@@ -26381,7 +26381,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -26463,7 +26472,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -26545,7 +26563,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -26627,7 +26661,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -26709,7 +26752,15 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -26791,7 +26842,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -26873,7 +26940,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -26955,7 +27031,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27037,7 +27122,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27119,7 +27220,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27201,7 +27311,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27283,7 +27409,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27365,7 +27507,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27447,7 +27605,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27529,7 +27703,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27607,7 +27790,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27689,7 +27881,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoa",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -27771,7 +27979,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -27849,7 +28066,15 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -27927,7 +28152,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28005,7 +28246,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28083,7 +28333,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28161,7 +28420,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28239,7 +28514,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28317,7 +28601,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Confiável",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -28395,7 +28688,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28473,7 +28782,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -28551,7 +28869,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28629,7 +28963,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -28707,7 +29057,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28785,7 +29151,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28863,7 +29245,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -28941,7 +29332,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -29019,7 +29419,22 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -29097,7 +29512,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29179,7 +29603,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29261,7 +29694,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29343,7 +29792,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29425,7 +29883,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29507,7 +29974,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29589,7 +30072,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29671,7 +30163,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29753,7 +30254,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29835,7 +30352,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29917,7 +30443,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -29999,7 +30541,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -30081,7 +30639,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -30163,7 +30737,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -30245,7 +30835,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -30327,7 +30926,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -30409,7 +31017,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -30491,7 +31115,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -30573,7 +31206,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -30655,7 +31297,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -30737,7 +31395,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -30819,7 +31486,15 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -30901,7 +31576,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -30983,7 +31674,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31065,7 +31765,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31147,7 +31856,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31229,7 +31954,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31311,7 +32045,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31393,7 +32143,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31475,7 +32241,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31557,7 +32339,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31639,7 +32437,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31721,7 +32528,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31803,7 +32619,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
@@ -31885,7 +32717,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -31963,7 +32804,15 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32041,7 +32890,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32119,7 +32984,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32197,7 +33071,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32275,7 +33158,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32353,7 +33252,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32431,7 +33339,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Confiável",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -32509,7 +33426,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32587,7 +33520,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -32665,7 +33607,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32743,7 +33701,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -32821,7 +33795,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32899,7 +33889,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -32977,7 +33983,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -33055,7 +34070,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -33133,7 +34157,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -33211,7 +34251,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -33293,7 +34342,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -33371,7 +34429,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -33453,7 +34527,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -33535,7 +34618,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -33617,7 +34709,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -33699,7 +34807,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -33781,7 +34898,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -33863,7 +34989,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -33945,7 +35087,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -34027,7 +35178,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Independente",
+          "Visionário",
+          "Produtivo",
+          "Decisivo",
+          "Inspirador",
+          "Resoluto",
+          "Obstinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -34109,7 +35276,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Orientado para pessoas",
+          "Gentil",
+          "Diligente",
+          "Afetuoso",
+          "Compassivo",
+          "Apoiador",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -34187,7 +35370,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amigável",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Criativo",
+          "Analítico",
+          "Talentoso",
+          "Auto-sacrificante",
+          "Compassivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -34269,7 +35468,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável",
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -34351,7 +35566,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -34433,7 +35657,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -34515,7 +35748,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE JOVEM",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Sociável",
+          "Orientado para pessoas",
+          "Entusiástico",
+          "Respondente",
+          "Loquaz",
+          "Afetuoso",
+          "Compassivo",
+          "Calmo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Prático",
+          "Bem-humorado",
+          "Confiável"
+        ]
       },
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -34781,7 +36030,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -34863,7 +36121,15 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente\nVisionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -34945,7 +36211,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35027,7 +36309,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35109,7 +36400,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35191,7 +36491,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35273,7 +36589,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35355,7 +36680,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35437,7 +36771,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35519,7 +36869,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS MANDO",
@@ -35597,7 +36956,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Fuerte voluntad"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35679,7 +37054,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35757,7 +37148,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35839,7 +37246,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiasmado",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y  DESEOS DE MANDO",
@@ -35921,7 +37344,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -35999,7 +37431,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -36081,7 +37522,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -36163,7 +37620,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36241,7 +37707,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuert"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36319,7 +37794,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36397,7 +37888,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36475,7 +37975,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36553,7 +38062,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36631,7 +38156,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36713,7 +38247,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36790,7 +38333,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36868,7 +38427,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -36946,7 +38514,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Fuerte voluntad"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -37024,7 +38608,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -37102,7 +38702,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -37180,7 +38796,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiasmado",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -37258,7 +38890,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -37336,7 +38977,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -37414,7 +39064,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -37492,7 +39158,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -37574,7 +39249,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -37656,7 +39340,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -37738,7 +39438,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -37820,7 +39529,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -37902,7 +39620,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -37984,7 +39718,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38065,7 +39808,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38147,7 +39899,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38229,7 +39997,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38311,7 +40088,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Fuerte voluntad"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38393,7 +40186,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38475,7 +40284,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38557,7 +40382,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiasmado",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38639,7 +40480,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38721,7 +40571,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38803,7 +40662,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -38885,7 +40760,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -38967,7 +40851,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39049,7 +40942,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39131,7 +41040,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39213,7 +41131,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39295,7 +41222,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39377,7 +41320,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39459,7 +41411,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39541,7 +41502,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39623,7 +41600,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39705,7 +41691,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Fuerte voluntad"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39787,7 +41789,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39868,7 +41886,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -39950,7 +41984,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiasmado",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y  DESEOS DE MANDO",
@@ -40032,7 +42082,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -40113,7 +42172,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -40195,7 +42263,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -40277,7 +42361,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -40355,7 +42448,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -40433,7 +42535,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -40511,7 +42629,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -40589,7 +42716,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -40667,7 +42803,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -40744,7 +42896,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -40821,7 +42982,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -40899,7 +43069,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -40977,7 +43163,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -41055,7 +43250,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Fuerte voluntad"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -41133,7 +43344,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -41210,7 +43437,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -41287,7 +43530,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiasmado",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -41365,7 +43624,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -41443,7 +43711,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -41521,7 +43798,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -41599,7 +43892,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -41681,7 +43983,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -41763,7 +44074,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Voluntad fuerte",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -41845,7 +44172,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -41927,7 +44263,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42009,7 +44354,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42091,7 +44452,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42173,7 +44543,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42255,7 +44634,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42337,7 +44732,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42419,7 +44823,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Independiente",
+          "Visionario",
+          "Productivo",
+          "Decidido",
+          "Inspirador",
+          "Determinado",
+          "Fuerte voluntad"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42497,7 +44917,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Orientado hacia la gente",
+          "Moderado",
+          "Diligente",
+          "Cariñoso",
+          "Compasivo",
+          "Presta apoyo",
+          "Leal"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42579,7 +45015,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Creativo",
+          "Analítico",
+          "Talentoso",
+          "Abnegado",
+          "Compasivo",
+          "Perfeccionista",
+          "Disciplinado"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42661,7 +45113,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable",
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiasmado",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42743,7 +45211,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42825,7 +45302,16 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARCTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -42907,7 +45393,23 @@ export const resultsC = [
     "contentStructured": [
       {
         "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
-        "paragraph": ""
+        "paragraph": "",
+        "attributes": [
+          "Extrovertido",
+          "Orientado hacia la gente",
+          "Entusiástico",
+          "Responsivo",
+          "Locuaz",
+          "Cariñoso",
+          "Compasivo",
+          "Tranquilo",
+          "Amistoso",
+          "Objetivo",
+          "Diplomático",
+          "Práctico",
+          "Humorístico",
+          "Fiable"
+        ]
       },
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
