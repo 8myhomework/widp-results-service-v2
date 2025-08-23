@@ -6,6 +6,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ASSETS_ROOT = path.resolve(__dirname, "../../../../src/assets/ClassA");
+const ASSETS_BASE = path.resolve(__dirname, "../../../../src/assets");
 const TARGET = path.resolve(__dirname, "../results-a-2.js");
 
 function parseHtmlProfile(html) {
@@ -114,7 +115,8 @@ function run() {
     const blocks = parseHtmlProfile(html);
     return {
       filename: path.basename(f, ".txt"),
-      path: f,
+      // store path relative to src/assets to avoid absolute machine paths
+      path: path.relative(ASSETS_BASE, f),
       contentStructured: blocks,
     };
   });

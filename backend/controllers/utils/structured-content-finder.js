@@ -4,24 +4,29 @@ import { pathToFileURL } from "url";
 const norm = (s) => (typeof s === "string" ? s.trim().toLowerCase() : "");
 
 const filenameNoExt = (p) => {
-  const base = p.split(/[/\\]/).pop() || "";
+  const base =
+    String(p || "")
+      .split(/[/\\]/)
+      .pop() || "";
   const dot = base.lastIndexOf(".");
   return dot >= 0 ? base.substring(0, dot) : base;
 };
 
 const pathIncludesAll = (entryPath, parts) => {
-  const segs = entryPath.split(/[/\\]/).map((x) => x.toLowerCase());
-  return parts.every((p) => (p ? segs.includes(p.toLowerCase()) : true));
+  const lower = String(entryPath || "").toLowerCase();
+  return parts.every((p) =>
+    p ? lower.includes(String(p).toLowerCase()) : true
+  );
 };
 
 const hasGenderFolder = (records) =>
   records.some((r) => {
-    const p = r.path.toLowerCase();
+    const p = String(r.path || "").toLowerCase();
     return (
-      p.includes("\\female\\") ||
       p.includes("/female/") ||
-      p.includes("\\male\\") ||
-      p.includes("/male/")
+      p.includes("/male/") ||
+      p.includes("female") ||
+      p.includes("male")
     );
   });
 

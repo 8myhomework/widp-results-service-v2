@@ -4,7 +4,7 @@
 export const resultsA = [
   {
     "filename": "EAFALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -50,7 +50,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALCC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALCC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -96,7 +96,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALCP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALCP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -142,7 +142,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALIS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALIS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -188,7 +188,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALISC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALISC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -234,7 +234,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALISP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALISP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -280,7 +280,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALM.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALM.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -326,7 +326,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALMC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALMC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -372,7 +372,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALMP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALMP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -418,7 +418,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -460,7 +460,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALPC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALPC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -506,7 +506,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALPIS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALPIS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -552,7 +552,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALPM.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALPM.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -598,7 +598,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALPS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALPS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -644,7 +644,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -690,7 +690,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALSc",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALSc.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALSc.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -736,7 +736,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Leadership\\EAFALSP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Leadership\\EAFALSP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -782,7 +782,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -824,7 +824,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARCC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARCC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -866,7 +866,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARCP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARCP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -908,7 +908,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARIS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARIS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -950,7 +950,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARISC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARISC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -988,7 +988,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARISP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARISP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1030,7 +1030,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARM.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARM.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1072,7 +1072,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARMc",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARMc.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARMc.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1114,7 +1114,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARMP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARMP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1156,7 +1156,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1198,7 +1198,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARPC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARPC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1240,7 +1240,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARPIS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARPIS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1282,7 +1282,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARPM.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARPM.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1324,7 +1324,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARPS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARPS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1366,7 +1366,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1408,7 +1408,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARSC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARSC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1450,7 +1450,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Relationship\\EAFARSP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Relationship\\EAFARSP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -1492,7 +1492,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1534,7 +1534,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASCC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASCC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1580,7 +1580,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASCP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASCP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1626,7 +1626,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASIS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASIS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1672,7 +1672,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASISC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASISC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1718,7 +1718,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASISP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASISP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1764,7 +1764,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASM.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASM.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1810,7 +1810,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASMC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASMC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1852,7 +1852,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASMP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASMP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1898,7 +1898,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1944,7 +1944,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASPC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASPC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -1990,7 +1990,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASPIS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASPIS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -2036,7 +2036,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASPM.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASPM.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -2082,7 +2082,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASPS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASPS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -2128,7 +2128,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASS.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -2174,7 +2174,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASSC.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASSC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -2220,7 +2220,7 @@ export const resultsA = [
   },
   {
     "filename": "EAFASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Female\\Social\\EAFASSP.txt",
+    "path": "ClassA\\English\\Adult\\Female\\Social\\EAFASSP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -2266,7 +2266,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2312,7 +2312,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALCC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALCC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2358,7 +2358,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALCP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALCP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2404,7 +2404,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALIS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALIS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2450,7 +2450,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALISC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALISC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2496,7 +2496,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALISP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALISP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2542,7 +2542,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALM.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALM.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2588,7 +2588,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALMC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALMC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2634,7 +2634,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALMP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALMP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2680,7 +2680,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2722,7 +2722,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALPC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALPC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2768,7 +2768,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALPIS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALPIS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2814,7 +2814,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALPM.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALPM.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2860,7 +2860,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALPS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALPS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2906,7 +2906,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2952,7 +2952,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALSC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALSC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -2998,7 +2998,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Leadership\\EAMALSP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Leadership\\EAMALSP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -3044,7 +3044,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3086,7 +3086,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARCC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARCC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3128,7 +3128,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARCP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARCP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3170,7 +3170,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARIS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARIS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3212,7 +3212,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARISC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARISC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3250,7 +3250,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARISP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARISP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3292,7 +3292,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARM.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARM.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3334,7 +3334,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARMC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARMC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3376,7 +3376,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARMP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARMP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3418,7 +3418,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3460,7 +3460,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARPC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARPC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3502,7 +3502,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARPIS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARPIS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3544,7 +3544,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARPM.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARPM.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3586,7 +3586,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARPS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARPS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3628,7 +3628,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3670,7 +3670,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARSC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARSC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3712,7 +3712,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Relationship\\EAMARSP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Relationship\\EAMARSP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -3754,7 +3754,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -3796,7 +3796,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASCC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASCC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -3842,7 +3842,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASCP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASCP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -3888,7 +3888,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASIS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASIS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -3934,7 +3934,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASISC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASISC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -3980,7 +3980,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASISP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASISP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4026,7 +4026,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASM.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASM.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4072,7 +4072,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASMC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASMC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4118,7 +4118,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASMP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASMP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4164,7 +4164,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4210,7 +4210,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASPC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASPC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4256,7 +4256,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASPIS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASPIS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4302,7 +4302,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASPM.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASPM.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4348,7 +4348,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASPS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASPS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4394,7 +4394,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASS.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4440,7 +4440,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASSC.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASSC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4486,7 +4486,7 @@ export const resultsA = [
   },
   {
     "filename": "EAMASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Adult\\Male\\Social\\EAMASSP.txt",
+    "path": "ClassA\\English\\Adult\\Male\\Social\\EAMASSP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -4532,7 +4532,7 @@ export const resultsA = [
   },
   {
     "filename": "English Youth Intro",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\English Youth Intro.txt",
+    "path": "ClassA\\English\\Youth\\Female\\English Youth Intro.txt",
     "contentStructured": [
       {
         "headline": "",
@@ -4586,7 +4586,7 @@ export const resultsA = [
   },
   {
     "filename": "English Youth Leadership Intro",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\English Youth Leadership Intro.txt",
+    "path": "ClassA\\English\\Youth\\Female\\English Youth Leadership Intro.txt",
     "contentStructured": [
       {
         "headline": "",
@@ -4604,7 +4604,7 @@ export const resultsA = [
   },
   {
     "filename": "English Youth Relationship Intro",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\English Youth Relationship Intro.txt",
+    "path": "ClassA\\English\\Youth\\Female\\English Youth Relationship Intro.txt",
     "contentStructured": [
       {
         "headline": "",
@@ -4618,7 +4618,7 @@ export const resultsA = [
   },
   {
     "filename": "English Youth Social Intro",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\English Youth Social Intro.txt",
+    "path": "ClassA\\English\\Youth\\Female\\English Youth Social Intro.txt",
     "contentStructured": [
       {
         "headline": "",
@@ -4632,7 +4632,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -4678,7 +4678,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALCC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALCC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -4724,7 +4724,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALCP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALCP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -4770,7 +4770,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALIS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALIS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -4816,7 +4816,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALISC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALISC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -4862,7 +4862,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALISP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALISP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -4908,7 +4908,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALM.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALM.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -4954,7 +4954,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALMC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALMC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5000,7 +5000,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALMP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALMP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5046,7 +5046,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5088,7 +5088,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALPC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALPC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5134,7 +5134,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALPIS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALPIS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5180,7 +5180,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALPM.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALPM.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5226,7 +5226,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALPS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALPS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5272,7 +5272,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5318,7 +5318,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALSC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALSC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5364,7 +5364,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Leadership\\EYFALSP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Leadership\\EYFALSP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -5410,7 +5410,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5452,7 +5452,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARCC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARCC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5494,7 +5494,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARCP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARCP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5536,7 +5536,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARIS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARIS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5578,7 +5578,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARISC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARISC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5620,7 +5620,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARISP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARISP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5662,7 +5662,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARM.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARM.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5704,7 +5704,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARMC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARMC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5746,7 +5746,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARMP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARMP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5788,7 +5788,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5830,7 +5830,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARPC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARPC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5872,7 +5872,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARPIS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARPIS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5914,7 +5914,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARPM.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARPM.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5956,7 +5956,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARPS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARPS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -5998,7 +5998,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -6040,7 +6040,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARSC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARSC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -6078,7 +6078,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Relationship\\EYFARSP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Relationship\\EYFARSP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -6120,7 +6120,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6166,7 +6166,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASCC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASCC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6212,7 +6212,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASCP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASCP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6258,7 +6258,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASIS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASIS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6300,7 +6300,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASISC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASISC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6346,7 +6346,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASISP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASISP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6392,7 +6392,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASM.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASM.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6438,7 +6438,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASMC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASMC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6484,7 +6484,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASMP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASMP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6530,7 +6530,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6576,7 +6576,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASPC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASPC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6622,7 +6622,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASPIS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASPIS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6668,7 +6668,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASPM.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASPM.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6714,7 +6714,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASPS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASPS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6760,7 +6760,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASS.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6806,7 +6806,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASSC.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASSC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6852,7 +6852,7 @@ export const resultsA = [
   },
   {
     "filename": "EYFASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Female\\Social\\EYFASSP.txt",
+    "path": "ClassA\\English\\Youth\\Female\\Social\\EYFASSP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -6898,7 +6898,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -6944,7 +6944,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALCC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALCC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -6990,7 +6990,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALCP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALCP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7036,7 +7036,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALIS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALIS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7082,7 +7082,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALISC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALISC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7128,7 +7128,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALISP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALISP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7174,7 +7174,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALM.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALM.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7220,7 +7220,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALMC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALMC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7266,7 +7266,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALMP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALMP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7312,7 +7312,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7354,7 +7354,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALPC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALPC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7400,7 +7400,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALPIS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALPIS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7446,7 +7446,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALPM.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALPM.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7492,7 +7492,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALPS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALPS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7538,7 +7538,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALS.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7584,7 +7584,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALSC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALSC.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7630,7 +7630,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Leadership\\EYMALSP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Leadership\\EYMALSP.txt",
     "contentStructured": [
       {
         "headline": "LEADERSHIP NEEDS AND DESIRES",
@@ -7676,7 +7676,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -7718,7 +7718,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARCC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARCC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -7760,7 +7760,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARCP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARCP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -7802,7 +7802,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARIS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARIS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -7844,7 +7844,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARISC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARISC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -7886,7 +7886,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARISP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARISP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -7928,7 +7928,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARM.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARM.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -7970,7 +7970,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARMC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARMC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8012,7 +8012,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARMP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARMP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8054,7 +8054,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8096,7 +8096,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARPC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARPC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8138,7 +8138,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARPIS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARPIS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8180,7 +8180,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARPM.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARPM.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8222,7 +8222,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARPS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARPS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8264,7 +8264,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARS.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8306,7 +8306,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARSC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARSC.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8344,7 +8344,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Relationship\\EYMARSP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Relationship\\EYMARSP.txt",
     "contentStructured": [
       {
         "headline": "RELATIONSHIP NEEDS AND DESIRES",
@@ -8386,7 +8386,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8432,7 +8432,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASCC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASCC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8478,7 +8478,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASCP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASCP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8524,7 +8524,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASIS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASIS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8566,7 +8566,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASISC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASISC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8612,7 +8612,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASISP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASISP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8658,7 +8658,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASM.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASM.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8704,7 +8704,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASMC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASMC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8750,7 +8750,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASMP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASMP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8796,7 +8796,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8842,7 +8842,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASPC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASPC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8888,7 +8888,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASPIS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASPIS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8934,7 +8934,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASPM.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASPM.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -8980,7 +8980,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASPS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASPS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -9026,7 +9026,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASS.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASS.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -9072,7 +9072,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASSC.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASSC.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -9118,7 +9118,7 @@ export const resultsA = [
   },
   {
     "filename": "EYMASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\English\\Youth\\Male\\Social\\EYMASSP.txt",
+    "path": "ClassA\\English\\Youth\\Male\\Social\\EYMASSP.txt",
     "contentStructured": [
       {
         "headline": "SOCIAL NEEDS AND DESIRES",
@@ -9164,7 +9164,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9174,7 +9174,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALCC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9184,7 +9184,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALCP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9194,7 +9194,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9204,7 +9204,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALISC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9214,7 +9214,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALISP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9224,7 +9224,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9234,7 +9234,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALMC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9244,7 +9244,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALMP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9254,7 +9254,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9264,7 +9264,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALPC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9274,7 +9274,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALPIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9284,7 +9284,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALPM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9294,7 +9294,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALPS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9304,7 +9304,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9314,7 +9314,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALSC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9324,7 +9324,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALSP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Leadership\\PbAFALSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9334,7 +9334,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9344,7 +9344,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARCC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9354,7 +9354,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARCP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9364,7 +9364,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9374,7 +9374,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARISC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9384,7 +9384,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARISP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9394,7 +9394,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9404,7 +9404,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARMC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -9414,7 +9414,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARMP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9424,7 +9424,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -9434,7 +9434,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARPC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9444,7 +9444,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARPIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9454,7 +9454,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARPM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9464,7 +9464,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARPS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9474,7 +9474,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9484,7 +9484,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARSC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9494,7 +9494,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARSP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Relationship\\PbAFARSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9504,7 +9504,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9514,7 +9514,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASCC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9524,7 +9524,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASCP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9534,7 +9534,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9544,7 +9544,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASISC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9554,7 +9554,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASISP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9564,7 +9564,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9574,7 +9574,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASMC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9584,7 +9584,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASMP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9594,7 +9594,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9604,7 +9604,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASPC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9614,7 +9614,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASPIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9624,7 +9624,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASPM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9634,7 +9634,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASPS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9644,7 +9644,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9654,7 +9654,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASSC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9664,7 +9664,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAFASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASSP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Female\\Social\\PbAFASSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9674,7 +9674,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9684,7 +9684,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALCC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9694,7 +9694,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALCP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9704,7 +9704,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9714,7 +9714,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALISC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9724,7 +9724,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALISP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9734,7 +9734,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9744,7 +9744,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALMC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9754,7 +9754,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALMP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9764,7 +9764,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9774,7 +9774,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALPC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9784,7 +9784,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALPIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9794,7 +9794,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALPM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9804,7 +9804,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALPS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9814,7 +9814,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9824,7 +9824,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALSC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9834,7 +9834,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALSP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Leadership\\PbAMALSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -9844,7 +9844,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9854,7 +9854,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARCC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9864,7 +9864,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARCP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9874,7 +9874,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9884,7 +9884,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARISC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9894,7 +9894,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARISP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9904,7 +9904,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9914,7 +9914,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARMC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -9924,7 +9924,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARMP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9934,7 +9934,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -9944,7 +9944,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARPC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9954,7 +9954,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARPIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -9964,7 +9964,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARPM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9974,7 +9974,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARPS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9984,7 +9984,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -9994,7 +9994,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARSC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10004,7 +10004,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARSP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Relationship\\PbAMARSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10014,7 +10014,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10024,7 +10024,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASCC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10034,7 +10034,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASCP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10044,7 +10044,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10054,7 +10054,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASISC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10064,7 +10064,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASISP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10074,7 +10074,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10084,7 +10084,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASMC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10094,7 +10094,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASMP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10104,7 +10104,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10114,7 +10114,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASPC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10124,7 +10124,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASPIS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10134,7 +10134,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASPM.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10144,7 +10144,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASPS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10154,7 +10154,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASS.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10164,7 +10164,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASSC.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10174,7 +10174,7 @@ export const resultsA = [
   },
   {
     "filename": "PbAMASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASSP.txt",
+    "path": "ClassA\\Portuguese\\Adult\\Male\\Social\\PbAMASSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10184,7 +10184,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10194,7 +10194,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALCC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10204,7 +10204,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALCP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10214,7 +10214,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10224,7 +10224,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALISC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10234,7 +10234,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALISP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10244,7 +10244,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10254,7 +10254,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALMC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10264,7 +10264,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALMP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10274,7 +10274,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10284,7 +10284,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALPC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10294,7 +10294,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALPIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10304,7 +10304,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALPM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10314,7 +10314,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALPS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10324,7 +10324,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10334,7 +10334,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALSC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10344,7 +10344,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALSP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Leadership\\PbYFALSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10354,7 +10354,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10364,7 +10364,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARCC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10374,7 +10374,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARCP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10384,7 +10384,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10394,7 +10394,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARISC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10404,7 +10404,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARISP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10414,7 +10414,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10424,7 +10424,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARMC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -10434,7 +10434,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARMP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10444,7 +10444,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -10454,7 +10454,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARPC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10464,7 +10464,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARPIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10474,7 +10474,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARPM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10484,7 +10484,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARPS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10494,7 +10494,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10504,7 +10504,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARSC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10514,7 +10514,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARSP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Relationship\\PbYFARSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10524,7 +10524,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10534,7 +10534,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASCC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10544,7 +10544,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASCP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10554,7 +10554,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10564,7 +10564,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASISC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10574,7 +10574,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASISP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10584,7 +10584,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10594,7 +10594,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASMC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10604,7 +10604,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASMP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10614,7 +10614,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10624,7 +10624,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASPC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10634,7 +10634,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASPIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10644,7 +10644,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASPM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10654,7 +10654,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASPS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10664,7 +10664,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10674,7 +10674,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASSC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10684,7 +10684,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYFASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASSP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Female\\Social\\PbYFASSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10694,7 +10694,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10704,7 +10704,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALCC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10714,7 +10714,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALCP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10724,7 +10724,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10734,7 +10734,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALISC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10744,7 +10744,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALISP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10754,7 +10754,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10764,7 +10764,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALMC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10774,7 +10774,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALMP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10784,7 +10784,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10794,7 +10794,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALPC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10804,7 +10804,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALPIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10814,7 +10814,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALPM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10824,7 +10824,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALPS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10834,7 +10834,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10844,7 +10844,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALSC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10854,7 +10854,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALSP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Leadership\\PbYMALSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE LIDERAN�A",
@@ -10864,7 +10864,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10874,7 +10874,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARCC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10884,7 +10884,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARCP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10894,7 +10894,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10904,7 +10904,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARISC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10914,7 +10914,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARISP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10924,7 +10924,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10934,7 +10934,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARMC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -10944,7 +10944,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARMP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10954,7 +10954,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTOS",
@@ -10964,7 +10964,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARPC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10974,7 +10974,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARPIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -10984,7 +10984,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARPM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -10994,7 +10994,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARPS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -11004,7 +11004,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -11014,7 +11014,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARSC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -11024,7 +11024,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARSP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Relationship\\PbYMARSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
@@ -11034,7 +11034,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11044,7 +11044,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASCC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASCC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11054,7 +11054,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASCP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASCP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11064,7 +11064,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11074,7 +11074,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASISC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASISC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11084,7 +11084,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASISP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASISP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11094,7 +11094,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11104,7 +11104,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASMC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASMC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11114,7 +11114,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASMP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASMP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11124,7 +11124,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11134,7 +11134,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASPC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASPC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11144,7 +11144,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASPIS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11154,7 +11154,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASPM.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASPM.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11164,7 +11164,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASPS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASPS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11174,7 +11174,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASS.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASS.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11184,7 +11184,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASSC.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASSC.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11194,7 +11194,7 @@ export const resultsA = [
   },
   {
     "filename": "PbYMASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASSP.txt",
+    "path": "ClassA\\Portuguese\\Youth\\Male\\Social\\PbYMASSP.txt",
     "contentStructured": [
       {
         "headline": "NECESSIDADES E DESEJOS SOCIAIS",
@@ -11204,7 +11204,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11250,7 +11250,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALCC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALCC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11296,7 +11296,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALCP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALCP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11342,7 +11342,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALIS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11388,7 +11388,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALISC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALISC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11434,7 +11434,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALISP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALISP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11480,7 +11480,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALM.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11526,7 +11526,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALMC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALMC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11572,7 +11572,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALMP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALMP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11618,7 +11618,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS MANDO",
@@ -11664,7 +11664,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALPC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALPC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11710,7 +11710,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALPIS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11756,7 +11756,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALPM.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALPM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11802,7 +11802,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALPS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALPS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y  DESEOS DE MANDO",
@@ -11848,7 +11848,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11894,7 +11894,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALSC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALSC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11940,7 +11940,7 @@ export const resultsA = [
   },
   {
     "filename": "SAALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Leadership\\SAALSP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Leadership\\SAALSP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -11986,7 +11986,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12028,7 +12028,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARCC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARCC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12070,7 +12070,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARCP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARCP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12112,7 +12112,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARIS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12154,7 +12154,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARISC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARISC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12196,7 +12196,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARISP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARISP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12238,7 +12238,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARM.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12284,7 +12284,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARMC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARMC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12326,7 +12326,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARMP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARMP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12368,7 +12368,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12410,7 +12410,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARPC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARPC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12452,7 +12452,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARPIS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12494,7 +12494,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARPM.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARPM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12536,7 +12536,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARPS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARPS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12578,7 +12578,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12620,7 +12620,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARSC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARSC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12662,7 +12662,7 @@ export const resultsA = [
   },
   {
     "filename": "SAARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Relationship\\SAARSP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Relationship\\SAARSP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -12704,7 +12704,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -12750,7 +12750,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASCC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASCC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -12796,7 +12796,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASCP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASCP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -12842,7 +12842,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASIS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -12888,7 +12888,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASISC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASISC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -12934,7 +12934,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASISP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASISP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -12980,7 +12980,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASM.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13026,7 +13026,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASMC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASMC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13072,7 +13072,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASMP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASMP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13118,7 +13118,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13164,7 +13164,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASPC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASPC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13210,7 +13210,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASPIS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13256,7 +13256,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASPM.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASPM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13302,7 +13302,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASPS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASPS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13348,7 +13348,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASS.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13394,7 +13394,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASSC.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASSC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13440,7 +13440,7 @@ export const resultsA = [
   },
   {
     "filename": "SAASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Adult\\Social\\SAASSP.txt",
+    "path": "ClassA\\Spanish\\Adult\\Social\\SAASSP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -13486,7 +13486,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13532,7 +13532,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALCC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALCC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13578,7 +13578,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALCP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALCP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13624,7 +13624,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALIS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13670,7 +13670,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALISC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALISC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13716,7 +13716,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALISP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALISP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13762,7 +13762,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALM.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13808,7 +13808,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALMC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALMC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13854,7 +13854,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALMP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALMP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13900,7 +13900,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13946,7 +13946,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALPC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALPC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -13992,7 +13992,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALPIS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -14038,7 +14038,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALPM.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALPM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -14084,7 +14084,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALPS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALPS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y  DESEOS DE MANDO",
@@ -14130,7 +14130,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -14176,7 +14176,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALSC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALSC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -14222,7 +14222,7 @@ export const resultsA = [
   },
   {
     "filename": "SYALSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Leadership\\SYALSP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Leadership\\SYALSP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE MANDO",
@@ -14268,7 +14268,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14310,7 +14310,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARCC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARCC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14352,7 +14352,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARCP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARCP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14394,7 +14394,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARIS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14436,7 +14436,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARISC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARISC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14478,7 +14478,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARISP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARISP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14520,7 +14520,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARM.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14562,7 +14562,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARMC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARMC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14604,7 +14604,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARMP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARMP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14646,7 +14646,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14688,7 +14688,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARPC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARPC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14730,7 +14730,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARPIS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14772,7 +14772,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARPM.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARPM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14814,7 +14814,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARPS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARPS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14856,7 +14856,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14898,7 +14898,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARSC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARSC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14940,7 +14940,7 @@ export const resultsA = [
   },
   {
     "filename": "SYARSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Relationship\\SYARSP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Relationship\\SYARSP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS DE RELACIONES",
@@ -14982,7 +14982,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15028,7 +15028,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASCC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASCC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASCC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15074,7 +15074,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASCP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASCP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASCP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15120,7 +15120,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASIS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15166,7 +15166,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASISC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASISC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASISC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15212,7 +15212,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASISP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASISP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASISP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15258,7 +15258,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASM.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15304,7 +15304,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASMC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASMC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASMC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15350,7 +15350,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASMP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASMP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASMP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15396,7 +15396,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15442,7 +15442,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASPC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASPC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASPC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15488,7 +15488,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASPIS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASPIS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASPIS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15534,7 +15534,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASPM",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASPM.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASPM.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15580,7 +15580,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASPS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASPS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASPS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15626,7 +15626,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASS",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASS.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASS.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15672,7 +15672,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASSC",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASSC.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASSC.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
@@ -15718,7 +15718,7 @@ export const resultsA = [
   },
   {
     "filename": "SYASSP",
-    "path": "C:\\Users\\sense\\Desktop\\rohring-projects\\widp-results-service\\src\\assets\\ClassA\\Spanish\\Youth\\Social\\SYASSP.txt",
+    "path": "ClassA\\Spanish\\Youth\\Social\\SYASSP.txt",
     "contentStructured": [
       {
         "headline": "NECESIDADES Y DESEOS SOCIALES",
