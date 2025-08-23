@@ -1,5 +1,5 @@
-import path from "path";
-import { pathToFileURL } from "url";
+import { resultsA } from "../../resources/results-data/results-a-2.js";
+import { resultsC } from "../../resources/results-data/results-c-2.js";
 
 const norm = (s) => (typeof s === "string" ? s.trim().toLowerCase() : "");
 
@@ -12,55 +12,28 @@ const filenameNoExt = (p) => {
   return dot >= 0 ? base.substring(0, dot) : base;
 };
 
+const splitSegs = (p) =>
+  String(p || "")
+    .split(/[/\\]+/)
+    .map((x) => x.toLowerCase())
+    .filter(Boolean);
+
 const pathIncludesAll = (entryPath, parts) => {
-  const lower = String(entryPath || "").toLowerCase();
+  const segs = splitSegs(entryPath);
   return parts.every((p) =>
-    p ? lower.includes(String(p).toLowerCase()) : true
+    p ? segs.includes(String(p).toLowerCase()) : true
   );
 };
 
 const hasGenderFolder = (records) =>
   records.some((r) => {
-    const p = String(r.path || "").toLowerCase();
-    return (
-      p.includes("/female/") ||
-      p.includes("/male/") ||
-      p.includes("female") ||
-      p.includes("male")
-    );
+    const segs = splitSegs(r.path);
+    return segs.includes("female") || segs.includes("male");
   });
 
 async function loadStructuredDataset(classDirectory) {
-  // Load per request (prefer dynamic import by file URL), with SSR-friendly fallback
   const isClassA = norm(classDirectory) === "classa";
-  try {
-    const baseDir = path.resolve(
-      path.join(
-        path.dirname(new URL(import.meta.url).pathname),
-        "../../resources/results-data"
-      )
-    );
-    const file = path.join(
-      baseDir,
-      isClassA ? "results-a-2.js" : "results-c-2.js"
-    );
-    const mod = await import(pathToFileURL(file).href);
-    return mod.resultsA || mod.resultsC || [];
-  } catch (e) {
-    // Fallback for bundlers: import by module specifier so assets are included in bundle
-    try {
-      if (isClassA) {
-        const mod = await import("../../resources/results-data/results-a-2.js");
-        return mod.resultsA || [];
-      } else {
-        const mod = await import("../../resources/results-data/results-c-2.js");
-        return mod.resultsC || [];
-      }
-    } catch (inner) {
-      console.error("Failed to load structured dataset", e, inner);
-      return [];
-    }
-  }
+  return isClassA ? resultsA : resultsC;
 }
 
 /**
@@ -88,7 +61,9 @@ export async function getStructuredContents(inputs) {
     // Gender filter only if present in dataset paths
     const candidates =
       hasGenderFolder(base) && gender
-        ? base.filter((r) => pathIncludesAll(r.path, [gender]))
+        ? base.filter((r) =>
+            splitSegs(r.path).includes(String(gender).toLowerCase())
+          )
         : base;
 
     let match = null;

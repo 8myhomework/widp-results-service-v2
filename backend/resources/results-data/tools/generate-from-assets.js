@@ -4,6 +4,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const iconv = require("iconv-lite");
 
 const ASSETS_ROOT = path.resolve(__dirname, "../../../../src/assets/ClassC");
 const ASSETS_BASE = path.resolve(__dirname, "../../../../src/assets");
@@ -110,7 +111,14 @@ function run() {
     process.exit(1);
   }
   const entries = files.map((f) => {
-    const raw = fs.readFileSync(f, "utf8");
+    const buf = fs.readFileSync(f);
+    let raw;
+    try {
+      raw = iconv.decode(buf, "utf8");
+      if (/\uFFFD/.test(raw)) raw = iconv.decode(buf, "win1252");
+    } catch {
+      raw = buf.toString("utf8");
+    }
     const html = ensureHtml(raw);
     const blocks = parseHtmlProfile(html);
     return {
