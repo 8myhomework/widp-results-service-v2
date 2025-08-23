@@ -23,7 +23,8 @@ export const generateFilePattern = (body) => {
   if (validationError) return validationError;
 
   // Sum values for each behavior area
-  const areaTotals = { L: 63, S: 61, R: 46 }; //TODO: revert this back to zeros
+  const areaTotals = { L: 0, S: 0, R: 0 };
+
   for (const answer of body.responseArray) {
     if (
       ["L", "S", "R"].includes(answer.behaviorArea) &&
@@ -83,13 +84,13 @@ export const generateFilePattern = (body) => {
   // Return the matched contents
   // TODO: needs the scores printed out
   let matchingContent = getMatchingContents(pdfBuildsArr);
-  let matchingContentArr = [];
-  matchingContent.map((content) => {
-    matchingContentArr.push(parseHtmlProfile(content));
-  });
+  // Parse each HTML content into iterable objects and flatten
+  const matchingContentArr = matchingContent
+    .map((content) => parseHtmlProfile(content))
+    .flat();
   let returnObject = {
     scores: areaTotals,
-    pdfContent: getMatchingContents(pdfBuildsArr),
+    pdfContent: matchingContent,
     friendly: matchingContentArr,
   };
 

@@ -1,25 +1,17 @@
 import { resultsContent } from "../../resources/results-data/result.js";
+import { temperaments as temperamentDefs } from "../../resources/behavior-areas/classifications.js";
 
-// Known temperament abbreviations (without category initial)
-const TEMPERAMENTS = new Set([
-  "C",
-  "CC",
-  "CP",
-  "IS",
-  "ISC",
-  "ISP",
-  "M",
-  "MC",
-  "MP",
-  "P",
-  "PC",
-  "PIS",
-  "PM",
-  "PS",
-  "S",
-  "SC",
-  "SP",
-]);
+// Known temperament abbreviations (without category initial), derived from classifications
+const TEMPERAMENT_ABBRS = temperamentDefs
+  .map((t) => String(t.abbreviation || "").toUpperCase())
+  .filter(Boolean);
+
+const TEMPERAMENTS = new Set(TEMPERAMENT_ABBRS);
+
+// For suffix matching, check longer abbreviations first (e.g., CC before C)
+const TEMPERAMENTS_BY_LENGTH = [...TEMPERAMENT_ABBRS].sort(
+  (a, b) => b.length - a.length
+);
 
 // Normalize directory labels to consistent casing for comparisons
 const norm = (s) => (typeof s === "string" ? s.trim().toLowerCase() : "");
@@ -39,10 +31,26 @@ const deriveTemperamentFromFile = (file, category) => {
   if (!file || !category) return null;
   const f = file.toUpperCase();
   const cat = category[0].toUpperCase();
-  for (const t of TEMPERAMENTS) {
+  for (const t of TEMPERAMENTS_BY_LENGTH) {
     if (f.endsWith(cat + t)) return t;
   }
   return null;
+};
+
+// Simple HTML detection and wrapping for consistency
+const isLikelyHtml = (s) => /<\s*\w+[^>]*>/.test(s);
+const escapeHtml = (s) =>
+  String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/\"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+const ensureHtml = (s) => {
+  if (typeof s !== "string" || s.trim() === "") return "";
+  if (isLikelyHtml(s.trim())) return s; // already HTML
+  const escaped = escapeHtml(s.trim());
+  return `<p>${escaped.replace(/\r?\n/g, "<br />")}</p>`;
 };
 
 /**
@@ -119,7 +127,7 @@ export const getMatchingContents = (inputs) => {
     }
 
     if (structuredMatch) {
-      matchedContents.push(structuredMatch.content);
+      matchedContents.push(ensureHtml(structuredMatch.content));
     } else {
       // Legacy exact filename match (case-insensitive)
       const normalizedFilename = (input.file || "").toLowerCase();
@@ -127,7 +135,7 @@ export const getMatchingContents = (inputs) => {
         (r) => r.filename.toLowerCase() === normalizedFilename
       );
       if (legacy) {
-        matchedContents.push(legacy.content);
+        matchedContents.push(ensureHtml(legacy.content));
       } else {
         console.warn(
           `Content not found for: class=${classKey}, cat=${category}, temp=${temperamentAbbr} (file=${input.file})`
@@ -142,7 +150,7 @@ export const getMatchingContents = (inputs) => {
         (r) => r.filename.toLowerCase() === extraFilename
       );
       if (extra) {
-        matchedContents.push(extra.content);
+        matchedContents.push(ensureHtml(extra.content));
       }
     }
   }

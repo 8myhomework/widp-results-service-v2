@@ -15,7 +15,11 @@ export class QuestionairePageComponent {
   questions: any[] = questionnaire;
   assessmentOptionsArr = assessmentOptions;
   pdfContent: any;
+  structuredContent: any;
+  scores: any;
   questionsForm: FormGroup;
+  responseTypeOptions = ["html", "json"];
+  show = false;
 
   constructor(
     private scorePdfMappingService: ScorePdfMappingService,
@@ -27,6 +31,7 @@ export class QuestionairePageComponent {
       ageRange: new FormControl(null, Validators.required),
       language: new FormControl(null, Validators.required),
       class: new FormControl(null, Validators.required),
+      responseType: new FormControl("html", Validators.required),
     });
     // Ensure questions is defined before iterating1
     (this.questions ?? []).forEach((q) => {
@@ -37,13 +42,34 @@ export class QuestionairePageComponent {
     });
   }
 
+  /**
+   * Collects form responses, builds the payload, selects the endpoint based on
+   * the response type (html/json), posts to the backend, and updates component state.
+   *
+   * @returns Array of answer objects used in the request body.
+   */
   getQuestionResponses(): { value: number; behaviorArea: "L" | "S" | "R" }[] {
+    const responses = this.collectResponses();
+    const payload = this.buildPayload(responses);
+    const isJson = this.isJsonResponse();
+    const endpoint = this.endpointForResponseType(isJson);
+    this.resetOutputs();
+    this.postContent(endpoint, payload, isJson);
+    return responses;
+  }
+
+  /**
+   * Iterates over all questions and reads the corresponding form control values.
+   *
+   * @returns Array of response entries with numeric value and behavior area key.
+   */
+  private collectResponses(): {
+    value: number;
+    behaviorArea: "L" | "S" | "R";
+  }[] {
     const responses: { value: number; behaviorArea: "L" | "S" | "R" }[] = [];
-
-    this.questions.forEach((q) => {
-      const controlName = `question_${q.id}`;
-      const control = this.questionsForm.get(controlName);
-
+    (this.questions ?? []).forEach((q: any) => {
+      const control = this.questionsForm.get(`question_${q.id}`);
       if (control) {
         responses.push({
           value: control.value,
@@ -51,27 +77,103 @@ export class QuestionairePageComponent {
         });
       }
     });
+    return responses;
+  }
 
-    let prepPost = {
-      language: this.questionsForm.value.language,
-      ageRange: this.questionsForm.value.ageRange,
-      gender: this.questionsForm.value.gender,
-      class: this.questionsForm.value.class,
+  /**
+   * Builds the request payload expected by the backend scoring/content endpoints.
+   *
+   * @param responses The collected question responses.
+   * @returns The payload including language, ageRange, gender, class, and responseArray.
+   */
+  private buildPayload(
+    responses: { value: number; behaviorArea: "L" | "S" | "R" }[]
+  ) {
+    const {
+      language,
+      ageRange,
+      gender,
+      class: selectedClass,
+    } = this.questionsForm.value;
+    return {
+      language,
+      ageRange,
+      gender,
+      class: selectedClass,
       responseArray: responses,
     };
-    const pdfBuild = this.scorePdfMappingService.generateFilePattern(prepPost);
-    console.log(pdfBuild);
-    this.http.post("/api/generate", prepPost).subscribe({
-      next: (response: any) => {
-        console.log(response.scores);
-        this.pdfContent = this.sanitizer.bypassSecurityTrustHtml(
-          response.pdfContent.join("")
-        );
-      },
-      error: (error) => {
-        console.error("Error generating PDF content:", error);
-      },
+  }
+
+  /**
+   * Indicates whether the selected responseType is JSON.
+   *
+   * @returns True if responseType === 'json'; otherwise false.
+   */
+  private isJsonResponse(): boolean {
+    return this.questionsForm.value.responseType === "json";
+  }
+
+  /**
+   * Resolves the API endpoint based on the desired response type.
+   *
+   * @param isJson Whether to request structured JSON content.
+   * @returns The endpoint string: '/api/content/structured' or '/api/content/html'.
+   */
+  private endpointForResponseType(isJson: boolean): string {
+    return isJson ? "/api/content/structured" : "/api/content/html";
+  }
+
+  /**
+   * Clears prior content and scores displayed in the UI before a new request.
+   */
+  private resetOutputs(): void {
+    this.pdfContent = null;
+    this.structuredContent = null;
+    this.scores = null;
+  }
+
+  /**
+   * Sends the request to the backend and delegates response handling.
+   *
+   * @param endpoint Target API endpoint.
+   * @param payload Request body conforming to backend schema.
+   * @param isJson Whether the expected response is structured JSON.
+   */
+  private postContent(endpoint: string, payload: any, isJson: boolean): void {
+    this.http.post(endpoint, payload).subscribe({
+      next: (response: any) => this.handleApiResponse(response, isJson),
+      error: (error) => this.handleApiError(error),
     });
-    return responses;
+  }
+
+  /**
+   * Updates component state from the backend response based on the response type.
+   *
+   * @param response The API response containing scores and content.
+   * @param isJson Whether to treat the content as structured JSON.
+   */
+  private handleApiResponse(response: any, isJson: boolean): void {
+    console.log(response);
+    this.scores = response?.scores;
+    if (isJson) {
+      this.structuredContent = response?.content;
+    } else {
+      const htmlJoined = Array.isArray(response?.content)
+        ? response.content.join("")
+        : "";
+      this.pdfContent = this.sanitizer.bypassSecurityTrustHtml(
+        response?.content
+      );
+      console.log(this.pdfContent);
+    }
+  }
+
+  /**
+   * Handles HTTP errors for content requests.
+   *
+   * @param error Error object from the HTTP client.
+   */
+  private handleApiError(error: any): void {
+    console.error("Error fetching content:", error);
   }
 }

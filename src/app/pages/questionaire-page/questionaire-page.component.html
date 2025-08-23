@@ -86,9 +86,27 @@
         </p>
       </div>
     </div>
+    <div class="basic-info-wrapper__inputs">
+      <label for="responseType">Response Type</label>
+      <select id="responseType" formControlName="responseType">
+        <option *ngFor="let type of responseTypeOptions" [value]="type">
+          {{ type }}
+        </option>
+      </select>
+      <div
+        *ngIf="
+          questionsForm.get('responseType').invalid &&
+          questionsForm.get('responseType').touched
+        "
+      >
+        <p *ngIf="questionsForm.get('responseType').hasError('required')">
+          type is required.
+        </p>
+      </div>
+    </div>
   </div>
 
-  <div class="questions" *ngFor="let q of questions">
+  <div style="display: none" class="questions" *ngFor="let q of questions">
     <p>
       <strong>Behavior Area:</strong> {{ q.behaviorArea }},
       <strong>Region:</strong> {{ q.region }}
