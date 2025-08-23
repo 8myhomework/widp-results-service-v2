@@ -13,6 +13,48 @@ const TARGET = path.resolve(__dirname, "../results-a-2.js");
 function parseHtmlProfile(html) {
   if (typeof html !== "string") return [];
   const result = [];
+  // Convert numbered paragraphs (1., 2., ...) into arrays for easier frontend use
+  function normalizeNumberedParagraph(paragraph) {
+    if (!paragraph || typeof paragraph !== "string") return paragraph;
+    const lines = paragraph
+      .split(/<br\s*\/?\>/i)
+      .map((s) => s.replace(/<[^>]+>/g, "").trim())
+      .filter(Boolean);
+    const numbered = lines.filter((l) => /^\s*\d+\./.test(l));
+    if (numbered.length >= 2) {
+      return numbered.map((l) => l.replace(/^\s*\d+\.\s*/, "").trim());
+    }
+    return paragraph;
+  }
+  // Extract KEY CHARACTERISTICS list from following columns, if present
+  function extractKeyCharacteristicsParagraph(fullHtml) {
+    try {
+      const pMatch = fullHtml.match(
+        /<p[^>]*>\s*KEY CHARACTERISTICS[^<]*<\/p>/i
+      );
+      if (!pMatch) return "";
+      const startIdx = pMatch.index + pMatch[0].length;
+      const afterP = fullHtml.slice(startIdx);
+      const untilNextP = afterP.split(/<p\b/i)[0] || afterP;
+      const cols =
+        untilNextP.match(
+          /<div[^>]*class=["'][^"']*\bcolumn\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/gi
+        ) || [];
+      const lines = [];
+      for (const col of cols) {
+        const inner = col.replace(/^<div[^>]*>/i, "").replace(/<\/div>$/i, "");
+        const parts = inner
+          .split(/<br\s*\/?\>/i)
+          .map((s) => s.replace(/<[^>]+>/g, "").trim())
+          .filter(Boolean);
+        lines.push(...parts);
+      }
+      return lines; // array of characteristics
+    } catch {
+      return [];
+    }
+  }
+  const keyCharsList = extractKeyCharacteristicsParagraph(html);
   let paragraphBlocks = html.match(/<p\b[^>]*>(.*?)<\/p>/gis);
   if (!paragraphBlocks) paragraphBlocks = [html];
   for (const block of paragraphBlocks) {
@@ -22,6 +64,33 @@ function parseHtmlProfile(html) {
       .replace(/\r?\n/g, "")
       .trim()
       .replace(/<(?!br\b)[^>]+>/gi, "");
+    // Detect pure numbered list paragraphs and merge with preceding SUMMARY OF ... when present
+    const rawLines = inner
+      .split(/<br\s*\/?\>/i)
+      .map((s) => s.replace(/<[^>]+>/g, "").trim())
+      .filter(Boolean);
+    const numberedLines = rawLines.filter((l) => /^\s*\d+\./.test(l));
+    const isPureNumberedList =
+      rawLines.length >= 2 && rawLines.length === numberedLines.length;
+    if (isPureNumberedList) {
+      const items = numberedLines.map((l) =>
+        l.replace(/^\s*\d+\.\s*/, "").trim()
+      );
+      const last = result[result.length - 1];
+      if (last && /\bSUMMARY OF\b/i.test(last.headline || "")) {
+        last.paragraph = items;
+      } else {
+        result.push({ headline: "", paragraph: items });
+      }
+      continue;
+    }
+    // Special-case: KEY CHARACTERISTICS headline should include the following columns as paragraph
+    if (/^\s*KEY CHARACTERISTICS/i.test(inner)) {
+      const headline = inner.replace(/:$/, "").toUpperCase();
+      const paragraph = Array.isArray(keyCharsList) ? keyCharsList : [];
+      result.push({ headline, paragraph });
+      continue;
+    }
     // If paragraph starts with a summary label, move it to headline
     const summaryMatch = inner.match(
       /^\s*((Summary of [^:]{1,100}:)|(Resumen de [^:]{1,100}:)|(Resumo de [^:]{1,100}:))/i
@@ -29,7 +98,9 @@ function parseHtmlProfile(html) {
     if (summaryMatch) {
       const rawHeadline = summaryMatch[1].replace(/:$/, "");
       const headline = rawHeadline.toUpperCase();
-      const paragraph = inner.slice(summaryMatch[0].length).trim();
+      const paragraph = normalizeNumberedParagraph(
+        inner.slice(summaryMatch[0].length).trim()
+      );
       result.push({ headline, paragraph });
       continue;
     }
@@ -38,9 +109,26 @@ function parseHtmlProfile(html) {
       .map((p) => p.trim())
       .filter(Boolean);
     if (parts.length >= 2) {
+      if (/^\s*\d+\./.test(parts[0])) {
+        const paragraph = normalizeNumberedParagraph(
+          parts.join(" <br /> ").trim()
+        );
+        if (
+          (Array.isArray(paragraph) && paragraph.length) ||
+          (!Array.isArray(paragraph) && paragraph)
+        )
+          result.push({ headline: "", paragraph });
+        continue;
+      }
       const headline = parts[0].replace(/:$/, "").toUpperCase();
-      const paragraph = parts.slice(1).join(" ").trim();
-      if (paragraph) result.push({ headline, paragraph });
+      const paragraph = normalizeNumberedParagraph(
+        parts.slice(1).join(" <br /> ").trim()
+      );
+      if (
+        (Array.isArray(paragraph) && paragraph.length) ||
+        (!Array.isArray(paragraph) && paragraph)
+      )
+        result.push({ headline, paragraph });
       continue;
     }
     const colonIdx = inner.indexOf(":");
@@ -50,8 +138,13 @@ function parseHtmlProfile(html) {
         .trim()
         .replace(/:$/, "")
         .toUpperCase();
-      const paragraph = inner.slice(colonIdx + 1).trim();
-      if (paragraph) {
+      const paragraph = normalizeNumberedParagraph(
+        inner.slice(colonIdx + 1).trim()
+      );
+      if (
+        (Array.isArray(paragraph) && paragraph.length) ||
+        (!Array.isArray(paragraph) && paragraph)
+      ) {
         result.push({ headline, paragraph });
         continue;
       }
