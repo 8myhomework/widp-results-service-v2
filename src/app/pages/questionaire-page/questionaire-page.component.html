@@ -106,7 +106,7 @@
     </div>
   </div>
 
-  <div style="display: none" class="questions" *ngFor="let q of questions">
+  <div class="questions" *ngFor="let q of questions">
     <p>
       <strong>Behavior Area:</strong> {{ q.behaviorArea }},
       <strong>Region:</strong> {{ q.region }}
@@ -120,6 +120,7 @@
       [formControlName]="'question_' + q.id"
       [id]="'question_' + q.id"
       [name]="'question_' + q.id"
+      [max]="q.options.length"
     />
   </div>
   <button type="submit">Submit</button>
