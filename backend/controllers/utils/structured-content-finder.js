@@ -38,6 +38,35 @@ async function loadStructuredDataset(classDirectory) {
   return Array.isArray(dataset) ? dataset : [];
 }
 
+// Runtime normalization for Portuguese label paragraphs like
+// "Sumário de fraquezas POTENCIAIS:" or "Sumário de valores PROVÁVEIS:"
+// Merge them into a single block with uppercase headline and attributes from the next block.
+function mergePortugueseSummaries(blocks) {
+  if (!Array.isArray(blocks)) return blocks;
+  const out = [];
+  for (let i = 0; i < blocks.length; i++) {
+    const cur = blocks[i] || {};
+    const next = blocks[i + 1] || null;
+    const isLabel =
+      !cur.headline &&
+      typeof cur.paragraph === "string" &&
+      /sum[áa]rio\s+de\s+(fraquezas\s+potenciais|valores\s+prov[áa]veis)\s*:?/i.test(
+        cur.paragraph
+      );
+    if (isLabel && next && Array.isArray(next.attributes)) {
+      const headline = cur.paragraph
+        .replace(/\s*:$/, "")
+        .trim()
+        .toLocaleUpperCase("pt");
+      out.push({ headline, paragraph: "", attributes: next.attributes });
+      i++; // skip merged next
+      continue;
+    }
+    out.push(cur);
+  }
+  return out;
+}
+
 /**
  * Matches inputs against the structured datasets and returns contentStructured arrays
  * or the string "content not found" when missing. Order is preserved.
@@ -83,7 +112,7 @@ export async function getStructuredContents(inputs) {
     }
 
     if (match && Array.isArray(match.contentStructured)) {
-      out.push(match.contentStructured);
+      out.push(mergePortugueseSummaries(match.contentStructured));
     } else {
       out.push("content not found");
     }

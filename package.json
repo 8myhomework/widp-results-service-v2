@@ -10,6 +10,8 @@
     "dev:ssr": "ng run widp-results-service:serve-ssr",
     "serve:ssr": "node dist/widp-results-service/server/main.js",
     "build:ssr": "ng build && ng run widp-results-service:server",
+    "normalize:3": "node backend/resources/results-data/tools/normalize-filenames.js",
+    "fixpt:3": "node backend/resources/results-data/tools/fix-pt-summaries-in-3.js",
     "prerender": "ng run widp-results-service:prerender"
   },
   "private": true,

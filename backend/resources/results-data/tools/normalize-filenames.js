@@ -6,6 +6,17 @@ const fs = require("fs");
 const path = require("path");
 
 const outDir = path.resolve(__dirname, "..");
+const logFile = path.join(outDir, "normalize-run.log");
+
+function flog(msg) {
+  try {
+    fs.appendFileSync(
+      logFile,
+      `[${new Date().toISOString()}] ${msg}\n`,
+      "utf8"
+    );
+  } catch (_) {}
+}
 
 const LANG_MAP = {
   english: "E",
@@ -105,16 +116,52 @@ function detectGenderInitial(entry) {
 
 function cleanContentStructured(arr) {
   if (!Array.isArray(arr)) return arr;
-  return arr.map((item) => {
-    const cleaned = {
+  // First pass: strip tags and normalize whitespace
+  const cleaned = arr.map((item) => {
+    const out = {
       headline: stripTags(item.headline || ""),
       paragraph: stripTags(item.paragraph || ""),
     };
     if (Array.isArray(item.attributes)) {
-      cleaned.attributes = item.attributes.map((x) => stripTags(x));
+      out.attributes = item.attributes.map((x) => stripTags(x));
     }
-    return cleaned;
+    return out;
   });
+
+  // Second pass: Portuguese fix — merge label paragraph "Sumário de fraquezas POTENCIAIS:" into next attributes block
+  let ptMerges = 0;
+  const result = [];
+  for (let i = 0; i < cleaned.length; i++) {
+    const cur = cleaned[i] || {};
+    const next = cleaned[i + 1] || null;
+    const hasPtSummaryLabel =
+      !cur.headline &&
+      typeof cur.paragraph === "string" &&
+      /sum[áa]rio\s+de\s+(fraquezas\s+potenciais|valores\s+prov[áa]veis)\s*:?/i.test(
+        cur.paragraph
+      );
+
+    if (hasPtSummaryLabel && next && Array.isArray(next.attributes)) {
+      // Build a single normalized block with uppercase headline and attributes from next
+      const headline = cur.paragraph
+        .replace(/\s*:$/, "")
+        .trim()
+        .toLocaleUpperCase("pt");
+      result.push({ headline, paragraph: "", attributes: next.attributes });
+      ptMerges++;
+      i++; // skip the next one since we've merged it
+      continue;
+    }
+    result.push(cur);
+  }
+  if (ptMerges > 0) {
+    // Best-effort progress signal when running the normalizer standalone
+    try {
+      console.log(`Applied Portuguese summary merges: ${ptMerges}`);
+    } catch (_) {}
+    flog(`Applied Portuguese summary merges: ${ptMerges}`);
+  }
+  return result;
 }
 
 function normalizeEntries(entry) {
@@ -154,11 +201,12 @@ function normalizeEntries(entry) {
 }
 
 function writeOut(filename, varName, data) {
-  const header = `// AUTO-GENERATED normalized dataset (-3)\n// Do not edit by hand.\n\nexport const ${varName} = `;
+  const stamp = new Date().toISOString();
+  const header = `// AUTO-GENERATED normalized dataset (-3)\n// Do not edit by hand.\n// Generated at: ${stamp}\n\nexport const ${varName} = `;
   const json = JSON.stringify(data, null, 2);
   const content = `${header}${json};\n`;
   fs.writeFileSync(path.join(outDir, filename), content, "utf8");
-  console.log(`Wrote ${data.length} entries to ${filename}`);
+  console.log(`Wrote ${data.length} entries to ${filename} at ${stamp}`);
 }
 
 function parseExportedArray(filePath, exportName) {
@@ -188,6 +236,10 @@ function parseExportedArray(filePath, exportName) {
 }
 
 function run() {
+  console.log(
+    "Starting normalization to -3 datasets (Portuguese fixes enabled)..."
+  );
+  flog("START normalizer run");
   const a2Path = path.join(outDir, "results-a-2.js");
   const c2Path = path.join(outDir, "results-c-2.js");
   const resultsA2 = parseExportedArray(a2Path, "resultsA");
@@ -219,6 +271,7 @@ function run() {
 
   writeOut("results-a-3.js", "resultsA", outAFinal);
   writeOut("results-c-3.js", "resultsC", outCFinal);
+  flog(`DONE write -3 files: A=${outAFinal.length}, C=${outCFinal.length}`);
 }
 
 run();

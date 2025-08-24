@@ -1,9 +1,10 @@
 // AUTO-GENERATED normalized dataset (-3)
 // Do not edit by hand.
+// Generated at: 2025-08-24T05:54:54.348Z
 
 export const resultsC = [
   {
-    "filename": "EAFCULTENGLISHLEADERSHIP",
+    "filename": "EAFCSLTENGLISHLEADERSHIP",
     "path": "ClassC\\English\\Adult\\Adult English Leadership.txt",
     "contentStructured": [
       {
@@ -21,7 +22,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAMCULTENGLISHLEADERSHIP",
+    "filename": "EAMCSLTENGLISHLEADERSHIP",
     "path": "ClassC\\English\\Adult\\Adult English Leadership.txt",
     "contentStructured": [
       {
@@ -39,7 +40,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAFCULTENGLISHOVERVIEW",
+    "filename": "EAFCSLTENGLISHOVERVIEW",
     "path": "ClassC\\English\\Adult\\Adult English Overview.txt",
     "contentStructured": [
       {
@@ -85,7 +86,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAMCULTENGLISHOVERVIEW",
+    "filename": "EAMCSLTENGLISHOVERVIEW",
     "path": "ClassC\\English\\Adult\\Adult English Overview.txt",
     "contentStructured": [
       {
@@ -131,7 +132,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAFCULTENGLISHRELATIONSHIP",
+    "filename": "EAFCSLTENGLISHRELATIONSHIP",
     "path": "ClassC\\English\\Adult\\Adult English Relationship.txt",
     "contentStructured": [
       {
@@ -145,7 +146,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAMCULTENGLISHRELATIONSHIP",
+    "filename": "EAMCSLTENGLISHRELATIONSHIP",
     "path": "ClassC\\English\\Adult\\Adult English Relationship.txt",
     "contentStructured": [
       {
@@ -159,7 +160,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAFCULTENGLISHSOCIAL",
+    "filename": "EAFCSLTENGLISHSOCIAL",
     "path": "ClassC\\English\\Adult\\Adult English Social.txt",
     "contentStructured": [
       {
@@ -173,7 +174,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAMCULTENGLISHSOCIAL",
+    "filename": "EAMCSLTENGLISHSOCIAL",
     "path": "ClassC\\English\\Adult\\Adult English Social.txt",
     "contentStructured": [
       {
@@ -187,7 +188,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAFCGLISHADULTINTRO",
+    "filename": "EAFCSLISHADULTINTRO",
     "path": "ClassC\\English\\Adult\\Female\\English Adult Intro.txt",
     "contentStructured": [
       {
@@ -229,7 +230,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAFCGLISHADULTLEADERSHIPINTRO",
+    "filename": "EAFCSLISHADULTLEADERSHIPINTRO",
     "path": "ClassC\\English\\Adult\\Female\\English Adult Leadership Intro.txt",
     "contentStructured": [
       {
@@ -247,7 +248,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAFCGLISHADULTRELATIONSHIPINTRO",
+    "filename": "EAFCSLISHADULTRELATIONSHIPINTRO",
     "path": "ClassC\\English\\Adult\\Female\\English Adult Relationship Intro.txt",
     "contentStructured": [
       {
@@ -261,7 +262,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAFCGLISHADULTSOCIALINTRO",
+    "filename": "EAFCSLISHADULTSOCIALINTRO",
     "path": "ClassC\\English\\Adult\\Female\\English Adult Social Intro.txt",
     "contentStructured": [
       {
@@ -7529,7 +7530,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAMCGLISHADULTINTRO",
+    "filename": "EAMCSLISHADULTINTRO",
     "path": "ClassC\\English\\Adult\\Male\\English Adult Intro.txt",
     "contentStructured": [
       {
@@ -7567,7 +7568,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAMCGLISHADULTLEADERSHIPINTRO",
+    "filename": "EAMCSLISHADULTLEADERSHIPINTRO",
     "path": "ClassC\\English\\Adult\\Male\\English Adult Leadership Intro.txt",
     "contentStructured": [
       {
@@ -7585,7 +7586,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAMCGLISHADULTRELATIONSHIPINTRO",
+    "filename": "EAMCSLISHADULTRELATIONSHIPINTRO",
     "path": "ClassC\\English\\Adult\\Male\\English Adult Relationship Intro.txt",
     "contentStructured": [
       {
@@ -7599,7 +7600,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EAMCGLISHADULTSOCIALINTRO",
+    "filename": "EAMCSLISHADULTSOCIALINTRO",
     "path": "ClassC\\English\\Adult\\Male\\English Adult Social Intro.txt",
     "contentStructured": [
       {
@@ -17589,7 +17590,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYFCGLISHYOUTHINTRO",
+    "filename": "EYFCSLISHYOUTHINTRO",
     "path": "ClassC\\English\\Youth\\Female\\English Youth Intro.txt",
     "contentStructured": [
       {
@@ -17643,7 +17644,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYFCGLISHYOUTHLEADERSHIPINTRO",
+    "filename": "EYFCSLISHYOUTHLEADERSHIPINTRO",
     "path": "ClassC\\English\\Youth\\Female\\English Youth Leadership Intro.txt",
     "contentStructured": [
       {
@@ -17661,7 +17662,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYFCGLISHYOUTHRELATIONSHIPINTRO",
+    "filename": "EYFCSLISHYOUTHRELATIONSHIPINTRO",
     "path": "ClassC\\English\\Youth\\Female\\English Youth Relationship Intro.txt",
     "contentStructured": [
       {
@@ -17675,7 +17676,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYFCGLISHYOUTHSOCIALINTRO",
+    "filename": "EYFCSLISHYOUTHSOCIALINTRO",
     "path": "ClassC\\English\\Youth\\Female\\English Youth Social Intro.txt",
     "contentStructured": [
       {
@@ -24771,7 +24772,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYMCGLISHYOUTHINTRO",
+    "filename": "EYMCSLISHYOUTHINTRO",
     "path": "ClassC\\English\\Youth\\Male\\English Youth Intro.txt",
     "contentStructured": [
       {
@@ -24825,7 +24826,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYMCGLISHYOUTHLEADERSHIPINTRO",
+    "filename": "EYMCSLISHYOUTHLEADERSHIPINTRO",
     "path": "ClassC\\English\\Youth\\Male\\English Youth Leadership Intro.txt",
     "contentStructured": [
       {
@@ -24843,7 +24844,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYMCGLISHYOUTHRELATIONSHIPINTRO",
+    "filename": "EYMCSLISHYOUTHRELATIONSHIPINTRO",
     "path": "ClassC\\English\\Youth\\Male\\English Youth Relationship Intro.txt",
     "contentStructured": [
       {
@@ -24857,7 +24858,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYMCGLISHYOUTHSOCIALINTRO",
+    "filename": "EYMCSLISHYOUTHSOCIALINTRO",
     "path": "ClassC\\English\\Youth\\Male\\English Youth Social Intro.txt",
     "contentStructured": [
       {
@@ -34907,7 +34908,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYFCUTHENGLISHLEADERSHIP",
+    "filename": "EYFCSTHENGLISHLEADERSHIP",
     "path": "ClassC\\English\\Youth\\Youth English Leadership.txt",
     "contentStructured": [
       {
@@ -34925,7 +34926,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYMCUTHENGLISHLEADERSHIP",
+    "filename": "EYMCSTHENGLISHLEADERSHIP",
     "path": "ClassC\\English\\Youth\\Youth English Leadership.txt",
     "contentStructured": [
       {
@@ -34943,7 +34944,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYFCUTHENGLISHOVERVIEW",
+    "filename": "EYFCSTHENGLISHOVERVIEW",
     "path": "ClassC\\English\\Youth\\Youth English Overview.txt",
     "contentStructured": [
       {
@@ -34989,7 +34990,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYMCUTHENGLISHOVERVIEW",
+    "filename": "EYMCSTHENGLISHOVERVIEW",
     "path": "ClassC\\English\\Youth\\Youth English Overview.txt",
     "contentStructured": [
       {
@@ -35035,7 +35036,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYFCUTHENGLISHRELATIONSHIP",
+    "filename": "EYFCSTHENGLISHRELATIONSHIP",
     "path": "ClassC\\English\\Youth\\Youth English Relationship.txt",
     "contentStructured": [
       {
@@ -35049,7 +35050,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYMCUTHENGLISHRELATIONSHIP",
+    "filename": "EYMCSTHENGLISHRELATIONSHIP",
     "path": "ClassC\\English\\Youth\\Youth English Relationship.txt",
     "contentStructured": [
       {
@@ -35063,7 +35064,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYFCUTHENGLISHSOCIAL",
+    "filename": "EYFCSTHENGLISHSOCIAL",
     "path": "ClassC\\English\\Youth\\Youth English Social.txt",
     "contentStructured": [
       {
@@ -35077,7 +35078,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "EYMCUTHENGLISHSOCIAL",
+    "filename": "EYMCSTHENGLISHSOCIAL",
     "path": "ClassC\\English\\Youth\\Youth English Social.txt",
     "contentStructured": [
       {
@@ -35091,7 +35092,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PAFCULTPORTUGUESELEADERSHIP",
+    "filename": "PAFCSLTPORTUGUESELEADERSHIP",
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Leadership.txt",
     "contentStructured": [
       {
@@ -35109,7 +35110,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PAMCULTPORTUGUESELEADERSHIP",
+    "filename": "PAMCSLTPORTUGUESELEADERSHIP",
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Leadership.txt",
     "contentStructured": [
       {
@@ -35127,7 +35128,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PAFCULTPORTUGUESEOVERVIEW",
+    "filename": "PAFCSLTPORTUGUESEOVERVIEW",
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Overview.txt",
     "contentStructured": [
       {
@@ -35173,7 +35174,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PAMCULTPORTUGUESEOVERVIEW",
+    "filename": "PAMCSLTPORTUGUESEOVERVIEW",
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Overview.txt",
     "contentStructured": [
       {
@@ -35219,7 +35220,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PAFCULTPORTUGUESERELATIONSHIP",
+    "filename": "PAFCSLTPORTUGUESERELATIONSHIP",
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Relationship.txt",
     "contentStructured": [
       {
@@ -35233,7 +35234,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PAMCULTPORTUGUESERELATIONSHIP",
+    "filename": "PAMCSLTPORTUGUESERELATIONSHIP",
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Relationship.txt",
     "contentStructured": [
       {
@@ -35247,7 +35248,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PAFCULTPORTUGUESESOCIAL",
+    "filename": "PAFCSLTPORTUGUESESOCIAL",
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Social.txt",
     "contentStructured": [
       {
@@ -35261,7 +35262,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PAMCULTPORTUGUESESOCIAL",
+    "filename": "PAMCSLTPORTUGUESESOCIAL",
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Social.txt",
     "contentStructured": [
       {
@@ -35332,11 +35333,7 @@ export const resultsC = [
         "paragraph": "Autoconfiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que as pessoas buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -35348,11 +35345,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -35423,11 +35416,7 @@ export const resultsC = [
         "paragraph": "Autoconfiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que as pessoas buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -35439,11 +35428,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -35514,11 +35499,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que as pessoas buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -35530,11 +35511,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -35605,11 +35582,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que as pessoas buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -35621,11 +35594,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -35703,11 +35672,7 @@ export const resultsC = [
         "paragraph": "Normalmente auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -35719,11 +35684,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -35801,11 +35762,7 @@ export const resultsC = [
         "paragraph": "Normalmente auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -35817,11 +35774,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -35892,11 +35845,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -35908,11 +35857,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -35983,11 +35928,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -35999,11 +35940,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -36073,11 +36010,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -36089,11 +36022,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -36163,11 +36092,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -36179,11 +36104,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -36261,11 +36182,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -36277,11 +36194,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -36359,11 +36272,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -36375,11 +36284,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -36450,11 +36355,7 @@ export const resultsC = [
         "paragraph": "Medo intenso de rejeição; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente. Obtém auto-estima por meio da precisão e da aplicação prática de seu trabalho; pode tornar-se defensivo se for criticado ou corrigido."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -36466,11 +36367,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -36541,11 +36438,7 @@ export const resultsC = [
         "paragraph": "Medo intenso de rejeição; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente. Obtém auto-estima por meio da precisão e da aplicação prática de seu trabalho; pode tornar-se defensivo se for criticado ou corrigido."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -36557,11 +36450,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -36632,11 +36521,7 @@ export const resultsC = [
         "paragraph": "Medo intenso de rejeição; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente. Obtém auto-estima por meio da precisão e da aplicação prática de seu trabalho; pode tornar-se defensivo se for criticado ou corrigido."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -36648,11 +36533,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -36723,11 +36604,7 @@ export const resultsC = [
         "paragraph": "Medo intenso de rejeição; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente. Obtém auto-estima por meio da precisão e da aplicação prática de seu trabalho; pode tornar-se defensivo se for criticado ou corrigido."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -36739,11 +36616,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -36821,11 +36694,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas; normalmente é acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -36837,11 +36706,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -36919,11 +36784,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas; normalmente é acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -36935,11 +36796,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -37010,11 +36867,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -37026,11 +36879,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -37101,11 +36950,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -37117,11 +36962,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -37199,11 +37040,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -37215,11 +37052,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -37297,11 +37130,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -37313,11 +37142,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -37395,11 +37220,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Necessita de garantias freqüentes de que é aceito por amigos e companheiros de trabalho. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -37411,11 +37232,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -37493,11 +37310,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Necessita de garantias freqüentes de que é aceito por amigos e companheiros de trabalho. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -37509,11 +37322,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -37591,11 +37400,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -37607,11 +37412,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -37689,11 +37490,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -37705,11 +37502,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -37787,11 +37580,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -37803,11 +37592,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -37885,11 +37670,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -37901,11 +37682,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -37972,11 +37749,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Permanece independente e produtivo quando seus esforços produzem aprovação e valorização das pessoas. A rejeição ou a crítica de outros podem precipitar seu comportamento dependente."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -37988,11 +37761,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -38059,11 +37828,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Permanece independente e produtivo quando seus esforços produzem aprovação e valorização das pessoas. A rejeição ou a crítica de outros podem precipitar seu comportamento dependente."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -38075,11 +37840,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -38150,11 +37911,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Permanece independente e produtivo quando seus esforços produzem aprovação e valorização das pessoas. A rejeição ou a crítica de outros podem precipitar seu comportamento dependente."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -38166,11 +37923,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -38241,11 +37994,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Permanece independente e produtivo quando seus esforços produzem aprovação e valorização das pessoas. A rejeição ou a crítica de outros podem precipitar seu comportamento dependente."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -38257,11 +38006,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -38339,11 +38084,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar algum medo de rejeição; pode ter dificuldade em assumir posições contrárias à opinião popular. Normalmente não teme a rejeição. Prefere receber a aprovação das pessoas; permanece estável mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso, resistente a mudanças.",
@@ -38355,11 +38096,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -38437,11 +38174,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar algum medo de rejeição; pode ter dificuldade em assumir posições contrárias à opinião popular. Normalmente não teme a rejeição. Prefere receber a aprovação das pessoas; permanece estável mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso, resistente a mudanças.",
@@ -38453,11 +38186,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -38524,11 +38253,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal nem necessita da aceitação de outros; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros com facilidade; desapercebido de que as pessoas buscam sua aprovação. Normalmente desapercebido de que alguns de seus comportamentos independentes poderiam acarretar dificuldades em seus relacionamentos interpessoais íntimos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -38540,11 +38265,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -38611,11 +38332,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal nem necessita da aceitação de outros; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros com facilidade; desapercebido de que as pessoas buscam sua aprovação. Normalmente desapercebido de que alguns de seus comportamentos independentes poderiam acarretar dificuldades em seus relacionamentos interpessoais íntimos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -38627,11 +38344,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -38697,11 +38410,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal nem necessita da aceitação de outros; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros com facilidade; desapercebido de que as pessoas buscam sua aprovação. Normalmente desapercebido de que alguns de seus comportamentos independentes poderiam acarretar dificuldades em seus relacionamentos interpessoais íntimos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -38713,11 +38422,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -38783,11 +38488,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal nem necessita da aceitação de outros; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros com facilidade; desapercebido de que as pessoas buscam sua aprovação. Normalmente desapercebido de que alguns de seus comportamentos independentes poderiam acarretar dificuldades em seus relacionamentos interpessoais íntimos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -38799,11 +38500,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -38877,11 +38574,7 @@ export const resultsC = [
         "paragraph": "Normalmente auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -38893,11 +38586,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -38971,11 +38660,7 @@ export const resultsC = [
         "paragraph": "Normalmente auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -38987,11 +38672,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -39058,11 +38739,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição àqueles que ama, quando na realidade é muito receptivo às pessoas. Afetuoso e fiel nos relacionamentos sólidos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -39074,11 +38751,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -39145,11 +38818,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição àqueles que ama, quando na realidade é muito receptivo às pessoas. Afetuoso e fiel nos relacionamentos sólidos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -39161,11 +38830,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -39232,11 +38897,7 @@ export const resultsC = [
         "paragraph": "Medo compulsivo de rejeição; sensível a indícios de que seus entes queridos o desaprovam. Direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição àqueles que ama, quando na realidade é muito receptivo às pessoas. Afetuoso e fiel nos relacionamentos consolidados."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -39248,11 +38909,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -39319,11 +38976,7 @@ export const resultsC = [
         "paragraph": "Medo compulsivo de rejeição; sensível a indícios de que seus entes queridos o desaprovam. Direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição àqueles que ama, quando na realidade é muito receptivo às pessoas. Afetuoso e fiel nos relacionamentos consolidados."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -39335,11 +38988,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -39413,11 +39062,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Geralmente confiante em relacionamentos íntimos. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -39429,11 +39074,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -39507,11 +39148,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Geralmente confiante em relacionamentos íntimos. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -39523,11 +39160,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -39594,11 +39227,7 @@ export const resultsC = [
         "paragraph": "Severo medo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros. Depende de seus poucos relacionamentos íntimos para satisfazer a todas as suas necessidades de aceitação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -39610,11 +39239,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -39681,11 +39306,7 @@ export const resultsC = [
         "paragraph": "Severo medo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros. Depende de seus poucos relacionamentos íntimos para satisfazer a todas as suas necessidades de aceitação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -39697,11 +39318,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -39768,11 +39385,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros. Depende de seus poucos relacionamentos íntimos para satisfazer a todas as suas necessidades de aceitação. Entretanto, apesar do amor expresso e das garantias dadas pelos outros, pode ser que nunca se sinta completamente amado e aceito por quem quer que seja."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -39784,11 +39397,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -39855,11 +39464,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros. Depende de seus poucos relacionamentos íntimos para satisfazer a todas as suas necessidades de aceitação. Entretanto, apesar do amor expresso e das garantias dadas pelos outros, pode ser que nunca se sinta completamente amado e aceito por quem quer que seja."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -39871,11 +39476,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -39949,11 +39550,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas; normalmente é acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -39965,11 +39562,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -40043,11 +39636,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas; normalmente é acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -40059,11 +39648,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -40130,11 +39715,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros. Não rejeita intencionalmente seus entes queridos, mas sua falta de envolvimento pode ser percebida por eles como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -40146,11 +39727,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -40217,11 +39794,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros. Não rejeita intencionalmente seus entes queridos, mas sua falta de envolvimento pode ser percebida por eles como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -40233,11 +39806,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -40311,11 +39880,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -40327,11 +39892,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -40405,11 +39966,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -40421,11 +39978,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -40499,11 +40052,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Tende a temer a rejeição dos que lhe são próximos. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -40515,11 +40064,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -40593,11 +40138,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Tende a temer a rejeição dos que lhe são próximos. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -40609,11 +40150,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -40687,11 +40224,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -40703,11 +40236,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -40781,11 +40310,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -40797,11 +40322,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -40875,11 +40396,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -40891,11 +40408,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -40969,11 +40482,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -40985,11 +40494,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -41056,11 +40561,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Pode sentir-se rejeitado sem garantias diárias de amor de seus relacionamentos íntimos. Se suas necessidades são frustradas, normalmente aplica-se mais diligentemente para obter aprovação; se rejeitado, rapidamente estabelece novos relacionamentos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -41072,11 +40573,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -41143,11 +40640,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Pode sentir-se rejeitado sem garantias diárias de amor de seus relacionamentos íntimos. Se suas necessidades são frustradas, normalmente aplica-se mais diligentemente para obter aprovação; se rejeitado, rapidamente estabelece novos relacionamentos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -41159,11 +40652,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -41230,11 +40719,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Pode sentir-se rejeitado sem garantias diárias de amor de seus relacionamentos íntimos. Se suas necessidades são frustradas, normalmente aplica-se mais diligentemente para obter aprovação; se rejeitado, rapidamente estabelece novos relacionamentos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -41246,11 +40731,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -41317,11 +40798,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Pode sentir-se rejeitado sem garantias diárias de amor de seus relacionamentos íntimos. Se suas necessidades são frustradas, normalmente aplica-se mais diligentemente para obter aprovação; se rejeitado, rapidamente estabelece novos relacionamentos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -41333,11 +40810,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -41410,11 +40883,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar medo de rejeição. Normalmente não teme a rejeição; confiante nos relacionamentos íntimos. Prefere receber a aprovação das pessoas; permanece estável mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -41426,11 +40895,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -41503,11 +40968,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar medo de rejeição. Normalmente não teme a rejeição; confiante nos relacionamentos íntimos. Prefere receber a aprovação das pessoas; permanece estável mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -41519,11 +40980,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -41594,11 +41051,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que as pessoas buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -41610,11 +41063,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -41685,11 +41134,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que as pessoas buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -41701,11 +41146,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -41776,11 +41217,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que as pessoas buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -41792,11 +41229,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -41867,11 +41300,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que as pessoas buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -41883,11 +41312,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; fortes habilidades de liderança.",
@@ -41965,11 +41390,7 @@ export const resultsC = [
         "paragraph": "Normalmente auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -41981,11 +41402,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -42063,11 +41480,7 @@ export const resultsC = [
         "paragraph": "Normalmente auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -42079,11 +41492,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -42154,11 +41563,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -42170,11 +41575,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -42245,11 +41646,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -42261,11 +41658,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -42336,11 +41729,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos; pode ser que nunca se sinta seguro de que é aceito por eles. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -42352,11 +41741,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -42427,11 +41812,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos; pode ser que nunca se sinta seguro de que é aceito por eles. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -42443,11 +41824,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -42525,11 +41902,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -42541,11 +41914,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -42623,11 +41992,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -42639,11 +42004,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -42714,11 +42075,7 @@ export const resultsC = [
         "paragraph": "Severo medo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -42730,11 +42087,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -42805,11 +42158,7 @@ export const resultsC = [
         "paragraph": "Severo medo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -42821,11 +42170,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -42896,11 +42241,7 @@ export const resultsC = [
         "paragraph": "Medo compulsivo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Nunca está convencido de que as pessoas gostam dele e que o aceitam sinceramente, apesar de lhe assegurarem; pode ser que jamais venha a sentir-se completamente seguro em qualquer relacionamento. Preocupa-se em não parecer incompetente e em ser criticado por seus erros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -42912,11 +42253,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -42987,11 +42324,7 @@ export const resultsC = [
         "paragraph": "Medo compulsivo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Nunca está convencido de que as pessoas gostam dele e que o aceitam sinceramente, apesar de lhe assegurarem; pode ser que jamais venha a sentir-se completamente seguro em qualquer relacionamento. Preocupa-se em não parecer incompetente e em ser criticado por seus erros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -43003,11 +42336,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -43085,11 +42414,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas; normalmente é acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -43101,11 +42426,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -43183,11 +42504,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas; normalmente é acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -43199,11 +42516,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -43274,11 +42587,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -43290,11 +42599,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -43365,11 +42670,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -43381,11 +42682,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -43463,11 +42760,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -43479,11 +42772,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -43561,11 +42850,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -43577,11 +42862,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -43659,11 +42940,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Necessita de garantias freqüentes de que é aceito por amigos e companheiros de trabalho. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -43675,11 +42952,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -43757,11 +43030,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Necessita de garantias freqüentes de que é aceito por amigos e companheiros de trabalho. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -43773,11 +43042,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -43855,11 +43120,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -43871,11 +43132,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -43953,11 +43210,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Sua atitude lógica pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -43969,11 +43222,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Intelectualmente bem dotado; habilidades criativas.",
@@ -44051,11 +43300,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -44067,11 +43312,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -44149,11 +43390,7 @@ export const resultsC = [
         "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -44165,11 +43402,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -44240,11 +43473,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Se rejeitado, rapidamente forma novas amizades."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -44256,11 +43485,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -44331,11 +43556,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Se rejeitado, rapidamente forma novas amizades."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -44347,11 +43568,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -44422,11 +43639,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Se rejeitado, rapidamente forma novas amizades."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -44438,11 +43651,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -44513,11 +43722,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Se rejeitado, rapidamente forma novas amizades."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -44529,11 +43734,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -44611,11 +43812,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar algum medo de rejeição; normalmente não teme a rejeição. Prefere receber a aprovação das pessoas; permanece estável mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso, resistente a mudanças.",
@@ -44627,11 +43824,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -44709,11 +43902,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar algum medo de rejeição; normalmente não teme a rejeição. Prefere receber a aprovação das pessoas; permanece estável mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso, resistente a mudanças.",
@@ -44725,11 +43914,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -44800,11 +43985,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que seus pares buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -44816,11 +43997,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -44891,11 +44068,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que seus pares buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -44907,11 +44080,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -44982,11 +44151,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que seus pares buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -44998,11 +44163,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -45073,11 +44234,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que seus pares buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -45089,11 +44246,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -45171,11 +44324,7 @@ export const resultsC = [
         "paragraph": "Tende a ser auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -45187,11 +44336,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -45269,11 +44414,7 @@ export const resultsC = [
         "paragraph": "Tende a ser auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -45285,11 +44426,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -45360,11 +44497,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -45376,11 +44509,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -45451,11 +44580,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -45467,11 +44592,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -45541,11 +44662,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -45557,11 +44674,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -45631,11 +44744,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -45647,11 +44756,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -45729,11 +44834,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -45745,11 +44846,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -45827,11 +44924,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -45843,11 +44936,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -45918,11 +45007,7 @@ export const resultsC = [
         "paragraph": "Medo intenso de rejeição; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente. Obtém auto-estima por meio da precisão e da aplicação prática de seu trabalho; pode tornar-se defensivo se for criticado ou corrigido."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -45934,11 +45019,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -46009,11 +45090,7 @@ export const resultsC = [
         "paragraph": "Medo intenso de rejeição; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente. Obtém auto-estima por meio da precisão e da aplicação prática de seu trabalho; pode tornar-se defensivo se for criticado ou corrigido."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -46025,11 +45102,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -46100,11 +45173,7 @@ export const resultsC = [
         "paragraph": "Medo intenso de rejeição; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente. Obtém auto-estima por meio da precisão e da aplicação prática de seu trabalho; pode tornar-se defensivo se for criticado ou corrigido."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -46116,11 +45185,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -46191,11 +45256,7 @@ export const resultsC = [
         "paragraph": "Medo intenso de rejeição; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente. Obtém auto-estima por meio da precisão e da aplicação prática de seu trabalho; pode tornar-se defensivo se for criticado ou corrigido."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -46207,11 +45268,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -46289,11 +45346,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Seu foco na racionalidade pode ser percebido como rejeição por algumas pessoas, apesar de ser normalmente acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -46305,11 +45358,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -46387,11 +45436,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Seu foco na racionalidade pode ser percebido como rejeição por algumas pessoas, apesar de ser normalmente acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -46403,11 +45448,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -46478,11 +45519,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -46494,11 +45531,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -46569,11 +45602,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -46585,11 +45614,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -46667,11 +45692,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -46683,11 +45704,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -46765,11 +45782,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -46781,11 +45794,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -46863,11 +45872,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Necessita de garantias freqüentes de que é aceito pelos amigos e pela família. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -46879,11 +45884,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -46961,11 +45962,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Necessita de garantias freqüentes de que é aceito pelos amigos e pela família. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -46977,11 +45974,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -47059,11 +46052,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Seu foco na racionalidade pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -47075,11 +46064,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -47157,11 +46142,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Seu foco na racionalidade pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -47173,11 +46154,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -47255,11 +46232,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Forte tendência de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -47271,11 +46244,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -47353,11 +46322,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Forte tendência de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -47369,11 +46334,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -47444,11 +46405,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Permanece independente e produtivo quando seus esforços produzem aprovação e valorização das pessoas. A rejeição ou a crítica de outros podem precipitar seu comportamento dependente."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -47460,11 +46417,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -47535,11 +46488,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Permanece independente e produtivo quando seus esforços produzem aprovação e valorização das pessoas. A rejeição ou a crítica de outros podem precipitar seu comportamento dependente."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -47551,11 +46500,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -47626,11 +46571,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Permanece independente e produtivo quando seus esforços produzem aprovação e valorização das pessoas. A rejeição ou a crítica de outros podem precipitar seu comportamento dependente."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -47642,11 +46583,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -47717,11 +46654,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Permanece independente e produtivo quando seus esforços produzem aprovação e valorização das pessoas. A rejeição ou a crítica de outros podem precipitar seu comportamento dependente."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -47733,11 +46666,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -47815,11 +46744,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar algum medo de rejeição; pode ter dificuldade em assumir posições contrárias à opinião popular. Normalmente não teme a rejeição. Prefere receber a aprovação das pessoas; pode demonstrar habilidade de se sentir seguro mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso, resistente a mudanças.",
@@ -47831,11 +46756,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -47913,11 +46834,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar algum medo de rejeição; pode ter dificuldade em assumir posições contrárias à opinião popular. Normalmente não teme a rejeição. Prefere receber a aprovação das pessoas; pode demonstrar habilidade de se sentir seguro mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso, resistente a mudanças.",
@@ -47929,11 +46846,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -48000,11 +46913,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal nem necessita da aceitação de outros; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer os esforços dos outros com facilidade; desapercebido de que seus pares buscam sua aprovação. Normalmente desapercebido de que alguns de seus comportamentos independentes poderiam acarretar dificuldades em seus relacionamentos interpessoais íntimos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -48016,11 +46925,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -48087,11 +46992,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal nem necessita da aceitação de outros; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer os esforços dos outros com facilidade; desapercebido de que seus pares buscam sua aprovação. Normalmente desapercebido de que alguns de seus comportamentos independentes poderiam acarretar dificuldades em seus relacionamentos interpessoais íntimos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -48103,11 +47004,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -48173,11 +47070,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal nem necessita da aceitação de outros; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer os esforços dos outros com facilidade; desapercebido de que seus pares buscam sua aprovação. Normalmente desapercebido de que alguns de seus comportamentos independentes poderiam acarretar dificuldades em seus relacionamentos interpessoais íntimos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -48189,11 +47082,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -48259,11 +47148,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal nem necessita da aceitação de outros; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer os esforços dos outros com facilidade; desapercebido de que seus pares buscam sua aprovação. Normalmente desapercebido de que alguns de seus comportamentos independentes poderiam acarretar dificuldades em seus relacionamentos interpessoais íntimos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -48275,11 +47160,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -48353,11 +47234,7 @@ export const resultsC = [
         "paragraph": "Tende a ser auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -48369,11 +47246,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -48447,11 +47320,7 @@ export const resultsC = [
         "paragraph": "Tende a ser auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -48463,11 +47332,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -48534,11 +47399,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição àqueles que ama, quando na realidade é muito receptivo às pessoas. Afetuoso e fiel nos relacionamentos sólidos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -48550,11 +47411,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -48621,11 +47478,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição àqueles que ama, quando na realidade é muito receptivo às pessoas. Afetuoso e fiel nos relacionamentos sólidos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -48637,11 +47490,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -48708,11 +47557,7 @@ export const resultsC = [
         "paragraph": "Medo compulsivo de rejeição; sensível a indícios de que seus entes queridos o desaprovam. Direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição àqueles que ama, quando na realidade é muito receptivo às pessoas. Afetuoso e fiel nos relacionamentos consolidados."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -48724,11 +47569,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -48795,11 +47636,7 @@ export const resultsC = [
         "paragraph": "Medo compulsivo de rejeição; sensível a indícios de que seus entes queridos o desaprovam. Direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição àqueles que ama, quando na realidade é muito receptivo às pessoas. Afetuoso e fiel nos relacionamentos consolidados."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -48811,11 +47648,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -48889,11 +47722,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Geralmente confiante em relacionamentos íntimos. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -48905,11 +47734,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -48983,11 +47808,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Geralmente confiante em relacionamentos íntimos. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -48999,11 +47820,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -49070,11 +47887,7 @@ export const resultsC = [
         "paragraph": "Severo medo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros. Depende de seus poucos relacionamentos íntimos para satisfazer a todas as suas necessidades de aceitação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -49086,11 +47899,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -49157,11 +47966,7 @@ export const resultsC = [
         "paragraph": "Severo medo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros. Depende de seus poucos relacionamentos íntimos para satisfazer a todas as suas necessidades de aceitação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -49173,11 +47978,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -49244,11 +48045,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros. Depende de seus poucos relacionamentos íntimos para satisfazer a todas as suas necessidades de aceitação. Entretanto, apesar do amor expresso e das garantias dadas pelos outros, pode ser que nunca se sinta completamente amado e aceito por quem quer que seja."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -49260,11 +48057,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -49331,11 +48124,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros. Depende de seus poucos relacionamentos íntimos para satisfazer a todas as suas necessidades de aceitação. Entretanto, apesar do amor expresso e das garantias dadas pelos outros, pode ser que nunca se sinta completamente amado e aceito por quem quer que seja."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -49347,11 +48136,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -49425,11 +48210,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Seu foco na racionalidade pode ser percebido como rejeição por algumas pessoas', apesar deste jovem ser normalmente acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -49441,11 +48222,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -49519,11 +48296,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Seu foco na racionalidade pode ser percebido como rejeição por algumas pessoas', apesar deste jovem ser normalmente acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -49535,11 +48308,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -49606,11 +48375,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros. Não rejeita intencionalmente seus entes queridos, mas sua falta de envolvimento pode ser percebida por eles como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -49622,11 +48387,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -49693,11 +48454,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros. Não rejeita intencionalmente seus entes queridos, mas sua falta de envolvimento pode ser percebida por eles como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -49709,11 +48466,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -49787,11 +48540,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -49803,11 +48552,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -49881,11 +48626,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -49897,11 +48638,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -49975,11 +48712,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Tende a temer a rejeição dos que lhe são próximos. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -49991,11 +48724,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -50069,11 +48798,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Tende a temer a rejeição dos que lhe são próximos. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -50085,11 +48810,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -50163,11 +48884,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Seu foco na racionalidade pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -50179,11 +48896,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -50257,11 +48970,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Seu foco na racionalidade pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -50273,11 +48982,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -50351,11 +49056,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Forte tendência de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -50367,11 +49068,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -50445,11 +49142,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Forte tendência de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -50461,11 +49154,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -50532,11 +49221,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Pode sentir-se rejeitado sem garantias diárias de amor de seus relacionamentos íntimos. Se suas necessidades são frustradas, normalmente aplica-se mais diligentemente para obter aprovação; se rejeitado, rapidamente estabelece novos relacionamentos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -50548,11 +49233,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -50619,11 +49300,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Pode sentir-se rejeitado sem garantias diárias de amor de seus relacionamentos íntimos. Se suas necessidades são frustradas, normalmente aplica-se mais diligentemente para obter aprovação; se rejeitado, rapidamente estabelece novos relacionamentos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -50635,11 +49312,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -50706,11 +49379,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Pode sentir-se rejeitado sem garantias diárias de amor de seus relacionamentos íntimos. Se suas necessidades são frustradas, normalmente aplica-se mais diligentemente para obter aprovação; se rejeitado, rapidamente estabelece novos relacionamentos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -50722,11 +49391,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -50793,11 +49458,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Pode sentir-se rejeitado sem garantias diárias de amor de seus relacionamentos íntimos. Se suas necessidades são frustradas, normalmente aplica-se mais diligentemente para obter aprovação; se rejeitado, rapidamente estabelece novos relacionamentos."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -50809,11 +49470,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -50887,11 +49544,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar medo de rejeição. Normalmente não teme a rejeição; confiante nos relacionamentos íntimos. Prefere receber a aprovação das pessoas, mas pode demonstrar habilidade de reter a auto-imagem e o respeito mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -50903,11 +49556,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -50981,11 +49630,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar medo de rejeição. Normalmente não teme a rejeição; confiante nos relacionamentos íntimos. Prefere receber a aprovação das pessoas, mas pode demonstrar habilidade de reter a auto-imagem e o respeito mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -50997,11 +49642,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -51072,11 +49713,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que seus pares buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -51088,11 +49725,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -51163,11 +49796,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que seus pares buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -51179,11 +49808,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -51250,11 +49875,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que seus pares buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -51266,11 +49887,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -51337,11 +49954,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que seus pares buscam sua aprovação."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; insensibilidade aos sentimentos das pessoas.",
@@ -51353,11 +49966,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Independente; forte aptidão para liderança.",
@@ -51435,11 +50044,7 @@ export const resultsC = [
         "paragraph": "Tende a ser auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -51451,11 +50056,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -51533,11 +50134,7 @@ export const resultsC = [
         "paragraph": "Tende a ser auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -51549,11 +50146,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -51624,11 +50217,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -51640,11 +50229,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -51715,11 +50300,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -51731,11 +50312,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -51806,11 +50383,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos; pode ser que nunca se sinta seguro de que é aceito por eles. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -51822,11 +50395,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -51897,11 +50466,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; direciona muito de seu comportamento para evitar rejeição e obter aceitação. Necessita de garantias freqüentes de amor e afeição dos que lhes são próximos; pode ser que nunca se sinta seguro de que é aceito por eles. Seu modo indireto pode comunicar rejeição aos outros, quando na realidade é muito receptivo às pessoas."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -51913,11 +50478,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; respondente às pessoas.",
@@ -51995,11 +50556,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -52011,11 +50568,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -52093,11 +50646,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; pode defender-se contra este medo por meio de sua atitude passiva e seu humor sarcástico. Aceita as pessoas sem tentar mudá-las. Raramente rejeita os outros, mas sua falta de envolvimento pode ser interpretada como rejeição."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -52109,11 +50658,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -52184,11 +50729,7 @@ export const resultsC = [
         "paragraph": "Severo medo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -52200,11 +50741,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -52275,11 +50812,7 @@ export const resultsC = [
         "paragraph": "Severo medo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente e em ser criticado por seus erros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -52291,11 +50824,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -52366,11 +50895,7 @@ export const resultsC = [
         "paragraph": "Medo compulsivo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Nunca está convencido de que as pessoas gostam dele e que o aceitam sinceramente, apesar de lhe assegurarem; pode ser que jamais venha a sentir-se completamente seguro em qualquer relacionamento. Preocupa-se em não parecer incompetente e em ser criticado por seus erros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -52382,11 +50907,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -52457,11 +50978,7 @@ export const resultsC = [
         "paragraph": "Medo compulsivo de rejeição; defensivo; evita pessoas e situações que o fazem sentir-se rejeitado. Nunca está convencido de que as pessoas gostam dele e que o aceitam sinceramente, apesar de lhe assegurarem; pode ser que jamais venha a sentir-se completamente seguro em qualquer relacionamento. Preocupa-se em não parecer incompetente e em ser criticado por seus erros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Temperamental; tendência a ser depressivo; pessimista.",
@@ -52473,11 +50990,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -52555,11 +51068,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Seu foco na racionalidade pode ser percebido como rejeição por algumas pessoas; normalmente é acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -52571,11 +51080,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -52653,11 +51158,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Normalmente adere às regras e às políticas como defesa para evitar cometer erros e ser criticado. Seu foco na racionalidade pode ser percebido como rejeição por algumas pessoas; normalmente é acolhedor para com os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -52669,11 +51170,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -52744,11 +51241,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -52760,11 +51253,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -52835,11 +51324,7 @@ export const resultsC = [
         "paragraph": "Normalmente não teme a rejeição nem necessita da aceitação de outros. Não leva a rejeição para o lado pessoal. Boa habilidade de fazer as pessoas se sentirem aceitas; raramente usa a rejeição contra os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Ritmo lento; falta de motivação; raramente faz mais do que o esperado.",
@@ -52851,11 +51336,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -52933,11 +51414,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -52949,11 +51426,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -53031,11 +51504,7 @@ export const resultsC = [
         "paragraph": "Auto-confiante. Não teme a rejeição de outros, nem necessita de sua aceitação; não leva a rejeição para o lado pessoal."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Não emotivo; orientado para tarefas ao invés de pessoas.",
@@ -53047,11 +51516,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Apto a ser calmo e estável; alegre; raramente agitado por pessoas ou situações.",
@@ -53125,11 +51590,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Necessita de garantias freqüentes de que é aceito pelos amigos e pela família. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -53141,11 +51602,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -53219,11 +51676,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Necessita de garantias freqüentes de que é aceito pelos amigos e pela família. Receptivo às pessoas; raramente rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Baixa auto-estima; inseguranças; medo de rejeição.",
@@ -53235,11 +51688,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Orientado para relacionamentos; sociável; respondente às pessoas.",
@@ -53317,11 +51766,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Seu foco na racionalidade pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -53333,11 +51778,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -53415,11 +51856,7 @@ export const resultsC = [
         "paragraph": "Alguma preocupação interior com a rejeição por outros; pode defender-se contra a rejeição mantendo distância na maioria dos relacionamentos. Seu foco na racionalidade pode ser percebida como rejeição por algumas pessoas. Pode defender-se de pessoas hostis ou não cooperativas usando sarcasmo ou humor."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Centrado em si mesmo; auto-protetor; evita envolvimento.",
@@ -53431,11 +51868,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Bom pensador; habilidades criativas.",
@@ -53513,11 +51946,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Forte tendência de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -53529,11 +51958,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -53611,11 +52036,7 @@ export const resultsC = [
         "paragraph": "Experimenta algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Se rejeitado, normalmente recupera-se com rapidez e esforça-se ainda mais por obter aprovação. Forte tendência de fazer as pessoas se sentirem aceitas; raramente as rejeita."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso; resistente a mudanças.",
@@ -53627,11 +52048,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; cordial e amistoso.",
@@ -53702,11 +52119,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Se rejeitado, rapidamente forma novas amizades."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -53718,11 +52131,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -53793,11 +52202,7 @@ export const resultsC = [
         "paragraph": "Forte medo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Se rejeitado, rapidamente forma novas amizades."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -53809,11 +52214,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -53884,11 +52285,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Se rejeitado, rapidamente forma novas amizades."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -53900,11 +52297,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -53975,11 +52368,7 @@ export const resultsC = [
         "paragraph": "Medo severo de rejeição; necessita de interação social intensa para satisfazer à sua constante necessidade de aprovação. Indisposto a ferir os outros, rejeitando-os; comunica amor e aceitação incondicionais. Se rejeitado, rapidamente forma novas amizades."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Falta de disciplina; desorganizado; atenção de pouca duração.",
@@ -53991,11 +52380,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Extrovertido; sociável; orientado para pessoas.",
@@ -54073,11 +52458,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar algum medo de rejeição; normalmente não teme a rejeição. Prefere receber a aprovação das pessoas, mas pode demonstrar habilidade de se sentir seguro mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso, resistente a mudanças.",
@@ -54089,11 +52470,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -54171,11 +52548,7 @@ export const resultsC = [
         "paragraph": "Sob certas circunstâncias, pode expressar algum medo de rejeição; normalmente não teme a rejeição. Prefere receber a aprovação das pessoas, mas pode demonstrar habilidade de se sentir seguro mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros."
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de fraquezas POTENCIAIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE FRAQUEZAS POTENCIAIS",
         "paragraph": "",
         "attributes": [
           "Teimoso, resistente a mudanças.",
@@ -54187,11 +52560,7 @@ export const resultsC = [
         ]
       },
       {
-        "headline": "",
-        "paragraph": "Sumário de valores PROVÁVEIS:"
-      },
-      {
-        "headline": "",
+        "headline": "SUMÁRIO DE VALORES PROVÁVEIS",
         "paragraph": "",
         "attributes": [
           "Sociável; orientado para pessoas; caloroso e amigável.",
@@ -54205,7 +52574,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PYFCUTHPORTUGUESELEADERSHIP",
+    "filename": "PYFCSTHPORTUGUESELEADERSHIP",
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Leadership.txt",
     "contentStructured": [
       {
@@ -54223,7 +52592,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PYMCUTHPORTUGUESELEADERSHIP",
+    "filename": "PYMCSTHPORTUGUESELEADERSHIP",
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Leadership.txt",
     "contentStructured": [
       {
@@ -54241,7 +52610,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PYFCUTHPORTUGUESEOVERVIEW",
+    "filename": "PYFCSTHPORTUGUESEOVERVIEW",
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Overview.txt",
     "contentStructured": [
       {
@@ -54287,7 +52656,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PYMCUTHPORTUGUESEOVERVIEW",
+    "filename": "PYMCSTHPORTUGUESEOVERVIEW",
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Overview.txt",
     "contentStructured": [
       {
@@ -54333,7 +52702,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PYFCUTHPORTUGUESERELATIONSHIP",
+    "filename": "PYFCSTHPORTUGUESERELATIONSHIP",
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Relationship.txt",
     "contentStructured": [
       {
@@ -54347,7 +52716,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PYMCUTHPORTUGUESERELATIONSHIP",
+    "filename": "PYMCSTHPORTUGUESERELATIONSHIP",
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Relationship.txt",
     "contentStructured": [
       {
@@ -54361,7 +52730,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PYFCUTHPORTUGUESESOCIAL",
+    "filename": "PYFCSTHPORTUGUESESOCIAL",
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Social.txt",
     "contentStructured": [
       {
@@ -54375,7 +52744,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "PYMCUTHPORTUGUESESOCIAL",
+    "filename": "PYMCSTHPORTUGUESESOCIAL",
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Social.txt",
     "contentStructured": [
       {
@@ -54389,7 +52758,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SAFCULTSPANISHLEADERSHIP",
+    "filename": "SAFCSLTSPANISHLEADERSHIP",
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Leadership.txt",
     "contentStructured": [
       {
@@ -54407,7 +52776,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SAMCULTSPANISHLEADERSHIP",
+    "filename": "SAMCSLTSPANISHLEADERSHIP",
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Leadership.txt",
     "contentStructured": [
       {
@@ -54425,7 +52794,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SAFCULTSPANISHOVERVIEW",
+    "filename": "SAFCSLTSPANISHOVERVIEW",
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Overview.txt",
     "contentStructured": [
       {
@@ -54471,7 +52840,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SAMCULTSPANISHOVERVIEW",
+    "filename": "SAMCSLTSPANISHOVERVIEW",
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Overview.txt",
     "contentStructured": [
       {
@@ -54517,7 +52886,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SAFCULTSPANISHRELEATIONSHIP",
+    "filename": "SAFCSLTSPANISHRELEATIONSHIP",
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Releationship.txt",
     "contentStructured": [
       {
@@ -54531,7 +52900,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SAMCULTSPANISHRELEATIONSHIP",
+    "filename": "SAMCSLTSPANISHRELEATIONSHIP",
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Releationship.txt",
     "contentStructured": [
       {
@@ -54545,7 +52914,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SAFCULTSPANISHSOCIAL",
+    "filename": "SAFCSLTSPANISHSOCIAL",
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Social.txt",
     "contentStructured": [
       {
@@ -54559,7 +52928,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SAMCULTSPANISHSOCIAL",
+    "filename": "SAMCSLTSPANISHSOCIAL",
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Social.txt",
     "contentStructured": [
       {
@@ -73495,7 +71864,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SYFCUTHSPANISHLEADERSHIP",
+    "filename": "SYFCSTHSPANISHLEADERSHIP",
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Leadership.txt",
     "contentStructured": [
       {
@@ -73513,7 +71882,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SYMCUTHSPANISHLEADERSHIP",
+    "filename": "SYMCSTHSPANISHLEADERSHIP",
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Leadership.txt",
     "contentStructured": [
       {
@@ -73531,7 +71900,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SYFCUTHSPANISHOVERVIEW",
+    "filename": "SYFCSTHSPANISHOVERVIEW",
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Overview.txt",
     "contentStructured": [
       {
@@ -73577,7 +71946,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SYMCUTHSPANISHOVERVIEW",
+    "filename": "SYMCSTHSPANISHOVERVIEW",
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Overview.txt",
     "contentStructured": [
       {
@@ -73623,7 +71992,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SYFCUTHSPANISHRELATIONSHIP",
+    "filename": "SYFCSTHSPANISHRELATIONSHIP",
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Relationship.txt",
     "contentStructured": [
       {
@@ -73637,7 +72006,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SYMCUTHSPANISHRELATIONSHIP",
+    "filename": "SYMCSTHSPANISHRELATIONSHIP",
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Relationship.txt",
     "contentStructured": [
       {
@@ -73651,7 +72020,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SYFCUTHSPANISHSOCIAL",
+    "filename": "SYFCSTHSPANISHSOCIAL",
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Social.txt",
     "contentStructured": [
       {
@@ -73665,7 +72034,7 @@ export const resultsC = [
     ]
   },
   {
-    "filename": "SYMCUTHSPANISHSOCIAL",
+    "filename": "SYMCSTHSPANISHSOCIAL",
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Social.txt",
     "contentStructured": [
       {
