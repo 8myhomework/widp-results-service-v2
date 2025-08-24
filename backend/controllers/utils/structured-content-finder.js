@@ -1,5 +1,6 @@
-import { resultsA } from "../../resources/results-data/results-a-2.js";
-import { resultsC } from "../../resources/results-data/results-c-2.js";
+// Enforce normalized (-3) datasets only
+import { resultsA as resultsA3 } from "../../resources/results-data/results-a-3.js";
+import { resultsC as resultsC3 } from "../../resources/results-data/results-c-3.js";
 
 const norm = (s) => (typeof s === "string" ? s.trim().toLowerCase() : "");
 
@@ -33,7 +34,8 @@ const hasGenderFolder = (records) =>
 
 async function loadStructuredDataset(classDirectory) {
   const isClassA = norm(classDirectory) === "classa";
-  return isClassA ? resultsA : resultsC;
+  const dataset = isClassA ? resultsA3 : resultsC3;
+  return Array.isArray(dataset) ? dataset : [];
 }
 
 /**

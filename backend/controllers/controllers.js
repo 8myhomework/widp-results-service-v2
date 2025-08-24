@@ -31,8 +31,9 @@ export const contentStructured = async (req, res) => {
       const { language, ageRange, gender, class: klass } = req.body || {};
       const langLower = String(language || "").toLowerCase();
       const classLower = String(klass || "").toLowerCase();
-      const needsGender = classLower === "a" && langLower === "english";
-      const needsClass = classLower === "a" && langLower !== "portuguese";
+      // For canonical naming, include gender when provided and always include class initial
+      const includeGender = Boolean(gender);
+      const includeClass = true;
       const langInitial = (language || "")[0]?.toLowerCase() || "";
       const ageInitial = (ageRange || "")[0]?.toLowerCase() || "";
       const genderInitial = gender ? String(gender)[0].toLowerCase() : "";
@@ -52,8 +53,8 @@ export const contentStructured = async (req, res) => {
         const catInitial = category[0].toLowerCase();
 
         let pattern = langInitial + ageInitial;
-        if (needsGender) pattern += genderInitial;
-        if (needsClass) pattern += classInitial;
+        if (includeGender) pattern += genderInitial;
+        if (includeClass) pattern += classInitial;
         pattern += catInitial + temperamentAbbr;
 
         return {
