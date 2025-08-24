@@ -140,7 +140,10 @@ export class QuestionairePageComponent {
    */
   private postContent(endpoint: string, payload: any, isJson: boolean): void {
     this.http.post(endpoint, payload).subscribe({
-      next: (response: any) => this.handleApiResponse(response, isJson),
+      next: (response: any) => {
+        console.log(response);
+        this.handleApiResponse(response, isJson);
+      },
       error: (error) => this.handleApiError(error),
     });
   }
@@ -155,6 +158,7 @@ export class QuestionairePageComponent {
     this.scores = response?.scores;
     if (isJson) {
       this.structuredContent = response?.content;
+      console.log(this.structuredContent);
     } else {
       const htmlJoined = Array.isArray(response?.content)
         ? response.content.join("")

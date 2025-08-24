@@ -133,12 +133,10 @@
     *ngIf="questionsForm.value.responseType === 'json'"
     class="results-display"
   >
-    <div *ngFor="let item of structuredContent">
-      <div *ngFor="let info of item">
-        <h2>{{ info?.headline }}</h2>
-        <p *ngFor="let attribute of info.attributes">{{ attribute }}</p>
-        <p>{{ info?.paragraph }}</p>
-      </div>
+    <div *ngFor="let item of structuredContent?.social">
+      <h2>{{ item?.headline }}</h2>
+      <p *ngFor="let attribute of item.attributes">{{ attribute }}</p>
+      <p>{{ item?.paragraph }}</p>
     </div>
   </div>
 </form>

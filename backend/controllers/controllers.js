@@ -70,7 +70,29 @@ export const contentStructured = async (req, res) => {
     }
 
     const structured = await getStructuredContents(builtInputs);
-    return res.json({ scores: payload.scores, content: structured });
+
+    // Map results to named buckets for frontend clarity
+    const contentByCategory = {
+      social: undefined,
+      leadership: undefined,
+      relationship: undefined,
+    };
+
+    for (let i = 0; i < builtInputs.length; i++) {
+      const cat = String(builtInputs[i]?.categoryDirectory || "").toLowerCase();
+      if (cat === "social" || cat === "leadership" || cat === "relationship") {
+        contentByCategory[cat] = structured[i];
+      }
+    }
+
+    // Ensure all keys exist even if a category was missing; default to "content not found"
+    for (const key of ["social", "leadership", "relationship"]) {
+      if (typeof contentByCategory[key] === "undefined") {
+        contentByCategory[key] = "content not found";
+      }
+    }
+
+    return res.json({ scores: payload.scores, content: contentByCategory });
   } catch (err) {
     console.error("contentStructured error:", err);
     return res
