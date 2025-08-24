@@ -8,7 +8,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Adult\\Adult English Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Leadership Profile",
         "paragraph": "The Adult Leadership Profile identifies the individual's ability to provide leadership, make decisions and assume responsibilities. This profile outlines the individual's needs and desires for independence, achievement and recognition. Since Leadership needs and desires are expressed through socializing with people, the Leadership Profile should not be evaluated alone. It should be interpreted with either the Social Profile or the Relationship Profile."
       },
       {
@@ -26,7 +26,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Adult\\Adult English Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Leadership Profile",
         "paragraph": "The Adult Leadership Profile identifies the individual's ability to provide leadership, make decisions and assume responsibilities. This profile outlines the individual's needs and desires for independence, achievement and recognition. Since Leadership needs and desires are expressed through socializing with people, the Leadership Profile should not be evaluated alone. It should be interpreted with either the Social Profile or the Relationship Profile."
       },
       {
@@ -136,7 +136,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Adult\\Adult English Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Relationship Profile",
         "paragraph": "The Adult Relationship Profile identifies the individual's preferences for emotional involvement and shared affection on a one-to-one basis. This profile outlines the individual's needs and desires for emotional sharing and relationships. For most people, the Relationship Profile is the dominant pattern that influences behavior in the Social and Leadership areas."
       },
       {
@@ -150,7 +150,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Adult\\Adult English Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Relationship Profile",
         "paragraph": "The Adult Relationship Profile identifies the individual's preferences for emotional involvement and shared affection on a one-to-one basis. This profile outlines the individual's needs and desires for emotional sharing and relationships. For most people, the Relationship Profile is the dominant pattern that influences behavior in the Social and Leadership areas."
       },
       {
@@ -34912,7 +34912,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Youth\\Youth English Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Leadership Profile",
         "paragraph": "The Youth Leadership Profile identifies the youth's potential ability to provide leadership, make decisions and assume responsibilities as they mature. This profile outlines the youth's needs and desires for independence, achievement and recognition. Since Leadership needs and desires are expressed through socializing with people, the Leadership Profile should not be evaluated alone. It should be interpreted with either the Social Profile or the Relationship Profile."
       },
       {
@@ -34930,7 +34930,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Youth\\Youth English Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Leadership Profile",
         "paragraph": "The Youth Leadership Profile identifies the youth's potential ability to provide leadership, make decisions and assume responsibilities as they mature. This profile outlines the youth's needs and desires for independence, achievement and recognition. Since Leadership needs and desires are expressed through socializing with people, the Leadership Profile should not be evaluated alone. It should be interpreted with either the Social Profile or the Relationship Profile."
       },
       {
@@ -35040,7 +35040,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Youth\\Youth English Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Relationship Profile",
         "paragraph": "The Youth Relationship Profile identifies the youth's preferences for emotional involvement and shared affection on a one-to-one basis. This profile outlines the youth's needs and desires for emotional sharing and relationships. For most people, the Relationship Profile is the dominant pattern that influences behavior in the Social and Leadership areas."
       },
       {
@@ -35054,7 +35054,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Youth\\Youth English Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Relationship Profile",
         "paragraph": "The Youth Relationship Profile identifies the youth's preferences for emotional involvement and shared affection on a one-to-one basis. This profile outlines the youth's needs and desires for emotional sharing and relationships. For most people, the Relationship Profile is the dominant pattern that influences behavior in the Social and Leadership areas."
       },
       {
@@ -35096,7 +35096,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil de Liderança",
         "paragraph": "O Perfil de Liderança identifica a habilidade do indivíduo para prover liderança, tomar decisões e assumir responsabilidades. Este perfil delineia as necessidades e desejos do indivíduo com respeito a independência, realização e reconhecimento. Como as necessidades e os desejos de liderança são expressos através da socialização com pessoas, o Perfil de Liderança não deve ser avaliado isoladamente. Ele deve ser interpretado juntamente com o Perfil Social ou com o Perfil de Relacionamento."
       },
       {
@@ -35114,7 +35114,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil de Liderança",
         "paragraph": "O Perfil de Liderança identifica a habilidade do indivíduo para prover liderança, tomar decisões e assumir responsabilidades. Este perfil delineia as necessidades e desejos do indivíduo com respeito a independência, realização e reconhecimento. Como as necessidades e os desejos de liderança são expressos através da socialização com pessoas, o Perfil de Liderança não deve ser avaliado isoladamente. Ele deve ser interpretado juntamente com o Perfil Social ou com o Perfil de Relacionamento."
       },
       {
@@ -35224,7 +35224,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil de Relacionamento",
         "paragraph": "O Perfil de Relacionamento identifica as preferências do indivíduo relativas ao envolvimento emocional e à afeição compartilhada pessoa-a-pessoa. Este perfil delineia as necessidades e desejos do indivíduo quanto ao compartilhamento de emoções e aos relacionamentos emocionais. Para a maioria das pessoas, o Perfil de Relacionamento é o padrão dominante que influencia o comportamento nas áreas Social e de Liderança."
       },
       {
@@ -35238,7 +35238,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil de Relacionamento",
         "paragraph": "O Perfil de Relacionamento identifica as preferências do indivíduo relativas ao envolvimento emocional e à afeição compartilhada pessoa-a-pessoa. Este perfil delineia as necessidades e desejos do indivíduo quanto ao compartilhamento de emoções e aos relacionamentos emocionais. Para a maioria das pessoas, o Perfil de Relacionamento é o padrão dominante que influencia o comportamento nas áreas Social e de Liderança."
       },
       {
@@ -35252,7 +35252,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil Social",
         "paragraph": "O Perfil Social de Adulto identifica a orientação social geral. Este perfil delineia as necessidades e os desejos do indivíduo com respeito a amizades, associações de trabalho/carreia e outras relações casuais. Comparando-se o Perfil Social com a situação atual da vida do indivíduo, você pode identificar áreas de conflito e ajudar o indivíduo a conquistar um nível confortável de contato interpessoal no ambiente social ou de trabalho."
       },
       {
@@ -35266,7 +35266,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Adult\\Adult Portuguese Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil Social",
         "paragraph": "O Perfil Social de Adulto identifica a orientação social geral. Este perfil delineia as necessidades e os desejos do indivíduo com respeito a amizades, associações de trabalho/carreia e outras relações casuais. Comparando-se o Perfil Social com a situação atual da vida do indivíduo, você pode identificar áreas de conflito e ajudar o indivíduo a conquistar um nível confortável de contato interpessoal no ambiente social ou de trabalho."
       },
       {
@@ -52578,7 +52578,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil de Liderança",
         "paragraph": "O Perfil de Liderança identifica a habilidade potencial do jovem para prover liderança, tomar decisões e assumir responsabilidades à medida em que amadurece. Este perfil delineia as necessidades e desejos do jovem com respeito a independência, realização e reconhecimento. Como as necessidades e os desejos de liderança são expressos através da socialização com pessoas, o Perfil de Liderança não deve ser avaliado isoladamente. Ele deve ser interpretado juntamente com o Perfil Social ou com o Perfil de Relacionamento."
       },
       {
@@ -52596,7 +52596,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil de Liderança",
         "paragraph": "O Perfil de Liderança identifica a habilidade potencial do jovem para prover liderança, tomar decisões e assumir responsabilidades à medida em que amadurece. Este perfil delineia as necessidades e desejos do jovem com respeito a independência, realização e reconhecimento. Como as necessidades e os desejos de liderança são expressos através da socialização com pessoas, o Perfil de Liderança não deve ser avaliado isoladamente. Ele deve ser interpretado juntamente com o Perfil Social ou com o Perfil de Relacionamento."
       },
       {
@@ -52706,7 +52706,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil de Relacionamento",
         "paragraph": "O Perfil de Relacionamento identifica as preferências do jovem relativas ao envolvimento emocional e à afeição compartilhada pessoa-a-pessoa. Este perfil delineia as necessidades e desejos do jovem quanto ao compartilhamento de emoções e aos relacionamentos. Para a maioria das pessoas, o Perfil de Relacionamento é o padrão dominante que influencia o comportamento nas áreas Social e de Liderança."
       },
       {
@@ -52720,7 +52720,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil de Relacionamento",
         "paragraph": "O Perfil de Relacionamento identifica as preferências do jovem relativas ao envolvimento emocional e à afeição compartilhada pessoa-a-pessoa. Este perfil delineia as necessidades e desejos do jovem quanto ao compartilhamento de emoções e aos relacionamentos. Para a maioria das pessoas, o Perfil de Relacionamento é o padrão dominante que influencia o comportamento nas áreas Social e de Liderança."
       },
       {
@@ -52734,7 +52734,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil Social",
         "paragraph": "O Perfil Social de Jovem identifica a orientação social geral. Este perfil delineia as necessidades e os desejos do jovem com respeito a amizades, associações escolares e outras relações casuais. Comparando-se o Perfil Social com a situação atual da vida do jovem, você pode identificar áreas de conflito e ajudar o indivíduo a conquistar um nível confortável de contato interpessoal no ambiente doméstico, social ou escolar."
       },
       {
@@ -52748,7 +52748,7 @@ export const resultsC = [
     "path": "ClassC\\Portuguese\\Youth\\Youth Portuguese Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Perfil Social",
         "paragraph": "O Perfil Social de Jovem identifica a orientação social geral. Este perfil delineia as necessidades e os desejos do jovem com respeito a amizades, associações escolares e outras relações casuais. Comparando-se o Perfil Social com a situação atual da vida do jovem, você pode identificar áreas de conflito e ajudar o indivíduo a conquistar um nível confortável de contato interpessoal no ambiente doméstico, social ou escolar."
       },
       {
@@ -52762,7 +52762,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato de dotes de mando",
         "paragraph": "El Retrato de dotes de mando (Iniciativa o Control) identifica la posibilidad del joven de ser líder, hacer decisiones y asumir responsabilidades mientras madure. Este retrato subraya las necesidades y los deseos del individuo de independencia, éxito y reconocimiento. Ya que las necesidades y los deseos de mando se expresan a través de la socialización con la gente, el Retrato de dotes de mando no debe evaluarse solo. Debe interpretarse con o el Retrato Social o el Retrato de Relaciones."
       },
       {
@@ -52780,7 +52780,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato de dotes de mando",
         "paragraph": "El Retrato de dotes de mando (Iniciativa o Control) identifica la posibilidad del joven de ser líder, hacer decisiones y asumir responsabilidades mientras madure. Este retrato subraya las necesidades y los deseos del individuo de independencia, éxito y reconocimiento. Ya que las necesidades y los deseos de mando se expresan a través de la socialización con la gente, el Retrato de dotes de mando no debe evaluarse solo. Debe interpretarse con o el Retrato Social o el Retrato de Relaciones."
       },
       {
@@ -52918,7 +52918,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato Social",
         "paragraph": "El Retrato Social (Interacción o Inclusión) identifica la orientación social general. Este retrato subraya las necesidades y deseos del joven en la amistad, asociaciones escolares y otras relaciones casuales. Al comparar el Retrato Social con la situación actual de la vida del joven, se pueden encontrar las áreas de conflicto y ayudar al individuo a lograr un nivel cómodo de contacto interpersonal en el hogar, en la escuela o socialmente."
       },
       {
@@ -52932,7 +52932,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Adult\\Adult Spanish Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato Social",
         "paragraph": "El Retrato Social (Interacción o Inclusión) identifica la orientación social general. Este retrato subraya las necesidades y deseos del joven en la amistad, asociaciones escolares y otras relaciones casuales. Al comparar el Retrato Social con la situación actual de la vida del joven, se pueden encontrar las áreas de conflicto y ayudar al individuo a lograr un nivel cómodo de contacto interpersonal en el hogar, en la escuela o socialmente."
       },
       {
@@ -71868,7 +71868,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato de dotes de mando",
         "paragraph": "El Retrato de dotes de mando (Iniciativa o Control) identifica la posibilidad del joven de ser líder, hacer decisiones y asumir responsabilidades mientras madure. Este retrato subraya las necesidades y los deseos del individuo de independencia, éxito y reconocimiento. Ya que las necesidades y los deseos de mando se expresan a través de la socialización con la gente, el Retrato de dotes de mando no debe evaluarse solo. Debe interpretarse con o el Retrato Social o el Retrato de Relaciones."
       },
       {
@@ -71886,7 +71886,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Leadership.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato de dotes de mando",
         "paragraph": "El Retrato de dotes de mando (Iniciativa o Control) identifica la posibilidad del joven de ser líder, hacer decisiones y asumir responsabilidades mientras madure. Este retrato subraya las necesidades y los deseos del individuo de independencia, éxito y reconocimiento. Ya que las necesidades y los deseos de mando se expresan a través de la socialización con la gente, el Retrato de dotes de mando no debe evaluarse solo. Debe interpretarse con o el Retrato Social o el Retrato de Relaciones."
       },
       {
@@ -71996,7 +71996,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato de Relaciones",
         "paragraph": "El Retrato de Relaciones (Intimidad o Afecto) identifica las preferencias del joven para el envolvimiento emocional y el afecto compartido a un nivel individual. Este retrato subraya las necesidades y los deseos del joven de compartir emociones y en cuanto a sus relaciones. Para la mayoría de la gente, el Retrato de Relaciones es el patrón dominante que influye el comportamiento en las áreas Social y de dotes de mando."
       },
       {
@@ -72010,7 +72010,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Relationship.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato de Relaciones",
         "paragraph": "El Retrato de Relaciones (Intimidad o Afecto) identifica las preferencias del joven para el envolvimiento emocional y el afecto compartido a un nivel individual. Este retrato subraya las necesidades y los deseos del joven de compartir emociones y en cuanto a sus relaciones. Para la mayoría de la gente, el Retrato de Relaciones es el patrón dominante que influye el comportamiento en las áreas Social y de dotes de mando."
       },
       {
@@ -72024,7 +72024,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato Social",
         "paragraph": "El Retrato Social (Interacción o Inclusión) identifica la orientación social general. Este retrato subraya las necesidades y deseos del joven en la amistad, asociaciones escolares y otras relaciones casuales. Al comparar el Retrato Social con la situación actual de la vida del joven, se pueden encontrar las áreas de conflicto y ayudar al individuo a lograr un nivel cómodo de contacto interpersonal en el hogar, en la escuela o socialmente."
       },
       {
@@ -72038,7 +72038,7 @@ export const resultsC = [
     "path": "ClassC\\Spanish\\Youth\\Youth Spanish Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Retrato Social",
         "paragraph": "El Retrato Social (Interacción o Inclusión) identifica la orientación social general. Este retrato subraya las necesidades y deseos del joven en la amistad, asociaciones escolares y otras relaciones casuales. Al comparar el Retrato Social con la situación actual de la vida del joven, se pueden encontrar las áreas de conflicto y ayudar al individuo a lograr un nivel cómodo de contacto interpersonal en el hogar, en la escuela o socialmente."
       },
       {
