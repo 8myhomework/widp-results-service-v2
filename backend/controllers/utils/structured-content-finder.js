@@ -67,6 +67,87 @@ function mergePortugueseSummaries(blocks) {
   return out;
 }
 
+function pathEndsWith(entryPath, suffixRe) {
+  const p = String(entryPath || "");
+  return suffixRe.test(p);
+}
+
+function preferByGender(records, gender) {
+  if (!gender) return records;
+  const g = String(gender).toLowerCase();
+  const filtered = records.filter((r) => splitSegs(r.path).includes(g));
+  return filtered.length ? filtered : records;
+}
+
+export async function getOverview({
+  classDirectory,
+  languageDirectory,
+  ageDirectory,
+  genderDirectory,
+}) {
+  const dataset = await loadStructuredDataset(classDirectory);
+  // Filter by language and age
+  let candidates = dataset.filter(
+    (r) =>
+      pathIncludesAll(r.path, [languageDirectory, ageDirectory]) &&
+      /overview\.txt$/i.test(String(r.path))
+  );
+  candidates = preferByGender(candidates, genderDirectory);
+  const match = candidates[0] || null;
+  if (match && Array.isArray(match.contentStructured)) {
+    return mergePortugueseSummaries(match.contentStructured);
+  }
+  return "content not found";
+}
+
+export async function getCategoryIntroduction({
+  classDirectory,
+  languageDirectory,
+  ageDirectory,
+  genderDirectory,
+  categoryDirectory,
+}) {
+  // Introductions exist for Class A and Class C
+  if (norm(classDirectory) !== "classa" && norm(classDirectory) !== "classc") {
+    return "content not found";
+  }
+  const dataset = await loadStructuredDataset(classDirectory);
+  const cat = String(categoryDirectory || "").toLowerCase();
+  const endsMap = {
+    social: /social\.txt$/i,
+    leadership: /leadership\.txt$/i,
+    relationship: /relationship\.txt$/i,
+  };
+  const endRe = endsMap[cat];
+  if (!endRe) return "content not found";
+  // Filter by language and age dirs only; match category by filename suffix
+  let candidates = dataset.filter(
+    (r) =>
+      pathIncludesAll(r.path, [languageDirectory, ageDirectory]) &&
+      pathEndsWith(r.path, endRe)
+  );
+  candidates = preferByGender(candidates, genderDirectory);
+  const match = candidates[0] || null;
+  if (match && Array.isArray(match.contentStructured)) {
+    const blocks = mergePortugueseSummaries(match.contentStructured);
+    // Extract leading intro paragraphs until the first headline block.
+    // Merge them into a single intro item so it appears once at the top.
+    const introParas = [];
+    for (const b of blocks) {
+      const hasHeadline = (b.headline || "").trim().length > 0;
+      const para = (b.paragraph || "").trim();
+      const hasAttrs = Array.isArray(b.attributes) && b.attributes.length > 0;
+      if (hasHeadline || hasAttrs) break;
+      if (para) introParas.push(para);
+    }
+    if (introParas.length) {
+      return [{ headline: "", paragraph: introParas.join("\n\n") }];
+    }
+    return "content not found";
+  }
+  return "content not found";
+}
+
 /**
  * Matches inputs against the structured datasets and returns contentStructured arrays
  * or the string "content not found" when missing. Order is preserved.

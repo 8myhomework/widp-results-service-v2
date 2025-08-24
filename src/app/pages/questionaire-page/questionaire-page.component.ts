@@ -16,6 +16,7 @@ export class QuestionairePageComponent {
   assessmentOptionsArr = assessmentOptions;
   pdfContent: any;
   structuredContent: any;
+  overview: any;
   scores: any;
   questionsForm: FormGroup;
   responseTypeOptions = ["html", "json"];
@@ -158,6 +159,7 @@ export class QuestionairePageComponent {
     this.scores = response?.scores;
     if (isJson) {
       this.structuredContent = response?.content;
+      this.overview = response?.overview
       console.log(this.structuredContent);
     } else {
       const htmlJoined = Array.isArray(response?.content)

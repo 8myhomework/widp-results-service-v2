@@ -1,6 +1,6 @@
 // AUTO-GENERATED normalized dataset (-3)
 // Do not edit by hand.
-// Generated at: 2025-08-24T05:54:54.348Z
+// Generated at: 2025-08-24T06:26:32.218Z
 
 export const resultsC = [
   {
@@ -164,7 +164,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Adult\\Adult English Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Social Profile",
         "paragraph": "The Adult Social Profile identifies general social orientation. This profile outlines the individual's needs and desires for friendships, work/career associations and other casual relationships. By comparing the Social Profile with the individual's current life situation, you can target conflict areas and help the individual achieve a comfortable level of interpersonal contact in the work or social environment."
       },
       {
@@ -178,7 +178,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Adult\\Adult English Social.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Social Profile",
         "paragraph": "The Adult Social Profile identifies general social orientation. This profile outlines the individual's needs and desires for friendships, work/career associations and other casual relationships. By comparing the Social Profile with the individual's current life situation, you can target conflict areas and help the individual achieve a comfortable level of interpersonal contact in the work or social environment."
       },
       {
@@ -266,7 +266,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Adult\\Female\\English Adult Social Intro.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Social Profile",
         "paragraph": "The Adult Social Profile identifies general social orientation. This profile outlines the individual's needs and desires for friendships, work/career associations and other casual relationships. By comparing the Social Profile with the individual's current life situation, you can target conflict areas and help the individual achieve a comfortable level of interpersonal contact in the work or social environment."
       },
       {
@@ -7604,7 +7604,7 @@ export const resultsC = [
     "path": "ClassC\\English\\Adult\\Male\\English Adult Social Intro.txt",
     "contentStructured": [
       {
-        "headline": "",
+        "headline": "Social Profile",
         "paragraph": "The Adult Social Profile identifies general social orientation. This profile outlines the individual's needs and desires for friendships, work/career associations and other casual relationships. By comparing the Social Profile with the individual's current life situation, you can target conflict areas and help the individual achieve a comfortable level of interpersonal contact in the work or social environment."
       },
       {

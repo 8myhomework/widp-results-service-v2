@@ -1,5 +1,9 @@
 import { generateFilePattern } from "./utils/score-pdf-mapping.js";
-import { getStructuredContents } from "./utils/structured-content-finder.js";
+import {
+  getStructuredContents,
+  getOverview,
+  getCategoryIntroduction,
+} from "./utils/structured-content-finder.js";
 import {
   categories,
   temperaments,
@@ -70,7 +74,17 @@ export const contentStructured = async (req, res) => {
       });
     }
 
+    // Fetch main structured blocks per category
     const structured = await getStructuredContents(builtInputs);
+
+    // Fetch overview (exists for both Class A and Class C)
+    const { language, ageRange, gender, class: klass } = req.body || {};
+    const overview = await getOverview({
+      classDirectory: `Class${klass}`,
+      languageDirectory: language,
+      ageDirectory: ageRange,
+      genderDirectory: gender || null,
+    });
 
     // Map results to named buckets for frontend clarity
     const contentByCategory = {
@@ -82,7 +96,25 @@ export const contentStructured = async (req, res) => {
     for (let i = 0; i < builtInputs.length; i++) {
       const cat = String(builtInputs[i]?.categoryDirectory || "").toLowerCase();
       if (cat === "social" || cat === "leadership" || cat === "relationship") {
-        contentByCategory[cat] = structured[i];
+        let blocks = structured[i];
+        // Prepend introductions for Class A and C when available
+        if (
+          (String(klass).toLowerCase() === "a" ||
+            String(klass).toLowerCase() === "c") &&
+          Array.isArray(blocks)
+        ) {
+          const intro = await getCategoryIntroduction({
+            classDirectory: `Class${klass}`,
+            languageDirectory: language,
+            ageDirectory: ageRange,
+            genderDirectory: gender || null,
+            categoryDirectory: cat,
+          });
+          if (Array.isArray(intro) && intro.length) {
+            blocks = [...intro, ...blocks];
+          }
+        }
+        contentByCategory[cat] = blocks;
       }
     }
 
@@ -93,7 +125,11 @@ export const contentStructured = async (req, res) => {
       }
     }
 
-    return res.json({ scores: payload.scores, content: contentByCategory });
+    return res.json({
+      scores: payload.scores,
+      overview,
+      content: contentByCategory,
+    });
   } catch (err) {
     console.error("contentStructured error:", err);
     return res
