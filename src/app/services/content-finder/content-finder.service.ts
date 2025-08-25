@@ -37,9 +37,7 @@ export class ContentFinderService {
 
       const classArray = this.results[normalizedClassKey];
       if (!classArray) {
-        console.warn(
-          `Unknown class directory: ${input.classDirectory} (normalized to "${normalizedClassKey}")`
-        );
+        // Unknown class directory; skip without noisy console output
         continue;
       }
 
@@ -50,9 +48,7 @@ export class ContentFinderService {
       if (mainResult) {
         matchedContents.push(mainResult.content);
       } else {
-        console.warn(
-          `Main file not found: ${input.file} in ${normalizedClassKey}`
-        );
+        // Main file not found in local results map; continue without warning
       }
 
       // For classC, also try to match the extra content
@@ -64,7 +60,7 @@ export class ContentFinderService {
         if (extraResult) {
           matchedContents.push(extraResult.content);
         } else {
-          console.warn(`ClassC additional content not found: ${extraFilename}`);
+          // ClassC additional content not found; ignore quietly
         }
       }
     }
