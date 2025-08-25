@@ -33,8 +33,6 @@ export const contentStructured = async (req, res) => {
     if (!builtInputs) {
       // Reconstruct the inputs shape using classifications and computed scores
       const { language, ageRange, gender, class: klass } = req.body || {};
-      const langLower = String(language || "").toLowerCase();
-      const classLower = String(klass || "").toLowerCase();
       // For canonical naming, include gender when provided and always include class initial
       const includeGender = Boolean(gender);
       const includeClass = true;

@@ -227,18 +227,20 @@ export async function getStructuredContents(inputs) {
           )
         : base;
 
+    // With canonical filenames in both Class A and C (L A G C T Temperament),
+    // prefer exact filename match when the generator provides it.
     let match = null;
-    if (catInitial && temperament) {
+    if (input.file) {
+      const target = input.file.toLowerCase();
+      match = candidates.find((r) => r.filename.toLowerCase() === target);
+    }
+    // Backstop: if pattern is not provided, derive by category initial + temperament suffix
+    if (!match && catInitial && temperament) {
       match = candidates.find((r) =>
         filenameNoExt(r.path)
           .toUpperCase()
           .endsWith(catInitial + temperament)
       );
-    }
-    // Fallback: exact filename pattern if provided
-    if (!match && input.file) {
-      const target = input.file.toLowerCase();
-      match = candidates.find((r) => r.filename.toLowerCase() === target);
     }
 
     if (match && Array.isArray(match.contentStructured)) {

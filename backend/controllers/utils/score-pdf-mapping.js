@@ -34,7 +34,7 @@ export const generateFilePattern = (body) => {
     }
   }
 
-  const scoreParts = [areaTotals.L, areaTotals.S, areaTotals.R];
+  // areaTotals is used directly per category; no need for a separate tuple
 
   const langInitial = body.language[0].toLowerCase();
   const ageInitial = body.ageRange[0].toLowerCase();
@@ -44,9 +44,10 @@ export const generateFilePattern = (body) => {
   const classTypeLower = body.class?.toLowerCase();
   const languageLower = body.language?.toLowerCase();
 
-  // Determine if gender or class should be included in the pattern
-  const needsGender = classTypeLower === "a" && languageLower === "english";
-  const needsClass = classTypeLower === "a" && languageLower !== "portuguese";
+  // Canonical filename pattern: L A G C T Temperament
+  // Include gender if provided; always include class
+  const needsGender = Boolean(body.gender);
+  const needsClass = true;
 
   /**
    * Build the file pattern and directory structure for each category.
