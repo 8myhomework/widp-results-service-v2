@@ -1,6 +1,6 @@
 // AUTO-GENERATED normalized dataset (-3)
 // Do not edit by hand.
-// Generated at: 2025-08-24T06:26:32.218Z
+// Generated at: 2025-08-25T00:01:31.472Z
 
 export const resultsC = [
   {
@@ -57,7 +57,11 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": "Social Profile..................social interaction/career needs Leadership Profile..............leadership/achievement/recognition needs Relationship Profile............emotional/personal relationship needs"
+        "paragraph": [
+          "Social Profile: social interaction/career needs.",
+          "Leadership Profile: leadership/achievement/recognition needs.",
+          "Relationship Profile: emotional/personal relationship needs."
+        ]
       },
       {
         "headline": "",
@@ -103,7 +107,11 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": "Social Profile..................social interaction/career needs Leadership Profile..............leadership/achievement/recognition needs Relationship Profile............emotional/personal relationship needs"
+        "paragraph": [
+          "Social Profile: social interaction/career needs.",
+          "Leadership Profile: leadership/achievement/recognition needs.",
+          "Relationship Profile: emotional/personal relationship needs."
+        ]
       },
       {
         "headline": "",
@@ -201,7 +209,11 @@ export const resultsC = [
       },
       {
         "headline": "WIDP CONSISTS OF DETAILED ASSESSMENTS IN THE FOLLOWING LIFE AREAS",
-        "paragraph": "Social Profile....................social interaction/career needs Leadership Profile................leadership/achievement/recognition needs Relationship Profile..............emotional/personal relationship needs"
+        "paragraph": [
+          "Social Profile: social interaction/career needs.",
+          "Leadership Profile: leadership/achievement/recognition needs.",
+          "Relationship Profile: emotional/personal relationship needs."
+        ]
       },
       {
         "headline": "",
@@ -7543,7 +7555,11 @@ export const resultsC = [
       },
       {
         "headline": "WIDP CONSISTS OF DETAILED ASSESSMENTS IN THE FOLLOWING LIFE AREAS",
-        "paragraph": "Social Profile....................social interaction/career needs Leadership Profile................leadership/achievement/recognition needs Relationship Profile..............emotional/personal relationship needs"
+        "paragraph": [
+          "Social Profile: social interaction/career needs.",
+          "Leadership Profile: leadership/achievement/recognition needs.",
+          "Relationship Profile: emotional/personal relationship needs."
+        ]
       },
       {
         "headline": "",
@@ -17607,16 +17623,13 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": "Social Profile.............................social/school/home needs"
+        "paragraph": [
+          "Social Profile: social / school / home needs.",
+          "Leadership Profile: leader / follower / achievement needs.",
+          "Relationship Profile: love / affection / emotional needs."
+        ]
       },
-      {
-        "headline": "",
-        "paragraph": "Leadership Profile.........................leader/follower/achievement needs"
-      },
-      {
-        "headline": "",
-        "paragraph": "Relationship Profile.......................love/affection/emotional needs"
-      },
+      
       {
         "headline": "",
         "paragraph": "WIDP gives you a picture of the total youth's needs, desires, probable behaviors and potential conflicts. WIDP will increase the youth's self-understanding, maximizing the potential for a fulfilled and balanced life. By developing her/her unique strengths and minimizing weaknesses, the youth can enjoy greater success in interpersonal relationships at home, school and socially."
@@ -24789,16 +24802,13 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": "Social Profile.............................social/school/home needs"
+        "paragraph": [
+          "Social Profile: social / school / home needs.",
+          "Leadership Profile: leader / follower / achievement needs.",
+          "Relationship Profile: love / affection / emotional needs."
+        ]
       },
-      {
-        "headline": "",
-        "paragraph": "Leadership Profile.........................leader/follower/achievement needs"
-      },
-      {
-        "headline": "",
-        "paragraph": "Relationship Profile.......................love/affection/emotional needs"
-      },
+      
       {
         "headline": "",
         "paragraph": "WIDP gives you a picture of the total youth's needs, desires, probable behaviors and potential conflicts. WIDP will increase the youth's self-understanding, maximizing the potential for a fulfilled and balanced life. By developing his/her unique strengths and minimizing weaknesses, the youth can enjoy greater success in interpersonal relationships at home, school and socially."
@@ -34961,7 +34971,11 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": "Social Profile..............…..............social/school/home needs Leadership Profile.........................leader/follower/achievement needs Relationship Profile........…............love/affection/emotional needs"
+        "paragraph": [
+          "Social Profile: social/school/home needs.",
+          "Leadership Profile: leader/follower/achievement needs.",
+          "Relationship Profile: love/affection/emotional needs."
+        ]
       },
       {
         "headline": "",
@@ -35007,7 +35021,11 @@ export const resultsC = [
       },
       {
         "headline": "",
-        "paragraph": "Social Profile..............…..............social/school/home needs Leadership Profile.........................leader/follower/achievement needs Relationship Profile........…............love/affection/emotional needs"
+        "paragraph": [
+          "Social Profile: social/school/home needs.",
+          "Leadership Profile: leader/follower/achievement needs.",
+          "Relationship Profile: love/affection/emotional needs."
+        ]
       },
       {
         "headline": "",

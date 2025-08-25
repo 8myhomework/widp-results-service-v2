@@ -79,6 +79,44 @@ function preferByGender(records, gender) {
   return filtered.length ? filtered : records;
 }
 
+// Detect concatenated dotted profile lines and split into an array
+function splitDottedProfilesParagraph(text) {
+  if (typeof text !== "string") return null;
+  const s = text.replace(/\s+/g, " ").trim();
+  // Quick check for many dots and at least two profile labels
+  const hasDots = /[\.·…]{5,}/.test(s);
+  if (!hasDots) return null;
+  const labelGroup =
+    "(Social Profile|Leadership Profile|Relationship Profile|" +
+    "Perfil Social|Perfil de Lideran[çc]a|Perfil de Relacionamento|" +
+    "Perfil de Relaci[oó]n(?:amiento)?)";
+  const re = new RegExp(
+    labelGroup +
+      "\\s*[\\.·…]{3,}\\s*" +
+      "([^\\n]+?)" +
+      "(?=\\s+" +
+      labelGroup +
+      "\\s*[\\.·…]{3,}|$)",
+    "gi"
+  );
+  const items = [];
+  let m;
+  while ((m = re.exec(s))) {
+    const label = (m[1] || "").trim();
+    let desc = (m[2] || "").trim();
+    // Remove any leading dotted/ellipsis separators accidentally captured
+    desc = desc.replace(/^[\s\.·…]+/, "");
+    // Normalize slash spacing like "a/b" -> "a / b"
+    desc = desc.replace(/\s*\/\s*/g, " / ").replace(/\s{2,}/g, " ");
+    if (!label || !desc) continue;
+    let line = `${label}: ${desc}`;
+    // Ensure ending period if not present
+    if (!/[.!?]$/.test(line)) line += ".";
+    items.push(line);
+  }
+  return items.length >= 1 ? items : null;
+}
+
 export async function getOverview({
   classDirectory,
   languageDirectory,
@@ -95,7 +133,18 @@ export async function getOverview({
   candidates = preferByGender(candidates, genderDirectory);
   const match = candidates[0] || null;
   if (match && Array.isArray(match.contentStructured)) {
-    return mergePortugueseSummaries(match.contentStructured);
+    const merged = mergePortugueseSummaries(match.contentStructured);
+    // Apply dotted profiles split on any block that matches the pattern
+    const transformed = merged.map((b) => {
+      if (b && typeof b.paragraph === "string") {
+        const arr = splitDottedProfilesParagraph(b.paragraph);
+        if (arr) {
+          return { ...b, paragraph: arr };
+        }
+      }
+      return b;
+    });
+    return transformed;
   }
   return "content not found";
 }
