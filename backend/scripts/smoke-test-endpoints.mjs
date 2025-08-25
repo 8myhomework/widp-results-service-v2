@@ -71,6 +71,20 @@ async function main() {
   } else {
     console.log(" html raw:", html.text.slice(0, 200));
   }
+
+  // Questions
+  const qRes = await fetch(`${BASE}/api/questions`);
+  const qText = await qRes.text();
+  fs.writeFileSync(
+    new URL("../tmp/questions-response.json", import.meta.url),
+    qText,
+    "utf8"
+  );
+  console.log(
+    "[QUESTIONS]",
+    qRes.status,
+    qText.slice(0, 120).replace(/\s+/g, " ")
+  );
 }
 
 main().catch((e) => {

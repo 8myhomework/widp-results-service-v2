@@ -107,6 +107,47 @@ Scores are mapped to temperament codes using `classifications.js`:
 - This documentation intentionally omits the HTML content endpoint. Focus here is the structured API only.
 - Canonical filenames and dataset normalization are handled internally; clients only need to supply the request payload above.
 
+## Questions API
+
+Expose the assessment questionnaire and selection options for building the UI.
+
+### Endpoint
+
+- Method: GET
+- URL: `/api/questions`
+
+### Response
+
+Returns JSON with the questions array and available selection options.
+
+```json
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "How much do you like it when people are really friendly with you?",
+      "type": "select",
+      "options": [1, 2, 3, 4, 5, 6],
+      "behaviorArea": "R",
+      "region": "DES"
+    }
+    // ...more questions
+  ],
+  "assessmentOptions": {
+    "genders": ["Male", "Female"],
+    "ageRanges": ["Youth", "Adult"],
+    "languages": ["English", "Spanish", "Portuguese"],
+    "classTypes": ["A", "C"]
+  }
+}
+```
+
+Notes:
+
+- The data is sourced from `backend/resources/questions/questionnaire_full.js`.
+- `behaviorArea` values map to categories: `S` → Social, `L` → Leadership, `R` → Relationship.
+- Clients can render choices directly from the `options` array for each question.
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
