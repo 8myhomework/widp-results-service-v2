@@ -8,6 +8,10 @@ import { join } from "node:path";
 import { AppServerModule } from "./src/main.server";
 import * as path from "path";
 import { routes } from "./backend/routes/routes"; // Import routes here
+import * as dotenv from "dotenv";
+
+// Load environment variables from .env (does not override already-set env vars like on EBS)
+dotenv.config();
 
 const assetsDir = path.join(__dirname, "src", "assets");
 

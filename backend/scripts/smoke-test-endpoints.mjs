@@ -14,10 +14,15 @@ const sampleBody = {
   ],
 };
 
+function authHeaders() {
+  const token = process.env.TEMP_CHECK || process.env.SMOKE_TEMP;
+  return token ? { Authorization: `${token}` } : {};
+}
+
 async function postJson(path, body) {
   const res = await fetch(`${BASE}${path}`, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", ...authHeaders() },
     body: JSON.stringify(body),
   });
   const text = await res.text();
@@ -73,7 +78,7 @@ async function main() {
   }
 
   // Questions
-  const qRes = await fetch(`${BASE}/api/questions`);
+  const qRes = await fetch(`${BASE}/api/questions`, { headers: authHeaders() });
   const qText = await qRes.text();
   fs.writeFileSync(
     new URL("../tmp/questions-response.json", import.meta.url),

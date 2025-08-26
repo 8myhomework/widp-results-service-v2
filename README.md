@@ -148,6 +148,21 @@ Notes:
 - `behaviorArea` values map to categories: `S` → Social, `L` → Leadership, `R` → Relationship.
 - Clients can render choices directly from the `options` array for each question.
 
+## Temporary API authentication
+
+Until Cognito is implemented, all `/api/*` endpoints are protected by a simple shared secret.
+
+- Configure a secret in the environment: `TEMP_CHECK="your-strong-secret"`
+  - Local: add it to a `.env` file at the project root.
+  - AWS Elastic Beanstalk: add it under Environment properties.
+- Send the secret with each request using the Authorization header only:
+  - `Authorization: <TEMP_CHECK>`
+
+Behavior:
+
+- If `TEMP_CHECK` is set, requests without a matching Authorization header receive `401 Unauthorized`.
+- If `TEMP_CHECK` is not set, requests are allowed but a warning is logged (development safety valve).
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
