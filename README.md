@@ -6,6 +6,10 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 
 This service exposes a structured, non-HTML content endpoint that returns parsed blocks for Social, Leadership, and Relationship categories based on an assessment payload.
 
+### Base URL for Testing
+
+http://widpapitest-env.eba-d35hipe6.us-east-1.elasticbeanstalk.com/
+
 ### Endpoint
 
 - Method: POST
@@ -150,7 +154,7 @@ Notes:
 
 ## Temporary API authentication
 
-Until Cognito is implemented, all `/api/*` endpoints are protected by a simple shared secret.
+Until proper API keys is implemented, all `/api/*` endpoints are protected by a simple shared secret.
 
 - Configure a secret in the environment: `TEMP_CHECK="your-strong-secret"`
   - Local: add it to a `.env` file at the project root.

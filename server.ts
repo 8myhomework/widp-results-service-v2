@@ -9,6 +9,7 @@ import { AppServerModule } from "./src/main.server";
 import * as path from "path";
 import { routes } from "./backend/routes/routes"; // Import routes here
 import * as dotenv from "dotenv";
+import * as cors from "cors";
 
 // Load environment variables from .env (does not override already-set env vars like on EBS)
 dotenv.config();
@@ -19,6 +20,26 @@ const assetsDir = path.join(__dirname, "src", "assets");
 export function app(): express.Express {
   const server = express();
   server.use(express.json());
+  // CORS for API endpoints (allowlist via env CORS_ALLOWLIST, comma-separated)
+  const allowlist = (process.env["CORS_ALLOWLIST"] || "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const defaultDevOrigins = ["http://localhost:4200", "http://127.0.0.1:4200"];
+  const allowedOrigins = allowlist.length ? allowlist : defaultDevOrigins;
+  const corsOptions: cors.CorsOptions = {
+    origin: (origin, callback) => {
+      if (!origin) return callback(null, true); // non-browser or same-origin
+      if (allowedOrigins.includes(origin)) return callback(null, true);
+      return callback(new Error("Not allowed by CORS"));
+    },
+    methods: ["GET", "POST", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+    credentials: true,
+    maxAge: 86400,
+    optionsSuccessStatus: 204,
+  };
+  server.use("/api", cors(corsOptions));
   const distFolder = join(process.cwd(), "dist/widp-results-service/browser");
   const indexHtml = existsSync(join(distFolder, "index.original.html"))
     ? "index.original.html"
