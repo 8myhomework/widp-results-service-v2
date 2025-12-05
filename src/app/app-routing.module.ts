@@ -6,6 +6,7 @@ import { QuestionairePageComponent } from "./pages/questionaire-page/questionair
 const routes: Routes = [
   { path: "questions", component: QuestionairePageComponent },
   { path: "", component: HomePageComponent },
+  { path: "**", redirectTo: "questions", pathMatch: "full" },
 ];
 
 @NgModule({
