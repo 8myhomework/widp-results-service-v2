@@ -6,8 +6,6 @@ const TEMPERAMENT_ABBRS = temperamentDefs
   .map((t) => String(t.abbreviation || "").toUpperCase())
   .filter(Boolean);
 
-const TEMPERAMENTS = new Set(TEMPERAMENT_ABBRS);
-
 // For suffix matching, check longer abbreviations first (e.g., CC before C)
 const TEMPERAMENTS_BY_LENGTH = [...TEMPERAMENT_ABBRS].sort(
   (a, b) => b.length - a.length

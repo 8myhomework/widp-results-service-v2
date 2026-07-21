@@ -4,7 +4,8 @@ import { questionnaire } from "../../home-page/home-page/questionnaire_full";
 import { ScorePdfMappingService } from "../../services/score-pdf-mapping/score-pdf-mapping.service";
 import { DomSanitizer } from "@angular/platform-browser";
 import { assessmentOptions } from "src/app/data/classifications";
-import { HttpClient } from "@angular/common/http";
+import { HttpClient, HttpHeaders } from "@angular/common/http";
+import { environment } from "src/environments/environment";
 
 @Component({
   selector: "app-questionaire-page",
@@ -140,9 +141,9 @@ export class QuestionairePageComponent {
    * @param isJson Whether the expected response is structured JSON.
    */
   private postContent(endpoint: string, payload: any, isJson: boolean): void {
-    this.http.post(endpoint, payload).subscribe({
+    const headers = new HttpHeaders({ Authorization: environment.TEMP_CHECK });
+    this.http.post(endpoint, payload, { headers }).subscribe({
       next: (response: any) => {
-        console.log(response);
         this.handleApiResponse(response, isJson);
       },
       error: (error) => this.handleApiError(error),
@@ -159,12 +160,8 @@ export class QuestionairePageComponent {
     this.scores = response?.scores;
     if (isJson) {
       this.structuredContent = response?.content;
-      this.overview = response?.overview
-      console.log(this.structuredContent);
+      this.overview = response?.overview;
     } else {
-      const htmlJoined = Array.isArray(response?.content)
-        ? response.content.join("")
-        : "";
       this.pdfContent = this.sanitizer.bypassSecurityTrustHtml(
         response?.content
       );

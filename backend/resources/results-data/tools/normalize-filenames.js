@@ -43,6 +43,14 @@ const stripTags = (s) =>
         .trim()
     : s;
 
+// Replace the basename of a path with the provided base (no extension)
+function replaceBasename(p, baseNoExt) {
+  const segs = String(p || "").split(/[/\\]+/);
+  if (!segs.length) return `${baseNoExt}.txt`;
+  segs[segs.length - 1] = `${baseNoExt}.txt`;
+  return segs.join("\\");
+}
+
 function detectLanguageInitial(entry) {
   const segs = String(entry.path || "")
     .toLowerCase()
@@ -187,11 +195,14 @@ function normalizeEntries(entry) {
     ];
   }
 
-  const build = (gender) => ({
-    filename: `${L}${A}${gender}${C}${T}${Temp}`,
-    path: entry.path,
-    contentStructured,
-  });
+  const build = (gender) => {
+    const code = `${L}${A}${gender}${C}${T}${Temp}`;
+    return {
+      filename: code,
+      path: replaceBasename(entry.path, code),
+      contentStructured,
+    };
+  };
 
   if (G) {
     return [build(G)];
@@ -266,8 +277,18 @@ function run() {
     return { ...rec, filename: `${L}${A}${G}${C}${T}${Temp}` };
   };
 
-  const outAFinal = outA.map(enforce);
-  const outCFinal = outC.map(enforce);
+  // Only adjust path basenames for canonical six-part filenames (LAGCTTemp)
+  const CANON_RE = /^[ESP][AY][MF][AC][SLR][A-Z]+$/;
+  const withCanonPath = (rec) => {
+    const fn = String(rec.filename || "");
+    if (CANON_RE.test(fn)) {
+      return { ...rec, path: replaceBasename(rec.path, fn) };
+    }
+    return rec;
+  };
+
+  const outAFinal = outA.map(enforce).map(withCanonPath);
+  const outCFinal = outC.map(enforce).map(withCanonPath);
 
   writeOut("results-a-3.js", "resultsA", outAFinal);
   writeOut("results-c-3.js", "resultsC", outCFinal);
