@@ -9,8 +9,10 @@ The result-assembly process must preserve the WIDP distinctions defined in the [
 * A result contains separate Social, Leadership, and Relationship Area Profiles.
 * Each Area is classified independently.
 * Class A and Class C are alternate presentations of the same assessment result. They do not use different scores.
-* Language, Age Group, Gendered Profile Content, and Report Class select content variants. They do not change the scoring rules unless an explicitly versioned business rule says otherwise.
+* Language, Age Group, Gendered Profile Content, and Report Class select content variants. They do not change the scoring rules.
 * A person must not be reduced to one Temperament label for the entire assessment.
+
+Class A is the consumer report. Class C is the professional report intended for trained WIDP representatives, clinicians, Affiliates, Associates, and other authorized interpreters. Class C includes additional interpretive lists when those approved assets are available.
 
 ---
 
@@ -24,12 +26,12 @@ The result builder requires the following information:
 | Age Group | `Adult`, `Youth` | Selects age-appropriate profile content. No other Age Group is valid. |
 | Gendered content variant | `Male`, `Female` | Selects the legacy pronoun-specific content variant. |
 | Report Class | `A`, `C` | Selects the report presentation. It does not change the scores. |
-| Assessment answers | Integers `1` through `6` with scoring metadata | Supplies the values used by the Scoring Engine. |
+| Assessment answers | Exactly 60 integers, each `1` through `6` | Supplies the values used by the Scoring Engine. All questions are required. |
 | Questionnaire version | Version identifier | Identifies the questionnaire and question metadata used. |
 | Scoring version | Version identifier | Identifies the rules used to calculate and classify scores. |
 | Content version | Version identifier | Identifies the profile narratives used in the report. |
 
-The API must reject unsupported or missing controlled values. It must not guess an Age Group, Report Class, Area, or content variant from an arbitrary string.
+The API must reject unsupported or missing controlled values. It must not guess an Age Group, Report Class, Area, or content variant from an arbitrary string. Gender is a required binary content selector with only `Male` and `Female` as valid values. There is no neutral or non-binary profile-content variant.
 
 ### Age Group rule
 
@@ -49,15 +51,49 @@ Terms such as `child`, `teen`, `adolescent`, `minor`, or a numeric age must not 
 The result builder performs the following operations in order:
 
 1. Validate the request and every assessment answer.
-2. Use the question metadata to group answers by Area and Region.
-3. Calculate Demonstrated and Desired scores for Social, Leadership, and Relationship.
-4. Preserve all six calculated measurements in the result.
-5. Classify each Area's score pair as a Temperament or ordered Temperament blend.
-6. Build one canonical content key for each Area.
-7. Resolve the matching Social, Leadership, and Relationship profile assets.
-8. Resolve the applicable report overview and Area introductions.
-9. Assemble the content in the defined report order.
-10. Return structured scores, classifications, content, and version metadata.
+2. Require and retain answers for all 60 questions.
+3. Exclude placebo questions `31`, `32`, `33`, `58`, `59`, and `60` from scoring while preserving their submitted answers.
+4. Group the remaining scored answers by Area: Social, Leadership, and Relationship.
+5. Sum each Area independently.
+6. Clamp each Area total to the inclusive range `00` through `99`.
+7. Format each bounded total as a two-character score pair, padding a leading zero when necessary.
+8. Interpret the first digit as Demonstrated and the second digit as Desired.
+9. Classify each Area's score pair as a Temperament, ordered Temperament blend, or compulsive classification.
+10. Build one canonical content key for each Area.
+11. Resolve the matching Social, Leadership, and Relationship profile assets.
+12. Resolve the applicable report overview and Area introductions.
+13. Assemble the content in the defined report order.
+14. Return structured scores, classifications, content, and version metadata.
+
+### Canonical score calculation
+
+Question Region metadata remains part of the questionnaire record for domain meaning and auditability, but it does not create separate Region subtotals. Demonstrated and Desired are obtained by parsing the bounded Area total.
+
+```ts
+const PLACEBO_QUESTION_IDS = new Set([31, 32, 33, 58, 59, 60]);
+
+function toScorePair(areaTotal: number) {
+  const boundedTotal = Math.max(0, Math.min(99, areaTotal));
+  const pair = Math.trunc(boundedTotal).toString().padStart(2, "0");
+
+  return {
+    pair,
+    demonstrated: Number(pair[0]),
+    desired: Number(pair[1]),
+  };
+}
+```
+
+Examples:
+
+| Raw Area total | Bounded pair | Demonstrated | Desired |
+| ---: | ---: | ---: | ---: |
+| `7` | `07` | `0` | `7` |
+| `30` | `30` | `3` | `0` |
+| `99` | `99` | `9` | `9` |
+| `108` | `99` | `9` | `9` |
+
+The classification chart consumes the bounded two-digit pair. It must not receive an unbounded total.
 
 The normal report order is:
 
@@ -230,7 +266,7 @@ The directory and filename must agree. In the example above:
 
 A build-time validation process should reject an asset when its path and filename describe different variants.
 
-Gender-neutral source content may be duplicated into the `Male` and `Female` canonical variants during a controlled migration or generation step. Runtime lookup should still resolve one explicit canonical key. It should not search an unbounded set of gendered and non-gendered fallbacks.
+Legacy gender-neutral files are migration inputs only. The canonical catalog must contain explicit `Male` and `Female` records. Shared narrative content may be referenced by both records, but runtime lookup must always resolve one gender-specific canonical key and must never fall back to a neutral variant.
 
 ---
 
@@ -270,6 +306,9 @@ This tuple must identify no more than one asset.
 * Adult and Youth content must never be substituted for each other.
 * Content from one Area must never be used for another Area.
 * Result content should be returned as structured sections. Legacy HTML may be retained as a rendering format, but it must not be the domain model.
+* Class A must not receive Class C-only interpretive lists.
+* Class C must include Key Characteristics, Probable Strengths, and Potential Weaknesses whenever the approved selected asset supplies them.
+* Missing Class C lists must be reported for content review and must not be synthesized from other prose.
 
 The final result should retain at least:
 
@@ -299,7 +338,7 @@ Normalization should:
 2. Map every dimension to a controlled canonical value.
 3. Convert the Area Profile filename to the canonical uppercase grammar.
 4. Preserve ordered Temperament and blend meaning.
-5. Normalize file encoding without altering approved narrative wording.
+5. Normalize file encoding and repair malformed HTML without altering narrative wording.
 6. Record the original path, canonical path, content checksum, and migration result.
 7. Detect collisions before writing or replacing files.
 8. Validate that every required combination has exactly one asset.
@@ -313,6 +352,8 @@ Normalization must not silently:
 * Overwrite two different legacy assets into the same canonical destination.
 
 Any ambiguous legacy asset must be placed in an exception report for business review.
+
+The imported source content is the project's most valuable protected material. Preserve every original source asset with its checksum. Encoding and markup repairs must be compiled into a separate, versioned structured-content catalog so repaired derivatives can be reproduced, audited, or superseded without overwriting the imported source. Conflicting or editorial content decisions require approval from John Worley.
 
 ---
 
@@ -344,4 +385,3 @@ ClassC/English/Adult/Female/Relationship/EAFCRCP.txt
 ```
 
 The result builder should be able to derive that path directly from controlled values. It should not need spelling corrections, special cases for a language, omitted component handling, or a search across unrelated directories.
-
