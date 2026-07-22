@@ -10,7 +10,8 @@ Before changing WIDP domain logic, scoring, result assembly, or profile assets, 
 * `docs/glossary-of-terms.md`
 * `docs/result-assembly-business-rules.md`
 * `docs/result-assets-normalization-refactor-plan.md`
-* `docs/ai-coding-governance.md`
+* `docs/ai-docs/README.md`
+* The task-specific governance files selected by that README
 
 When documents conflict, do not invent a resolution. Use the canonical decisions recorded in the business rules and audit, or request an explicit decision.
 
@@ -42,9 +43,19 @@ Add or update JSDoc for every new or materially changed exported function, class
 
 JSDoc must explain the contract and domain reason, not restate the implementation. Include `@param`, `@returns`, and `@throws` where applicable. Clearly identify whether a tool is read-only or writes generated files.
 
+## Security and frontend standards
+
+Apply `docs/ai-docs/security.md` to all changes. Consider the current OWASP Top 10, OWASP API Security Top 10, and relevant ASVS controls during design, implementation, and review.
+
+For frontend work, also apply `docs/ai-docs/frontend.md`: use BEM naming, nested SCSS, reusable mixins where appropriate, `rem` rather than `px`, and Flexbox rather than CSS Grid. Meet WCAG 2.2 AA expectations, preserve semantic HTML, and add valid structured data only where it is useful.
+
 ## Verification
 
-Tests must cover new domain behavior, invalid inputs, boundaries, and ordering rules. Before handing off a change, run the checks appropriate to its scope:
+Unit tests are required for every new feature, bug fix, refactor, parser, validator, service, component behavior, and business-rule change. Add or update tests in the same change as the implementation. Tests must cover expected behavior, invalid inputs, boundaries, error paths, and regressions appropriate to the work.
+
+Documentation-only and generated-data-only changes may omit new unit tests when they introduce no executable behavior. The final handoff must explicitly state why the exception applies. Existing test failures do not remove the requirement to add and run targeted tests for new work.
+
+Before handing off a change, run the checks appropriate to its scope:
 
 ```text
 npx tsc --noEmit -p tsconfig.server.json
