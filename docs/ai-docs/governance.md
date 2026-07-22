@@ -51,6 +51,33 @@ Use `src/app/data/widp-domain.ts` as the single source for controlled values, cl
 
 Maintain the invariants listed in `AGENTS.md`, including ordered classification codes, score boundaries, required placebo questions, binary gender variants, explicit Age Groups, and Class C access restrictions.
 
+## Controller size and helper placement
+
+Controller files have a hard limit of 300 lines. Any change that would create or leave a controller above that limit must include a focused extraction rather than adding more controller-local complexity.
+
+Keep controllers responsible for transport concerns:
+
+* Reading the authenticated request context and validated input.
+* Calling domain or application services.
+* Selecting the documented response and status code.
+* Passing errors into the established error-handling path.
+
+Move cohesive parsing, validation, transformation, mapping, and assembly logic into helpers or services.
+
+When extracted logic is used only by one controller, create a sibling directory beside that controller using this convention:
+
+```text
+parent-directory/
+├── result-controller.ts
+└── result-controller.helpers/
+    ├── build-result.ts
+    └── validate-result-request.ts
+```
+
+Do not place controller-specific helpers in a global `utils`, `common`, or `helpers` directory. Logic proven reusable by multiple controllers may be promoted to a clearly named shared domain or application module. Avoid speculative generalization.
+
+The 300-line rule applies going forward to new and materially changed controllers. Existing oversized controllers may be recorded for a separate cleanup audit, but their existence does not permit further growth. Helper extraction must preserve behavior, include appropriate JSDoc, and add or update unit tests.
+
 ## Risk-based review
 
 Low-risk documentation and read-only tooling require normal review. Parsers, validators, normalizers, and result assembly require focused domain and regression tests. Scoring changes, asset mutations, migrations, authorization, and API contracts are high risk and require documented rules, negative tests, reversible rollout, and explicit exception review.

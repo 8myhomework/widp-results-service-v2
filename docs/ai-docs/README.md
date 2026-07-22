@@ -26,6 +26,8 @@ During implementation, treat these documents as acceptance criteria. If a reques
 
 Unit tests are part of implementation, not optional follow-up work. Any executable change must add or update focused unit tests in the same change set.
 
+Controller work must also enforce the 300-line limit and the controller-specific sibling-helper convention defined in `governance.md`.
+
 At handoff, state:
 
 * What changed and why.

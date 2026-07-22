@@ -43,6 +43,14 @@ Add or update JSDoc for every new or materially changed exported function, class
 
 JSDoc must explain the contract and domain reason, not restate the implementation. Include `@param`, `@returns`, and `@throws` where applicable. Clearly identify whether a tool is read-only or writes generated files.
 
+## Controller size and helpers
+
+A controller file must not exceed 300 lines. If new or modified controller work would leave the file above 300 lines, extract cohesive logic into helper modules as part of the same change.
+
+Controller-specific helpers belong in a sibling directory named `<controller-basename>.helpers/` at the same filesystem level as the controller file. Do not place controller-specific logic in a global utility directory. Helpers that are genuinely reusable across multiple controllers may live in an appropriately named shared module.
+
+Extraction does not remove the JSDoc or unit-test requirements. Keep request/response orchestration in the controller and move parsing, transformation, validation, mapping, or other cohesive implementation logic into helpers.
+
 ## Security and frontend standards
 
 Apply `docs/ai-docs/security.md` to all changes. Consider the current OWASP Top 10, OWASP API Security Top 10, and relevant ASVS controls during design, implementation, and review.

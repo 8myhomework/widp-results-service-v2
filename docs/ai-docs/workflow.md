@@ -25,6 +25,8 @@ Use canonical modules and existing abstractions. Keep edits focused and determin
 
 For each executable change, add focused unit tests for the normal path and relevant invalid, boundary, error, and regression cases. Tests should exercise public behavior and avoid coupling unnecessarily to implementation details.
 
+When working on a controller, count its resulting lines before handoff. If it exceeds 300 lines, extract cohesive logic according to the controller-helper placement rule in `governance.md`. Do not postpone the extraction when the current change caused or extended the violation.
+
 For frontend work, build semantic markup first, apply BEM and nested SCSS, use Flexbox and scalable units, then verify interactive states and accessibility.
 
 ## 4. Verify
@@ -57,6 +59,7 @@ Ask:
 * Are generated files deterministic and source assets unchanged?
 * Are domain rules centralized and regression-tested?
 * Did every executable change add or update meaningful unit tests?
+* Is every new or modified controller at or below 300 lines, with controller-specific helpers in its sibling helper directory?
 
 ## 6. Hand off
 
