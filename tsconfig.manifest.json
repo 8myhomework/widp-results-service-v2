@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "outDir": "./tmp/asset-manifest",
+    "rootDir": ".",
+    "types": ["node"],
+    "sourceMap": false,
+    "declaration": false
+  },
+  "include": [
+    "backend/resources/results-data/tools/asset-migration-manifest.ts",
+    "backend/resources/results-data/tools/asset-migration-manifest.spec.ts",
+    "src/app/data/widp-domain.ts"
+  ]
+}
