@@ -15,10 +15,22 @@ const SUMMARY_PATH = path.join(
 );
 const CHECK_MODE = process.argv.includes("--check");
 
+/**
+ * Converts an absolute path into a stable, slash-separated repository path.
+ *
+ * @param {string} absolutePath Path contained by the repository.
+ * @returns {string} Repository-relative path suitable for hashing and manifests.
+ */
 function toRepositoryPath(absolutePath) {
   return path.relative(REPOSITORY_ROOT, absolutePath).split(path.sep).join("/");
 }
 
+/**
+ * Recursively lists files in deterministic name order without modifying them.
+ *
+ * @param {string} directory Directory to inspect.
+ * @returns {string[]} Absolute file paths.
+ */
 function listFiles(directory) {
   return fs
     .readdirSync(directory, { withFileTypes: true })
@@ -29,6 +41,12 @@ function listFiles(directory) {
     });
 }
 
+/**
+ * Tests whether bytes decode as strict UTF-8.
+ *
+ * @param {Buffer} buffer File content.
+ * @returns {boolean} Whether decoding succeeds without replacement characters.
+ */
 function isValidUtf8(buffer) {
   try {
     new TextDecoder("utf-8", { fatal: true }).decode(buffer);
@@ -38,6 +56,13 @@ function isValidUtf8(buffer) {
   }
 }
 
+/**
+ * Conservatively identifies BOM-marked Unicode, strict UTF-8, or unknown
+ * single-byte content. This does not attempt to diagnose historical mojibake.
+ *
+ * @param {Buffer} buffer File content.
+ * @returns {"utf-8-bom"|"utf-16le-bom"|"utf-16be-bom"|"utf-8"|"unknown-single-byte"} Detected encoding class.
+ */
 function detectEncoding(buffer) {
   if (buffer.length >= 3 && buffer.subarray(0, 3).equals(Buffer.from([0xef, 0xbb, 0xbf]))) {
     return "utf-8-bom";
@@ -54,6 +79,12 @@ function detectEncoding(buffer) {
   return "unknown-single-byte";
 }
 
+/**
+ * Calculates the content fingerprint used by the immutable asset baseline.
+ *
+ * @param {Buffer|string} buffer Content to hash.
+ * @returns {string} Lowercase hexadecimal SHA-256 digest.
+ */
 function sha256(buffer) {
   return crypto.createHash("sha256").update(buffer).digest("hex");
 }
@@ -72,6 +103,15 @@ function countByPathSegment(entries, allowedValues) {
   return Object.fromEntries(Object.entries(counts).sort(([a], [b]) => a.localeCompare(b)));
 }
 
+/**
+ * Builds the deterministic source-asset inventory entirely in memory.
+ *
+ * The aggregate hash covers both paths and content hashes, so additions,
+ * removals, renames, and byte changes are all observable.
+ *
+ * @returns {object} Inventory document ready for deterministic serialization.
+ * @throws {Error} When the configured asset root does not exist.
+ */
 function buildInventory() {
   if (!fs.existsSync(ASSET_ROOT)) {
     throw new Error(`Asset root does not exist: ${ASSET_ROOT}`);
@@ -129,6 +169,12 @@ function renderTable(values) {
     .join("\n");
 }
 
+/**
+ * Renders the review-friendly Markdown companion to the JSON inventory.
+ *
+ * @param {object} inventory Generated inventory document.
+ * @returns {string} Deterministic Markdown summary.
+ */
 function renderSummary(inventory) {
   const summary = inventory.summary;
   return `# Source Asset Inventory Baseline
@@ -200,6 +246,13 @@ function serializeInventory(inventory) {
   return `${JSON.stringify(inventory, null, 2)}\n`;
 }
 
+/**
+ * Verifies one generated baseline without writing to disk.
+ *
+ * @param {string} filePath Baseline file to verify.
+ * @param {string} expectedContent Deterministically regenerated content.
+ * @throws {Error} When the baseline is missing or stale.
+ */
 function assertMatches(filePath, expectedContent) {
   if (!fs.existsSync(filePath)) {
     throw new Error(`Baseline file is missing: ${toRepositoryPath(filePath)}`);
@@ -212,6 +265,12 @@ function assertMatches(filePath, expectedContent) {
   }
 }
 
+/**
+ * Generates baseline reports or verifies them when invoked with `--check`.
+ *
+ * This function never writes within `src/assets`. Normal mode writes only the
+ * generated files under `docs/baselines`; check mode performs no writes.
+ */
 function main() {
   const inventory = buildInventory();
   const inventoryContent = serializeInventory(inventory);
