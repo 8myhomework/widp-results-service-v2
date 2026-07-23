@@ -38,6 +38,9 @@ package-lock.json
 testem.log
 /typings
 
+# Local assessment control documents (may contain PII)
+/docs/control-docs/
+
 # System files
 .DS_Store
 Thumbs.db
