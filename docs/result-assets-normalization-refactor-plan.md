@@ -299,6 +299,8 @@ Acceptance criteria:
 
 Review every `duplicate`, `conflict`, `ambiguous`, and `invalid` record.
 
+Current review status: complete. The project owner approved the resolution rules on 2026-07-22, as recorded in `docs/asset-migration-phase-3-review.md`. The schema-version 2 manifest reports zero unresolved records, so Phase 4 may begin.
+
 Required decisions include:
 
 * Which source supplies each required Male and Female canonical record when legacy neutral and gender-specific Class C assets overlap.

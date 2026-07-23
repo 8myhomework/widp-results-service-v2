@@ -29,21 +29,39 @@ export type MigrationStatus =
   | "ambiguous"
   | "invalid";
 
+export type ContentKind =
+  | "area-profile"
+  | "overview"
+  | "area-introduction"
+  | "non-content";
+
+export type CatalogDisposition =
+  | "selected"
+  | "fallback"
+  | "redundant"
+  | "excluded"
+  | "unresolved";
+
 /** One proposed mapping from an immutable source asset to the canonical tree. */
 export type AssetMigrationRecord = {
   originalPath: string;
   canonicalPath: string | null;
   canonicalKey: string | null;
+  contentKind: ContentKind;
+  sourceGender: Gender | "Shared" | null;
+  targetGender: Gender | null;
   detectedEncoding: string;
   sourceChecksum: string;
   normalizedContentChecksum: string;
   status: MigrationStatus;
+  disposition: CatalogDisposition;
+  selectedForCatalog: boolean;
   notes: string[];
 };
 
 /** Deterministic report produced by the read-only migration analyzer. */
 export type AssetMigrationManifest = {
-  schemaVersion: 1;
+  schemaVersion: 2;
   sourceRoot: "src/assets";
   canonicalRoot: "generated/content/<version>";
   summary: {
@@ -52,6 +70,9 @@ export type AssetMigrationManifest = {
     profileSourceCount: number;
     uniqueCanonicalKeyCount: number;
     statusCounts: Record<MigrationStatus, number>;
+    dispositionCounts: Record<CatalogDisposition, number>;
+    selectedRecordCount: number;
+    unresolvedRecordCount: number;
     candidateKeysByClass: Record<ReportClass, number>;
     uniqueKeysByClass: Record<ReportClass, number>;
     expectedKeysPerClass: 612;
@@ -68,11 +89,22 @@ type ProfileDimensions = {
   area: Area;
   genders: readonly Gender[];
   temperamentCode: TemperamentAssetCode;
+  sourceGender: Gender | "Shared";
+};
+
+type SupportingDimensions = {
+  reportClass: ReportClass;
+  language: Language;
+  ageGroup: AgeGroup;
+  area: Area | null;
+  genders: readonly Gender[];
+  sourceGender: Gender | "Shared";
+  kind: "overview" | "area-introduction";
 };
 
 type CandidateResult =
   | { kind: "profile"; dimensions: ProfileDimensions; notes: string[] }
-  | { kind: "supporting"; notes: string[] }
+  | { kind: "supporting"; dimensions: SupportingDimensions; notes: string[] }
   | { kind: "invalid"; notes: string[] };
 
 const REPOSITORY_ROOT = path.resolve(process.cwd());
@@ -87,6 +119,13 @@ const STATUS_ORDER: readonly MigrationStatus[] = [
   "conflict",
   "ambiguous",
   "invalid",
+];
+const DISPOSITION_ORDER: readonly CatalogDisposition[] = [
+  "selected",
+  "fallback",
+  "redundant",
+  "excluded",
+  "unresolved",
 ];
 const TEMPERAMENT_CODES = WIDP_CLASSIFICATIONS.map(
   (classification) => classification.assetCode
@@ -240,10 +279,39 @@ export function deriveProfileCandidate(originalPath: string): CandidateResult {
   const areaSegment = segments[hasGender ? 4 : 3];
 
   if (!isControlledValue(AREAS, areaSegment)) {
+    const basename = path.posix.basename(filename, extension);
+    const normalizedName = basename.toLowerCase();
+    const supportingArea = normalizedName.includes("leadership")
+      ? "Leadership"
+      : normalizedName.includes("social")
+      ? "Social"
+      : normalizedName.includes("relationship") ||
+        normalizedName.includes("releationship")
+      ? "Relationship"
+      : null;
+    const isOverview = normalizedName.includes("overview") ||
+      (normalizedName.includes("intro") && supportingArea === null);
+    if (!isOverview && supportingArea === null) {
+      return {
+        kind: "invalid",
+        notes: ["Text asset is neither an Area Profile nor recognized supporting content."],
+      };
+    }
     return {
       kind: "supporting",
+      dimensions: {
+        reportClass,
+        language: languageSegment,
+        ageGroup: ageGroupSegment,
+        area: isOverview ? null : supportingArea,
+        genders: hasGender ? [genderSegment] : GENDERS,
+        sourceGender: hasGender ? genderSegment : "Shared",
+        kind: isOverview ? "overview" : "area-introduction",
+      },
       notes: [
-        "Shared overview or Area-introduction content requires explicit catalog metadata.",
+        hasGender
+          ? "Gender-specific supporting content uses explicit catalog metadata."
+          : "Shared supporting content expands to explicit Male and Female candidates.",
       ],
     };
   }
@@ -300,6 +368,7 @@ export function deriveProfileCandidate(originalPath: string): CandidateResult {
       area: areaSegment,
       genders,
       temperamentCode,
+      sourceGender: hasGender ? genderSegment : "Shared",
     },
     notes,
   };
@@ -317,6 +386,36 @@ function canonicalRelativePath(
     gender,
     dimensions.area,
     `${key}.txt`,
+  ].join("/");
+}
+
+function supportingContentKey(
+  dimensions: SupportingDimensions,
+  gender: Gender
+): string {
+  const base = `${LANGUAGE_CODES[dimensions.language]}${
+    AGE_GROUP_CODES[dimensions.ageGroup]
+  }${GENDER_CODES[gender]}${dimensions.reportClass}`;
+  return dimensions.kind === "overview"
+    ? `SUP${base}O`
+    : `SUP${base}I${AREA_CODES[dimensions.area as Area]}`;
+}
+
+function supportingRelativePath(
+  dimensions: SupportingDimensions,
+  gender: Gender
+): string {
+  const filename =
+    dimensions.kind === "overview"
+      ? "Overview.txt"
+      : `${dimensions.area} Introduction.txt`;
+  return [
+    `Class${dimensions.reportClass}`,
+    dimensions.language,
+    dimensions.ageGroup,
+    gender,
+    "Supporting",
+    filename,
   ].join("/");
 }
 
@@ -338,19 +437,55 @@ export function createMigrationRecords(
   );
   const candidate = deriveProfileCandidate(originalPath);
 
-  if (candidate.kind !== "profile") {
+  if (candidate.kind === "invalid") {
+    const isApprovedExclusion = originalPath === ".gitkeep" || originalPath === "index.php";
     return [
       {
         originalPath,
         canonicalPath: null,
         canonicalKey: null,
+        contentKind: "non-content",
+        sourceGender: null,
+        targetGender: null,
         detectedEncoding: encoding,
         sourceChecksum,
         normalizedContentChecksum,
-        status: candidate.kind === "supporting" ? "ambiguous" : "invalid",
-        notes: candidate.notes,
+        status: "invalid",
+        disposition: isApprovedExclusion ? "excluded" : "unresolved",
+        selectedForCatalog: false,
+        notes: isApprovedExclusion
+          ? [...candidate.notes, "Approved for exclusion from the compiled content catalog."]
+          : candidate.notes,
       },
     ];
+  }
+
+  if (candidate.kind === "supporting") {
+    return candidate.dimensions.genders.map((gender) => ({
+      originalPath,
+      canonicalPath: supportingRelativePath(candidate.dimensions, gender),
+      canonicalKey: supportingContentKey(candidate.dimensions, gender),
+      contentKind: candidate.dimensions.kind,
+      sourceGender: candidate.dimensions.sourceGender,
+      targetGender: gender,
+      detectedEncoding: encoding,
+      sourceChecksum,
+      normalizedContentChecksum,
+      status: "ready" as const,
+      disposition:
+        candidate.dimensions.sourceGender === "Shared"
+          ? ("fallback" as const)
+          : ("selected" as const),
+      selectedForCatalog: true,
+      notes: [
+        ...candidate.notes,
+        ...(originalPath.includes("Releationship")
+          ? [
+              "Corrected misspelled Relationship filename in canonical metadata and output path.",
+            ]
+          : []),
+      ],
+    }));
   }
 
   return candidate.dimensions.genders.map((gender) => {
@@ -376,10 +511,18 @@ export function createMigrationRecords(
         canonicalKey
       ),
       canonicalKey,
+      contentKind: "area-profile" as const,
+      sourceGender: candidate.dimensions.sourceGender,
+      targetGender: gender,
       detectedEncoding: encoding,
       sourceChecksum,
       normalizedContentChecksum,
       status: "ready" as const,
+      disposition:
+        candidate.dimensions.sourceGender === "Shared"
+          ? ("fallback" as const)
+          : ("selected" as const),
+      selectedForCatalog: true,
       notes,
     };
   });
@@ -412,12 +555,32 @@ export function classifyCollisions(
     if (group.length < 2) continue;
     const hashes = new Set(group.map((record) => record.normalizedContentChecksum));
     const status: MigrationStatus = hashes.size === 1 ? "duplicate" : "conflict";
+    const genderSpecific = group.filter(
+      (record) =>
+        record.sourceGender !== null && record.sourceGender !== "Shared"
+    );
+    const hasApprovedPrecedence = genderSpecific.length === 1;
     for (const record of group) {
       record.status = status;
+      if (hasApprovedPrecedence) {
+        const isSelected = record === genderSpecific[0];
+        record.disposition = isSelected ? "selected" : "redundant";
+        record.selectedForCatalog = isSelected;
+      } else {
+        record.disposition = "unresolved";
+        record.selectedForCatalog = false;
+      }
       record.notes.push(
         status === "duplicate"
           ? `Canonical key has ${group.length} sources with identical normalized content.`
           : `Canonical key has ${group.length} sources with different normalized content.`
+      );
+      record.notes.push(
+        hasApprovedPrecedence
+          ? record === genderSpecific[0]
+            ? "Selected by the approved gender-specific precedence rule."
+            : "Retained as provenance but superseded by the gender-specific source."
+          : "No approved rule selects one source from this collision."
       );
     }
   }
@@ -435,6 +598,8 @@ export function classifyCollisions(
     if (exactPaths.size < 2) continue;
     for (const record of group) {
       record.status = "conflict";
+      record.disposition = "unresolved";
+      record.selectedForCatalog = false;
       record.notes.push(
         "Canonical paths differ only by case and would collide on a case-insensitive filesystem."
       );
@@ -507,7 +672,9 @@ export function buildAssetMigrationManifest(): AssetMigrationManifest {
       left.originalPath.localeCompare(right.originalPath, "en") ||
       (left.canonicalKey ?? "").localeCompare(right.canonicalKey ?? "", "en")
   );
-  const profileRecords = records.filter((record) => record.canonicalKey !== null);
+  const profileRecords = records.filter(
+    (record) => record.contentKind === "area-profile"
+  );
   const uniqueKeys = new Set(profileRecords.map((record) => record.canonicalKey as string));
   const statusCounts = Object.fromEntries(
     STATUS_ORDER.map((status) => [
@@ -515,6 +682,12 @@ export function buildAssetMigrationManifest(): AssetMigrationManifest {
       records.filter((record) => record.status === status).length,
     ])
   ) as Record<MigrationStatus, number>;
+  const dispositionCounts = Object.fromEntries(
+    DISPOSITION_ORDER.map((disposition) => [
+      disposition,
+      records.filter((record) => record.disposition === disposition).length,
+    ])
+  ) as Record<CatalogDisposition, number>;
   const candidateKeysByClass = { A: 0, C: 0 };
   const uniqueKeysByClass = { A: 0, C: 0 };
   const missingKeysByClass = { A: [] as string[], C: [] as string[] };
@@ -536,7 +709,7 @@ export function buildAssetMigrationManifest(): AssetMigrationManifest {
   );
 
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     sourceRoot: "src/assets",
     canonicalRoot: "generated/content/<version>",
     summary: {
@@ -545,6 +718,11 @@ export function buildAssetMigrationManifest(): AssetMigrationManifest {
       profileSourceCount: new Set(profileRecords.map((record) => record.originalPath)).size,
       uniqueCanonicalKeyCount: uniqueKeys.size,
       statusCounts,
+      dispositionCounts,
+      selectedRecordCount: records.filter(
+        (record) => record.selectedForCatalog
+      ).length,
+      unresolvedRecordCount: dispositionCounts.unresolved,
       candidateKeysByClass,
       uniqueKeysByClass,
       expectedKeysPerClass: 612,
@@ -566,7 +744,7 @@ function renderExceptionReport(manifest: AssetMigrationManifest): string {
   );
   const lines = exceptionRecords.map(
     (record) =>
-      `| ${record.status} | \`${record.originalPath}\` | ${
+      `| ${record.status} | ${record.disposition} | \`${record.originalPath}\` | ${
         record.canonicalKey ? `\`${record.canonicalKey}\`` : "—"
       } | ${record.notes.join(" ").replaceAll("|", "\\|")} |`
   );
@@ -587,6 +765,10 @@ Generated by \`npm run manifest:assets\`. This report proposes mappings and clas
 | Conflicts | ${summary.statusCounts.conflict} |
 | Ambiguous supporting assets | ${summary.statusCounts.ambiguous} |
 | Invalid assets | ${summary.statusCounts.invalid} |
+| Selected catalog records | ${summary.selectedRecordCount} |
+| Redundant provenance records | ${summary.dispositionCounts.redundant} |
+| Excluded non-content records | ${summary.dispositionCounts.excluded} |
+| Unresolved records | ${summary.unresolvedRecordCount} |
 
 ## Canonical Matrix
 
@@ -599,8 +781,8 @@ Languages observed: ${summary.languagesObserved.join(", ")}.
 
 ## Exceptions
 
-| Status | Original path | Canonical key | Notes |
-| --- | --- | --- | --- |
+| Status | Disposition | Original path | Canonical key | Notes |
+| --- | --- | --- | --- | --- |
 ${lines.join("\n")}
 
 Run \`npm run manifest:assets:check\` to regenerate the report in memory and fail if the committed outputs differ.
