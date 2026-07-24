@@ -100,7 +100,9 @@ The build must fail when:
 ## Implementation sequence
 
 1. Characterize representative legacy inputs for all three languages, both age
-   groups, both genders, and both report classes.
+   groups, both genders, and both report classes. Complete: the committed
+   `docs/baselines/phase-5-content-characterization.json` fixture pins all 24
+   combinations plus targeted malformed and supporting-content cases.
 2. Parse legacy markup into an intermediate syntax tree without executing it.
 3. Convert the tree into strict `ProfileContentBlock` values.
 4. Apply known Portuguese and dotted-profile structural repairs at build time.

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "1.0.0",
+  "matrixProfile": {
+    "area": "Social",
+    "temperamentCode": "C"
+  },
+  "matrix": [
+    { "key": "EAMASC", "path": "ClassA/English/Adult/Male/Social/EAMASC.txt", "checksum": "c5f368b38a0ace1a09f8ab9281f8809db438301cb07b7139a462702102c4a52e" },
+    { "key": "EAMCSC", "path": "ClassC/English/Adult/Male/Social/EAMCSC.txt", "checksum": "86e6f219e3043a8041c3ebe1fbce94a5e4b3b5410e8e4ddf6f0507a3a3b60a96" },
+    { "key": "EAFASC", "path": "ClassA/English/Adult/Female/Social/EAFASC.txt", "checksum": "9ebc0b4c54c1d2e11c02f70882b92981a82861933a029181ba5587f4e806a65f" },
+    { "key": "EAFCSC", "path": "ClassC/English/Adult/Female/Social/EAFCSC.txt", "checksum": "d69c221aa5ce3e99d8ae6b35540d6fb3627ad47ba7a9f8b1161b7674dfae38c6" },
+    { "key": "EYMASC", "path": "ClassA/English/Youth/Male/Social/EYMASC.txt", "checksum": "835e77097a7e4a264a58ac0e5223f49f8a241ed140da2b808b35d72d619e15c1" },
+    { "key": "EYMCSC", "path": "ClassC/English/Youth/Male/Social/EYMCSC.txt", "checksum": "89faa23675e12a85ab6a6c7c4517c2c5ce03ba46864c84c8da5ba98300377dc0" },
+    { "key": "EYFASC", "path": "ClassA/English/Youth/Female/Social/EYFASC.txt", "checksum": "bca7b351a0890f91dfb2f38516fd57da0ff4e64821c44f5515a579711948e05e" },
+    { "key": "EYFCSC", "path": "ClassC/English/Youth/Female/Social/EYFCSC.txt", "checksum": "792e1f2806e87cff631b55281ccd5e4f4005fa9874e05b5fa6b5c3f3cd56c3ba" },
+    { "key": "SAMASC", "path": "ClassA/Spanish/Adult/Male/Social/SAMASC.txt", "checksum": "5f4c2afe6f286b4bae28036a026597adcb7f01cc1ec91d00ed35bd0af45020f6" },
+    { "key": "SAMCSC", "path": "ClassC/Spanish/Adult/Male/Social/SAMCSC.txt", "checksum": "e3485c54ccc9ae9858754fec631671fd7297202abcc4378d6592e58be645c6ca" },
+    { "key": "SAFASC", "path": "ClassA/Spanish/Adult/Female/Social/SAFASC.txt", "checksum": "5f4c2afe6f286b4bae28036a026597adcb7f01cc1ec91d00ed35bd0af45020f6" },
+    { "key": "SAFCSC", "path": "ClassC/Spanish/Adult/Female/Social/SAFCSC.txt", "checksum": "e3485c54ccc9ae9858754fec631671fd7297202abcc4378d6592e58be645c6ca" },
+    { "key": "SYMASC", "path": "ClassA/Spanish/Youth/Male/Social/SYMASC.txt", "checksum": "de2a5e16ea3407955020a1d5248ec7fb93883980d3335dc37909db51e4abef9a" },
+    { "key": "SYMCSC", "path": "ClassC/Spanish/Youth/Male/Social/SYMCSC.txt", "checksum": "d9747a1be0464bc00d83717270c1a14e99e08c2da69934def13c07e529e5dd55" },
+    { "key": "SYFASC", "path": "ClassA/Spanish/Youth/Female/Social/SYFASC.txt", "checksum": "de2a5e16ea3407955020a1d5248ec7fb93883980d3335dc37909db51e4abef9a" },
+    { "key": "SYFCSC", "path": "ClassC/Spanish/Youth/Female/Social/SYFCSC.txt", "checksum": "d9747a1be0464bc00d83717270c1a14e99e08c2da69934def13c07e529e5dd55" },
+    { "key": "PAMASC", "path": "ClassA/Portuguese/Adult/Male/Social/PAMASC.txt", "checksum": "e91fbfc825ecd056b689fe3ab5c928a5cf8c3d1141082bcdc677d793cc2ebb23" },
+    { "key": "PAMCSC", "path": "ClassC/Portuguese/Adult/Male/Social/PAMCSC.txt", "checksum": "3a3fbbaac817be68a7d9db00876d27d9d109fd2320b56f852ce4b92fec3b8429" },
+    { "key": "PAFASC", "path": "ClassA/Portuguese/Adult/Female/Social/PAFASC.txt", "checksum": "bc1f6e74d62c98df8434dc0afc268ea7238a02f1d6aa588877607212188680d4" },
+    { "key": "PAFCSC", "path": "ClassC/Portuguese/Adult/Female/Social/PAFCSC.txt", "checksum": "3a3fbbaac817be68a7d9db00876d27d9d109fd2320b56f852ce4b92fec3b8429" },
+    { "key": "PYMASC", "path": "ClassA/Portuguese/Youth/Male/Social/PYMASC.txt", "checksum": "6999ac7e366d11e6bb73c86cc87febdad61cfc8448a7960b1c511609b3037618" },
+    { "key": "PYMCSC", "path": "ClassC/Portuguese/Youth/Male/Social/PYMCSC.txt", "checksum": "c27026796360b7f55b2b568927e7775f901d9136272c4b3cf9ed26cbe0d454d8" },
+    { "key": "PYFASC", "path": "ClassA/Portuguese/Youth/Female/Social/PYFASC.txt", "checksum": "ea46a9f8dc0c1fab27ea72634dfa2551355d5c44d09a2c9ded45043408c0ed1d" },
+    { "key": "PYFCSC", "path": "ClassC/Portuguese/Youth/Female/Social/PYFCSC.txt", "checksum": "c27026796360b7f55b2b568927e7775f901d9136272c4b3cf9ed26cbe0d454d8" }
+  ],
+  "parserCases": [
+    {
+      "key": "EAFALP",
+      "kind": "area-profile",
+      "path": "ClassA/English/Adult/Female/Leadership/EAFALP.txt",
+      "checksum": "2108c4d103444ea5eabbb94d06101b92f529d1f3a155f97be92e9f68efaba195",
+      "traits": ["unbalanced-paragraph-tags"]
+    },
+    {
+      "key": "EYFARSC",
+      "kind": "area-profile",
+      "path": "ClassA/English/Youth/Female/Relationship/EYFARSC.txt",
+      "checksum": "1da3d85b6bd2975c02444b805f41df4aab6285075212e7fa5c2e17c700f486c7",
+      "traits": ["unbalanced-paragraph-tags"]
+    },
+    {
+      "key": "SUPEAMCO",
+      "kind": "overview",
+      "path": "ClassC/English/Adult/Male/Supporting/Overview.txt",
+      "checksum": "af58e6853741139f51a6dad66df695dc8e46c2c07bcfa918ebd903ad59529423",
+      "traits": ["dotted-profile-summary"]
+    },
+    {
+      "key": "SUPPAFCIS",
+      "kind": "area-introduction",
+      "path": "ClassC/Portuguese/Adult/Female/Supporting/Social Introduction.txt",
+      "checksum": "7d94ac6803411269b9580b379942f87d4cfa9dcf8289556d96dc0de8bef2acbc",
+      "traits": ["portuguese", "supporting-content"]
+    }
+  ]
+}
