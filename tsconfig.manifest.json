@@ -11,6 +11,8 @@
   "include": [
     "backend/resources/results-data/tools/asset-migration-manifest.ts",
     "backend/resources/results-data/tools/asset-migration-manifest.spec.ts",
+    "backend/resources/results-data/tools/stage-content-catalog.ts",
+    "backend/resources/results-data/tools/stage-content-catalog.spec.ts",
     "src/app/data/widp-domain.ts"
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "1.0.0",
+  "sourceRoot": "src/assets",
+  "sourceBaselineChecksum": "1a0f68c39cf88c4036ed6be45764c664bb432c7e8b2ba05c216eefcc88ad6f12",
+  "manifestSchemaVersion": 2,
+  "catalogChecksum": "5c7a3438356edc67110a8f8e20d2b2793a4d9da09f85b39a89ac5524811a255b",
+  "sourceFileCount": 1066,
+  "selectedRecordCount": 1276,
+  "areaProfileCount": 1224,
+  "supportingContentCount": 52,
+  "redundantProvenanceCount": 220,
+  "excludedSourceCount": 2,
+  "unresolvedRecordCount": 0
+}

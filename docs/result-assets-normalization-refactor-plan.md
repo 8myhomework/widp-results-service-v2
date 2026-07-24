@@ -327,6 +327,27 @@ Original imported assets must remain immutable and checksummed. The staged outpu
 
 This phase should be committed separately from factory changes so file moves and content changes remain reviewable.
 
+Current implementation status: complete. The `catalog:stage` command compiles the
+approved manifest into `generated/content/1.0.0` without modifying `src/assets`.
+The command validates the complete source inventory before and after staging,
+rejects path traversal and checksum drift, and promotes the staged directory only
+after validation succeeds. If that version already exists, it verifies the
+catalog byte-for-byte and refuses to overwrite divergent output.
+
+Catalog `1.0.0` contains:
+
+* 1,276 selected records: 1,224 Area Profiles and 52 supporting-content records.
+* 220 redundant source records retained as provenance.
+* 2 explicitly excluded non-content source files.
+* 0 unresolved records.
+* Source baseline checksum `1a0f68c39cf88c4036ed6be45764c664bb432c7e8b2ba05c216eefcc88ad6f12`.
+* Catalog checksum `5c7a3438356edc67110a8f8e20d2b2793a4d9da09f85b39a89ac5524811a255b`.
+
+The generated `catalog-index.json` records canonical metadata and all source
+provenance for each selected record. The generated `migration-log.json` records
+the source and catalog checksums and the validated record counts. The
+`catalog:check` command provides a read-only reproducibility check.
+
 Acceptance criteria:
 
 * Every canonical Area Profile path agrees with its filename.
