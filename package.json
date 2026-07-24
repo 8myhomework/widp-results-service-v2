@@ -19,7 +19,7 @@
     "catalog:stage": "npm run manifest:assets:build && node tmp/asset-manifest/backend/resources/results-data/tools/stage-content-catalog.js",
     "catalog:check": "npm run manifest:assets:build && node tmp/asset-manifest/backend/resources/results-data/tools/stage-content-catalog.js --check",
     "catalog:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/resources/results-data/tools/stage-content-catalog.spec.js",
-    "content:contract:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/resources/results-data/tools/content-normalizer/content-block-contract.spec.js tmp/asset-manifest/backend/resources/results-data/tools/content-normalizer/content-characterization.spec.js",
+    "content:contract:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/resources/results-data/tools/content-normalizer/content-block-contract.spec.js tmp/asset-manifest/backend/resources/results-data/tools/content-normalizer/content-characterization.spec.js tmp/asset-manifest/backend/resources/results-data/tools/content-normalizer/legacy-content-parser.spec.js tmp/asset-manifest/backend/resources/results-data/tools/content-normalizer/narrative-parity.spec.js",
     "normalize:3": "node backend/resources/results-data/tools/normalize-filenames.js",
     "fixpt:3": "node backend/resources/results-data/tools/fix-pt-summaries-in-3.js",
     "fixprofiles:3": "node backend/resources/results-data/tools/fix-dotted-profiles-in-3.js",

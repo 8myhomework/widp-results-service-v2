@@ -44,6 +44,12 @@ These counts confirm that the parser cannot require well-formed XML or HTML as
 input. It must repair only structure and encoding while preserving every piece
 of narrative text.
 
+Two selected gender-specific records are intentionally empty: `EYFCLSP` and
+`EYFCSMC`. Their shared legacy counterparts contain content, but the approved
+gender precedence and no-borrowing rules require the canonical Female records
+to remain empty. The normalizer must preserve them as empty block arrays so the
+future assembler can fail silently rather than substitute unapproved content.
+
 ## Current parsing paths
 
 ### HTML path
@@ -103,8 +109,16 @@ The build must fail when:
    groups, both genders, and both report classes. Complete: the committed
    `docs/baselines/phase-5-content-characterization.json` fixture pins all 24
    combinations plus targeted malformed and supporting-content cases.
-2. Parse legacy markup into an intermediate syntax tree without executing it.
+2. Parse legacy markup without executing it. In progress: the initial parser
+   accepts only the catalog's observed `p`, `div`, and `br` structural tags,
+   tolerates independently unbalanced boundaries, and emits strict blocks for
+   all pinned characterization inputs.
 3. Convert the tree into strict `ProfileContentBlock` values.
+   Complete for the initial parser: lexical narrative-parity tests prove that
+   all 1,276 selected catalog records retain the same Unicode word and number
+   tokens in the same order. Formatting-only markup, whitespace, heading
+   punctuation, and dotted leaders are excluded from the comparison because
+   they become typed structure.
 4. Apply known Portuguese and dotted-profile structural repairs at build time.
 5. Validate every compiled block with the shared contract validator.
 6. Emit a new versioned JSON catalog and a machine-readable conversion report.
