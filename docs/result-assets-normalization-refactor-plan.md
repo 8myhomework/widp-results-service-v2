@@ -361,15 +361,15 @@ Acceptance criteria:
 
 Replace the Class A parser, Class C parser, one-off fix scripts, and runtime repair functions with one build-time normalizer.
 
-Post-normalization TODO: design a single content-negotiation contract that can
-return either structured JSON or safely rendered HTML according to the request.
+Post-normalization TODO: implement a single content-negotiation contract that
+returns either structured JSON or safely rendered HTML according to a required
+`responseFormat: "json" | "html"` request-body attribute.
 Both representations must be produced from the same normalized result and must
 use identical scores, classifications, selected content, and canonical sequence.
 The HTML representation must be generated server-side from trusted structured
 blocks with contextual escaping; clients must not submit templates or arbitrary
-markup. Define the request mechanism, supported media types, sanitization rules,
-cache behavior, response-versioning policy, and JSON/HTML parity tests before
-implementing this delivery layer.
+markup. Define sanitization rules, cache behavior, response-versioning policy,
+and JSON/HTML parity tests before implementing this delivery layer.
 
 The normalizer should have small, testable stages:
 

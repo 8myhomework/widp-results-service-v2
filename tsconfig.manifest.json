@@ -14,6 +14,7 @@
     "backend/resources/results-data/tools/stage-content-catalog.ts",
     "backend/resources/results-data/tools/stage-content-catalog.spec.ts",
     "backend/resources/results-data/tools/stage-content-catalog-helpers/**/*.ts",
+    "backend/resources/results-data/tools/content-normalizer/**/*.ts",
     "src/app/data/widp-domain.ts"
   ]
 }
