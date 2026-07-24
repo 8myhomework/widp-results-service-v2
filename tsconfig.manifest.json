@@ -13,6 +13,7 @@
     "backend/resources/results-data/tools/asset-migration-manifest.spec.ts",
     "backend/resources/results-data/tools/stage-content-catalog.ts",
     "backend/resources/results-data/tools/stage-content-catalog.spec.ts",
+    "backend/resources/results-data/tools/stage-content-catalog-helpers/**/*.ts",
     "src/app/data/widp-domain.ts"
   ]
 }
