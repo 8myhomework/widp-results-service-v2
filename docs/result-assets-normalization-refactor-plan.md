@@ -402,6 +402,13 @@ Acceptance criteria:
 
 Split the current `generateFilePattern` responsibilities into explicit domain operations:
 
+Current implementation status: the first runtime-facing component,
+`ResultContentRepository`, loads the approved `2.0.0` index and resolves only
+exact, case-sensitive canonical keys. It verifies content checksums and block
+counts, returns defensive copies, preserves approved empty records, returns
+`null` for absent keys, and rejects duplicate or corrupted catalogs. It is not
+yet connected to the legacy controllers or factory.
+
 ```text
 validate request
     ↓
@@ -433,7 +440,8 @@ Acceptance criteria:
 * No filename fallback logic remains.
 * No suffix or path-segment search remains.
 * No language-specific branch is required for lookup.
-* Missing or duplicate content produces a typed server error.
+* Missing content produces an explicit typed absence without borrowing or
+  fallback; duplicate or corrupted catalog content fails closed.
 * HTML and JSON use the same scores, classifications, and selected content.
 * Placebo answers are retained but never change an Area total.
 * Area totals are clamped before two-digit parsing.
