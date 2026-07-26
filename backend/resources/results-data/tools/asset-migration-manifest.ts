@@ -20,7 +20,7 @@ import {
   ReportClass,
   TemperamentAssetCode,
   buildCanonicalResultKey,
-} from "../../../../src/app/data/widp-domain";
+} from "../../../domain/widp-domain";
 
 export type MigrationStatus =
   | "ready"

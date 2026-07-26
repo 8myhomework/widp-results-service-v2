@@ -24,6 +24,7 @@
     "structured-catalog:check": "npm run catalog:check && node tmp/asset-manifest/backend/resources/results-data/tools/content-normalizer/stage-structured-content-catalog.js --check",
     "structured-catalog:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/resources/results-data/tools/content-normalizer/structured-catalog-plan.spec.js",
     "result-content:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/services/result-content/result-content-repository.spec.js",
+    "backend-domain:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/domain/widp-domain.spec.js tmp/asset-manifest/backend/domain/assessment-definition.spec.js",
     "normalize:3": "node backend/resources/results-data/tools/normalize-filenames.js",
     "fixpt:3": "node backend/resources/results-data/tools/fix-pt-summaries-in-3.js",
     "fixprofiles:3": "node backend/resources/results-data/tools/fix-dotted-profiles-in-3.js",

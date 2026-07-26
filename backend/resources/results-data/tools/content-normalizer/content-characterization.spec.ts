@@ -10,7 +10,7 @@ import {
   LANGUAGES,
   REPORT_CLASSES,
   parseCanonicalResultKey,
-} from "../../../../../src/app/data/widp-domain";
+} from "../../../../domain/widp-domain";
 
 type FixtureRecord = {
   key: string;

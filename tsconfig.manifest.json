@@ -5,6 +5,8 @@
     "outDir": "./tmp/asset-manifest",
     "rootDir": ".",
     "types": ["node"],
+    "allowJs": true,
+    "checkJs": false,
     "sourceMap": false,
     "declaration": false
   },
@@ -16,6 +18,7 @@
     "backend/resources/results-data/tools/stage-content-catalog-helpers/**/*.ts",
     "backend/resources/results-data/tools/content-normalizer/**/*.ts",
     "backend/services/result-content/**/*.ts",
-    "src/app/data/widp-domain.ts"
+    "backend/domain/**/*.ts",
+    "backend/resources/questions/questionnaire_full.js"
   ]
 }

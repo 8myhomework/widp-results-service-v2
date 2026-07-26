@@ -1,8 +1,8 @@
-// Compatibility entry point for backend JavaScript modules. The TypeScript
-// source is resolved by the Angular server build, giving both runtimes one
-// canonical classification registry.
+// Compatibility entry point for backend JavaScript modules. Canonical domain
+// data is owned by the backend and exposed to clients through the API.
 export {
   assessmentOptions,
   categories,
+  SCORING_VERSION,
   temperaments,
-} from "../../../src/app/data/widp-domain";
+} from "../../domain/widp-domain";

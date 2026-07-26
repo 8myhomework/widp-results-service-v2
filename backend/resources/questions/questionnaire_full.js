@@ -1,3 +1,6 @@
+/** Version of the canonical backend-owned questionnaire definition. */
+export const questionnaireVersion = "1.0.0";
+
 export const questionnaire = [
   {
     id: 1,
@@ -249,8 +252,8 @@ export const questionnaire = [
     question: "How often do you participate in group events?",
     type: "select",
     options: [1, 2, 3, 4, 5, 6],
-    behaviorArea: "",
-    region: "",
+    behaviorArea: null,
+    region: null,
   },
   {
     id: 32,
@@ -258,16 +261,16 @@ export const questionnaire = [
       "How often do you like having others include you in their social functions?",
     type: "select",
     options: [1, 2, 3, 4, 5, 6],
-    behaviorArea: "",
-    region: "",
+    behaviorArea: null,
+    region: null,
   },
   {
     id: 33,
     question: "How often do you participate in group organizations?",
     type: "select",
     options: [1, 2, 3, 4, 5, 6],
-    behaviorArea: "",
-    region: "",
+    behaviorArea: null,
+    region: null,
   },
   {
     id: 34,
@@ -470,29 +473,23 @@ export const questionnaire = [
     question: "How often do you prefer to handle things on your own?",
     type: "select",
     options: [1, 2, 3, 4, 5, 6],
-    behaviorArea: "",
-    region: "",
+    behaviorArea: null,
+    region: null,
   },
   {
     id: 59,
     question: "How often do you look for guidance from others?",
     type: "select",
     options: [1, 2, 3, 4, 5, 6],
-    behaviorArea: "",
-    region: "",
+    behaviorArea: null,
+    region: null,
   },
   {
     id: 60,
     question: "How often do you like to solve problems independently?",
     type: "select",
     options: [1, 2, 3, 4, 5, 6],
-    behaviorArea: "",
-    region: "",
+    behaviorArea: null,
+    region: null,
   },
 ];
-export const assessmentOptions = {
-  genders: ["Male", "Female"],
-  ageRanges: ["Youth", "Adult"],
-  languages: ["English", "Spanish", "Portuguese"],
-  classTypes: ["A", "C"],
-};
