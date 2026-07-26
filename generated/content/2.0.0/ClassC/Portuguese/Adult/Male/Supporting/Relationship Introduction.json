@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPPAMCIR",
+  "kind": "area-introduction",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Portuguese/Adult/Male/Supporting/Relationship Introduction.txt",
+    "checksum": "8042d873cf5a6ce1eb3d7bc1d9ebad3679f8f4d816eafd08599e02cec71b13ec"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "O Perfil de Relacionamento identifica as preferências do indivíduo relativas ao envolvimento emocional e à afeição compartilhada pessoa-a-pessoa. Este perfil delineia as necessidades e desejos do indivíduo quanto ao compartilhamento de emoções e aos relacionamentos emocionais. Para a maioria das pessoas, o Perfil de Relacionamento é o padrão dominante que influencia o comportamento nas áreas Social e de Liderança.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Comparando-se o Perfil de Relacionamento com a situação atual da vida do indivíduo, você pode identificar áreas de conflito e ajudá-lo a satisfazer necessidades interiores que não estejam sendo atendidas.",
+      "attributes": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPEYFAIL",
+  "kind": "area-introduction",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Female/Supporting/Leadership Introduction.txt",
+    "checksum": "12100f4f5bbb760ed74d154ee2b704eebf3ee5964efb62f505c82f6abae835ad"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "The Youth Leadership Profile identifies the youth's potential ability to provide leadership, make decisions and assume responsibilities as they mature. This profile outlines the youth's needs and desires for independence, achievement and recognition. Since Leadership needs and desires are expressed through socializing with people, the Leadership Profile should not be evaluated alone. It should be interpreted with either the Social Profile or the Relationship Profile.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Evaluated together, the Leadership Profile and the Social Profile help determine the youth's activity needs. By comparing the results with the youth's current academic situation, you can target conflict areas and help the youth maximize academic skills.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Evaluated together, the Leadership Profile and the Relationship Profile help determine the youth's independence dependence needs in close relationships. By comparing the results with the youth's current life situation, you can target conflict areas and help the youth enhance close relationships.",
+      "attributes": []
+    }
+  ]
+}

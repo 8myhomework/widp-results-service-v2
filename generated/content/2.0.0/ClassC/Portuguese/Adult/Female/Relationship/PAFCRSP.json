@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "PAFCRSP",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Portuguese/Adult/Female/Relationship/PAFCRSP.txt",
+    "checksum": "79c01144d27820288606324d172d524687743c32ac6ddbddf0252235abd61f20"
+  },
+  "blocks": [
+    {
+      "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE RELACIONAMENTO DE ADULTO",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Sociável Orientado para pessoas Entusiástico Respondente Loquaz Afetuoso Compassivo",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calmo Amistoso Objetivo Prático Bem-humorado Confiável",
+      "attributes": []
+    },
+    {
+      "headline": "NECESSIDADES E DESEJOS DE RELACIONAMENTO",
+      "paragraph": "Sociável e atraente; habilidades sociais bem desenvolvidas. Parece querer um envolvimento profundo em seus relacionamentos íntimos, mas quer apenas quantidades moderadas de amor e afeição dos outros. Normalmente satisfeito com alguns poucos relacionamentos íntimos; conservador em suas ligações afetivas e em suas expectativas acerca das pessoas. Necessita de atenção e reconhecimento; boa habilidade de inspirar e encorajar outros. Expressa afeição facilmente; com freqüência, usa toques, abraços e outras demonstrações físicas de amor para com os outros. Expressa mais afeição do que necessita receber. Baixa reserva de energia; escolhe despender a energia disponível em pessoas, não em tarefas.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITÉRIOS PARA RELACIONAMENTOS",
+      "paragraph": "Excelentes habilidades interpessoais. Entusiástico com a vida; aceita todos os tipos de pessoas. Parece muito acessível, mas não necessita de um número ilimitado de amigos. Evita interações sociais excessivas; pode usar seu senso de humor irônico para manter distância. Atraído por pessoas que expressam o amor e a aprovação de que necessita. Fiel e dedicado aos amigos e companheiros de trabalho. Prefere uma rotina previsível em sua vida, inclusive em seus relacionamentos íntimos; pode escolher momentos de calma em casa ao invés de participar em eventos sociais.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE SI MESMO",
+      "paragraph": "Projeta uma auto-imagem otimista e confiante; parece satisfeito consigo e com suas realizações. Tende a focalizar em seus sucessos e ignorar seus fracassos. Algumas inseguranças e medo de rejeição interiores. Tenta projetar a imagem certa para as pessoas, a fim de ganhar aprovação; pode encobertar inseguranças agradando as pessoas. Mantém uma atitude prática em relação à vida e às pessoas. Pode ser auto-protetor de suas baixas reservas de energia; tende a evitar envolvimento excessivo com pessoas e problemas. Confiante de que é amado e aceito pelos que lhe são próximos.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO POR OUTROS",
+      "paragraph": "Amigável e aberto; prontamente dispõe-se a ajudar e a satisfazer às necessidades das pessoas. Atrai muitas pessoas por sua empatia e calor humano. Habilidade inata de fazer as pessoas se sentirem amadas e valorizadas. Compreensivo para com os problemas das pessoas; disposto a ouvir. Freqüentemente é o centro das atenções nos grupos. Parece mais disposto a envolver-se do que realmente está; pode falar ao invés de agir. Facilmente dá conselhos aos outros; pode parecer dominador, ocasionalmente.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE OUTROS",
+      "paragraph": "Forte necessidade de manter as pessoas felizes e satisfeitas. Gosta genuinamente das pessoas; focaliza em suas qualidades positivas e ignora suas fraquezas. Compassivo; identifica facilmente os sentimentos das pessoas. Fornece reforços positivos freqüentes. Receptivo às pessoas; indireto e cauteloso ao corrigi-las. Necessita de reconhecimento e valorização por seus esforços. Às vezes pode confiar em demasia; potencial para ser manipulado por pessoas mais agressivas. Usa o humor como defesa contra pessoas hostis ou controladoras, ou para evitar a pressão de outros.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO INTELECTUAL",
+      "paragraph": "Boas capacidades intelectuais; compreende melhor as pessoas do que idéias e conceitos. Boas habilidades para tomar decisões; raramente muda de idéia após ter formado uma opinião. Objetivo e prático. Pode procrastinar sob pressão; pode ser teimoso e resistente à mudança.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO EMOCIONAL",
+      "paragraph": "Calmo e estável; alegre; raramente temperamental ou deprimido. Experimenta emoções profundas, mas evita extremos de expressão. Pode usar seu senso de humor como defesa. Expressa amor e aprovação para com os outros com facilidade; pode usar suas fortes habilidades de comunicação interpessoal para criar um ambiente doméstico humano e apoiador. Raramente fica enraivecido ou expressa \"sentimentos feridos.\" Normalmente não internaliza raiva nem guarda mágoas. Evita a confrontação; valoriza um ambiente pacífico; tenta resolver os conflitos com rapidamente. Pode tornar-se ansioso ou temeroso se defrontado com mudanças, ou quando as pessoas lhe fazem cobranças excessivas; reage com teimosia.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVAÇÃO",
+      "paragraph": "Auto-motivado; raramente motivado por recompensa ou punição. Não agirá enquanto não for convencido intelectualmente. Forte desejo de evitar conflitos ou mudanças; pode ser teimoso e resistente à mudança.",
+      "attributes": []
+    },
+    {
+      "headline": "PERFIL DE REJEIÇÃO/ACEITAÇÃO",
+      "paragraph": "Sob certas circunstâncias, pode expressar medo de rejeição. Normalmente não teme a rejeição; confiante nos relacionamentos íntimos. Prefere receber a aprovação das pessoas; permanece estável mesmo quando rejeitado. Aceita as pessoas sem tentar mudá-las. Forte necessidade de fazer as pessoas se sentirem aceitas; normalmente não rejeita os outros.",
+      "attributes": []
+    },
+    {
+      "headline": "Sumário de fraquezas POTENCIAIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Teimoso; resistente a mudanças.",
+        "2. Baixa reserva de energia; evita envolvimentos.",
+        "3. Procrastinação; pode ser indisciplinado.",
+        "4. Indeciso; evita situações que requerem ação.",
+        "5. Humor sarcástico como forma de defesa.",
+        "6. Baixa auto-estima."
+      ]
+    },
+    {
+      "headline": "Sumário de valores PROVÁVEIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Sociável; orientado para pessoas; caloroso e amigável.",
+        "2. Estável; alegre; raramente agitado por pessoas ou situações.",
+        "3. Afetuoso; emocionalmente expressivo.",
+        "4. Compassivo; diplomático; boas habilidades de comunicação.",
+        "5. Bem-humorado; habilidade de ver o lado mais suave da vida.",
+        "6. Confiável; prático; fiel nos relacionamentos."
+      ]
+    }
+  ]
+}

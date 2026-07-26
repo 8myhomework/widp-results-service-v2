@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SAFCLPC",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Spanish/Adult/Female/Leadership/SAFCLPC.txt",
+    "checksum": "8d039c2f436b62afafbd00da58a36cc09c80c150d9ae03ed395215c85e7c42e7"
+  },
+  "blocks": [
+    {
+      "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE LIDERAZGO",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Tranquilo Amistoso Objetivo Diplomático Práctico Humorístico Fiable",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Independiente Visionario Productivo Decidido Inspirador Determinado Fuerte voluntad",
+      "attributes": []
+    },
+    {
+      "headline": "NECESIDADES Y DESEOS DE MANDO",
+      "paragraph": "Independiente. Tiene mucha confianza al tomar decisiones y asumir responsabilidades. Necesita una cantidad moderada de control sobre la vida y actividades de los demás; poco dispuesto a aceptar mucha dirección en su propia vida. Buenos dotes de mando; prefiere mandar, pero puede funcionar como subordinado. Fuerte necesidad de logro y reconocimiento; puede trabajar dentro de los límites de sus habilidades. Realista, no asume más responsabilidad de lo que puede completar con éxito. Baja reserva de energía; puede gastar la energía disponible en las tareas en vez de las relaciones. Muchas veces prefiere trabajar independientemente.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIO PARA LAS RELACIONES",
+      "paragraph": "Buenas habilidades sociales; extrovertido y personable. habilidad de actuar recíprocamente con todo tipo de persona. Muy selectivo al escoger a sus amigos; puede conocer a mucha gente casualmente. Fuerte necesidad de logro; Puede escoger actividades y amistades que le ayudarán a realizar sus metas, no por razones puramente sociales. Tiende a desarrollar las relaciones como una forma de ayudarse a realizar sus metas. Mantiene su propio criterio mental para las amistades; tiene la tendencia a escoger a la gente a la que él/ella pueda influenciar con facilidad, especialmente aquellos que le puedan ayudar. Lo atraen las personas que reconozcan y aprecien sus logros. Puede tener altas expectativas de los demás. Generalmente evita involucrarse demasiado en la vida y actividades de la gente; a veces puede asumir el papel de observador en vez de participante activo.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION DE SI MISMO",
+      "paragraph": "Optimista; tiene mucha auto-confianza; alta opinión de sus habilidades. Buen nivel de amor propio y buena imagen de sí mismo. Se siente seguro en creer que sus propias opiniones y percepciones son las correctas. Mantiene una actitud de competencia; generalmente tiene una respuesta o una solución para los problemas. Fija altas metas para sí mismo. Organiza cada área de su vida hacia realizar estas metas; toma acciones deliberadas y bien planificadas. Puede adaptar su comportamiento a las circunstancias y asumir cualquier papel que cree que sea necesario para el logro. Puede protegerse a sí mismo por su baja reserva de energía; mantiene una actitud de no involucrarse en muchos de los aspectos de la vida. Raras veces es introspectivo; solamente puede verse desde una perspectiva positiva.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION POR LOS DEMAS",
+      "paragraph": "Tranquilo y estable, aún bajo presión. Generalmente es percibido por los demás como amistoso y comprensivo; encuentra el humor en la mayoría de las situaciones. Puede relacionarse bien con las personalidades hostiles o difíciles. Proyecta una imagen de estabilidad y competencia. Puede ser directo y franco; le puede faltar el tacto a veces en su trato con la gente. Puede ayudar a los demás a resolver sus conflictos, aunque no se involucrará personalmente. Usa sus excelentes habilidades verbales, especialmente el humor sarcástico, como una defensa.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION DE LOS DEMAS",
+      "paragraph": "Se orienta hacia las tareas; puede tener una comprensión limitada de las necesidades y los deseos de la gente. Tiende a evaluar a la gente lógicamente en vez de emocionalmente; mantiene una visión objetiva y práctica de la vida. Se siente seguro de sí mismo; tiende a no confiarse de los motivos de la gente. Puede llegar a impacientarse con la gente que no cumple con sus estándares altos en cuanto a la ejecución de las tareas; puede verse como que pide mucho de los demás. Estima a la gente productiva y que se oriente hacia las tareas; puede dominar a la gente menos agresiva. Independiente; mantiene alguna distancia, aún en las relaciones íntimas.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION INTELECTUAL",
+      "paragraph": "Altas capacidades intelectuales. Imagina los proyectos con facilidad; fija y realiza metas realistas. Perfeccionista. Objetivo; práctico; auto-disciplinado. Habilidad de tomar decisiones intuitivas rápidamente; raras veces cambia de opinión una vez que la haya formado. Fuerte voluntad de implementar las decisiones.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION EMOCIONAL",
+      "paragraph": "Optimista; raras veces se desanima. Disciplinado en su expresión emocional; generalmente no reconoce ni demuestra emociones profundas. Usa su sentido del humor como una defensa. Puede reaccionar con frustración si le aplican presión, o si la gente no alcanza sus expectativas. Puede ponerse de mal humor fácilmente; puede expresar su enojo a través del humor sarcástico. Puede internalizar la ira o sentir resentimiento. Tiende a tener miedo de perder el control de la gente y las situaciones en su ambiente.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION AL TRABAJO",
+      "paragraph": "Independiente. Se orienta hacia las tareas en vez de hacia la gente. Disciplinado y bien organizado; altamente dedicado a la excelencia en su trabajo. Determinado y persistente al completar las tareas; no se desanima por los obstáculos. Acercamiento práctico al trabajo; perfeccionista; trabaja a paso consistente y productivo. Puede estar poco dispuesto a delegar a los demás; muchas veces prefiere trabajar solo. Excelentes dotes de mando y de resolver los problemas. Resiste a los gerentes autoritarios; puede procrastinar si le aplican presión. Más productivo cuando le permiten trabajar independientemente, en control de su propio horario y actividades.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVACION",
+      "paragraph": "Se motiva por su propia cuenta por su necesidad de logro; se motiva por la promesa de reconocimiento por sus logros. Pocas veces se motiva a cambiar por las influencias externas. Si la gente trata de controlarlo o meterse en sus responsabilidades, puede reaccionar con resistencia obstinada.",
+      "attributes": []
+    },
+    {
+      "headline": "RETRATO DE ACEPTACION/ RECHAZO",
+      "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; no toma el rechazo personalmente.",
+      "attributes": []
+    },
+    {
+      "headline": "Resumen de los puntos fuertes PROBABLES",
+      "paragraph": "",
+      "attributes": [
+        "1. Tranquilo y estable; alegre; raras veces se agita por la gente o las situaciones.",
+        "2. Sociable; amistoso; fiel a la gente y a las responsabilidades.",
+        "3. Independiente; buenos dotes de mando.",
+        "4. Fuerte voluntad; determinado; no vacila bajo la presión.",
+        "5. Lógico; objetivo; práctico; se orienta hacia las metas.",
+        "6. Humorístico; la habilidad de ver el lado más positivo de la vida."
+      ]
+    },
+    {
+      "headline": "Resumen de las debilidades POSIBLES",
+      "paragraph": "",
+      "attributes": [
+        "1. Poco emotivo; se orienta hacia las tareas en vez de hacia la gente.",
+        "2. Obstinado; resiste el cambio.",
+        "3. Protege a sí mismo; egoísta; evita el envolvimiento.",
+        "4. El enojo; la hostilidad; el humor sarcástico.",
+        "5. Procrastinación.",
+        "6. Baja reserva de energía."
+      ]
+    }
+  ]
+}

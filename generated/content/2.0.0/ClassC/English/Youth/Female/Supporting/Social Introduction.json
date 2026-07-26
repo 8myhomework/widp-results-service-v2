@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPEYFCIS",
+  "kind": "area-introduction",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Youth/Female/Supporting/Social Introduction.txt",
+    "checksum": "ca644ecaf97541391cee95b6b9b40fcd1bc7036ede73a11e9474b8bdce537f8d"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "The Youth Social Profile identifies general social orientation. This profile outlines the youth's needs and desires for friendships, school associations and other casual relationships. By comparing the Social Profile with the youth's current life situation, you can target conflict areas and help the individual achieve a comfortable level of interpersonal contact at home, school and socially.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "The Social Profile should be applied only to the youth's superficial social/school contacts. To determine the individual's needs and desires in close personal relationships, please consult the Relationship Profile.",
+      "attributes": []
+    }
+  ]
+}

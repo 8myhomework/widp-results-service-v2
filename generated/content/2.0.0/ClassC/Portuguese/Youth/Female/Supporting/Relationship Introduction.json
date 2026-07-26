@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPPYFCIR",
+  "kind": "area-introduction",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Portuguese/Youth/Female/Supporting/Relationship Introduction.txt",
+    "checksum": "1744bc2b8fd5b9fac650326b52c838c3881f43446e7b65dcda237dc4f805c169"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "O Perfil de Relacionamento identifica as preferências do jovem relativas ao envolvimento emocional e à afeição compartilhada pessoa-a-pessoa. Este perfil delineia as necessidades e desejos do jovem quanto ao compartilhamento de emoções e aos relacionamentos. Para a maioria das pessoas, o Perfil de Relacionamento é o padrão dominante que influencia o comportamento nas áreas Social e de Liderança.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Comparando-se o Perfil de Relacionamento com a situação atual da vida do jovem, você pode identificar áreas de conflito e ajudá-lo a satisfazer suas necessidades interiores de amor e afeto.",
+      "attributes": []
+    }
+  ]
+}

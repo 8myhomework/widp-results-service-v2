@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAMASMC",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Adult/Male/Social/EAMASMC.txt",
+    "checksum": "65ba854e7511e013fde304c0d92688b89d6c7efc06ef8aedb03dea737d009723"
+  },
+  "blocks": [
+    {
+      "headline": "SOCIAL NEEDS AND DESIRES",
+      "paragraph": "High need for privacy; usually prefers to be alone. Socializes with very few people; tends to avoid social events. Rarely initiates friendships; prefers not to be approached by others. Needs acceptance and approval from others, but fear of rejection prevents him from involvement with people. May view life as a series of tasks to perform; understands tasks but may have difficulty understanding people. More comfortable relating one-on-one or in small groups than in large gatherings. Strong family orientation; considers his home a sanctuary from the world. Needs daily time alone to counter the stress of interaction with people.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Loyal and committed to the few people he chooses for friends; allows himself to become vulnerable only with carefully selected people. Dependable; quick to make sacrifices for his friends; willing to become involved in humanitarian causes that benefit mankind. May have impossibly high expectations for himself and others. Tends to evaluate people intellectually rather than emotionally; values those who share his logical and rational approach to life. Avoids conflict in interpersonal relationships; usually avoids aggressive or domineering people.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Although intellectually gifted and talented in many areas, may be hindered by low self-esteem and fear of rejection. Tends to be introspective and self-critical; may endlessly analyze his behavior and perceived faults. Frequently focused inwardly on his thoughts rather than outwardly on people or events. May feel inferior in comparison to others. Can be pessimistic about his abilities; may be unaware of his potential in life. Perfectionistic; may set impossible standards for himself and become depressed when he fails to attain them.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Projects an image of competence and confidence; adept at hiding his insecurities; fears criticism and making mistakes. Can be friendly and outgoing with people who have earned his trust. Although compassionate and sensitive to people's needs, his logical outlook may give the impression that he is cold or indifferent. May be perceived as unfriendly; a loner. Careful and precise in his communications; has difficulty with small talk or casual conversations. Reluctant to share his knowledge with others, especially in large groups.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Because of his fear of rejection, he may be suspicious of people's motives; may project his own negative self-perception onto others. Usually evaluates their words and behavior to determine if he is being rejected; may become silent or withdraw if he perceives rejection. Can be easily hurt, sometimes by the innocent comments or actions of others; rarely shows his emotions. Non-assertive even when his opinion is correct; avoids interpersonal aggression. May apply his own high standards to others; can become critical of those who fail to measure up.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Intellectually gifted; a creative thinker; may score in the genius range on intelligence tests. Unlimited capacity to acquire new knowledge and skills. Logical and analytical in his approach to life; frequently asks questions to get all the facts. Collects data before making decisions. Very observant of people and his environment. Constantly thinking, evaluating, questioning; mentally sees vivid, detailed pictures; can be very creative. If he learns to control his thoughts, can be highly productive and maintain a positive attitude. If his thoughts are uncontrolled, he may experience emotional mood swings. May often mentally relive negative events.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Compassionate and empathetic toward others, but reluctant to share his emotions. Emotionally guarded; may equate emotional expression with loss of control. May tend to be moody and pessimistic; may struggle with depression. Often feels anger at himself or others but internalizes rather than expresses it. May allow anger to build over a period of time, then explode over a minor situation. Tends to hold grudges and mentally plan vengeance against the offender. May be prone to stress-related physical ailments. Can become anxious if required to socialize frequently or for long time periods, or if deprived of daily time alone. Also, may feel anxiety if criticized; strong need to avoid making mistakes. Prefers to avoid situations that require emotional openness instead of intellectual analysis.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK ORIENTATION",
+      "paragraph": "Task-oriented rather than people-oriented. Analytical; approaches tasks in a logical, organized manner. Can visualize projects from start to finish; works tirelessly to achieve goals and meet deadlines. Self-disciplined; works well independently; resists authoritarian leadership. Gathers facts before making decisions, to avoid making a mistake; may appear indecisive at times. Perfectionistic; checks work down to the smallest detail to ensure that it is error-free; rarely satisfied with the results. Excellent leadership ability in familiar areas of responsibility; needs to gather and evaluate data before moving into unknown areas or responsibilities. Functions well in a structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Independent and self-motivated; needs to perform well to meet his personal high standards. Strong-willed; can be stubborn. Usually not motivated by the promise of reward or the threat of punishment. May have a strong fear of economic failure; this can be a primary self-motivator in the workplace.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Severe fear of rejection; defensive; avoids people and situations that cause him to feel rejected. Concerned about appearing incompetent and being criticized for his mistakes.",
+      "attributes": []
+    }
+  ]
+}

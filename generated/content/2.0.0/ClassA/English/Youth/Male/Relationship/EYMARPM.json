@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMARPM",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Relationship/EYMARPM.txt",
+    "checksum": "90fdc3a25c8ab25dd54978d31a7b16e4de3936d5cafd0b4f4f4f067427bc91d9"
+  },
+  "blocks": [
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "Develops good social skills; can be outgoing and personable. Flexible; adapts easily to solitude or interaction with people. May appear to desire more social contact than he actually wants; needs only a few close friends, although he may have many casual acquaintances. Capable of expressing moderate amounts of love and affection in close relationships; expresses more love than he needs to receive. Prefers minimal demonstrations of love from others; may feel smothered by too much physical affection. Needs acceptance and approval from others, but concern about rejection prevents him from over-involvement with people. To this youth, life is a series of tasks to perform; understands tasks but may have difficulty understanding people. Low energy reserve; may expend available energy on tasks instead of on relationships. May expect the other person to expend more effort in maintaining the friendship or relation. Values his privacy; may need daily time alone to counter the stress of interaction with people. This youth responds best to a peaceful, non-demanding lifestyle; strong family orientation.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Seems friendly and sociable, but rarely initiates social interactions or friendships. Avoids extensive socialization; people tend to drain his energy. Maintains attitude of an observer in life rather than an active participant. Loyal and committed in close relationships; allows himself to be completely open only with carefully selected people. Dependable; quick to make sacrifices for his friends. Tends to choose friends whom he considers to be smart. Prefers a predictable routine in his life; avoids over-involvement in most aspects of life, including his family and close friends. Avoids conflict in interpersonal relationships; usually avoids aggressive or controlling people.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Projects a good self-concept to others but tends to have some fear of rejection and doubt about his abilities. Despite his talents and gifts, may be pessimistic about his potential in life. Can be introspective and self-critical; may think endlessly about his behavior and perceived faults. Often may focus inwardly on his thoughts rather than outwardly on people and events. May feel inferior to others; may hold unreasonably high expectations of himself. Usually confident that he is loved and accepted by those close to him. Secure in believing his own opinions and perceptions are of value.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Tends to project an image of consistency and competence; experiences some fear of making mistakes and being criticized. May demonstrate an ability to remain calm and steady, even under pressure. Relates well to most people. Compassionate and sensitive to people's needs. May appear more sociable than he really is; protective of his privacy. Logical and practical inclination; can be blunt and tactless at times. May express love by doing tasks for others rather than by verbal or physical demonstrations. Non-assertive and non-confrontive; may use sarcastic humor as a defense. Tends to have a complacent attitude; those close to him may feel unloved or neglected at times, wanting more attention and expressions of love than he is able to give.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Tends to choose friends whom he considers to be smart; may have little understanding of emotionally expressive people. Goal-oriented in his approach to life. Tendency to be judgmental or suspicious of others; may become silent or withdraw if he perceives rejection. Although he does not easily reach out to people, he can be responsive to their problems and needs. Faithful and committed in established relationships. May become critical of those who attempt to change or control him.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "A creative thinker; develops a strong analytical mind; Good capacity to acquire new knowledge and skills. Logical in his approach to people and situations; frequently asks questions to get all the facts. Prefers to collect all available data before making decisions; tendency to procrastinate in unfamiliar areas of responsibility. Observant of people and his environment. Constantly thinking, evaluating, questioning. Strong-willed; can be stubborn. Will develop an excellent ability to identify problems and inequities and to inspire others to develop solutions. Task-oriented rather than people-oriented; practical. Apt to be self-disciplined; works well independently; can be perfectionistic about details.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Compassionate and empathetic toward others, but reluctant to share his emotions. Reserved in his emotional expression; usually remains calm and consistent. Experiences strong love and loyalty in close relationships, but has difficulty expressing his emotions verbally. May feel moody or pessimistic at times, especially if his thoughts dwell on negatives. Likely to demonstrate a good ability to remain self-controlled, even in pressure situations. May use humor or sarcasm instead of emotional expression as a defense. Tends to internalize anger; may hold grudges rather than resolve the problem. Usually avoids confrontation; tries to maintain peace in every situation. May become anxious if criticized or if excessive demands are placed on him. Responds best to an orderly home and work environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated; needs to be motivated intellectually, with data and facts. Seldom motivated by reward or punishment. Strong desire to avoid conflict or change; can be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some inner concerns over rejection by others; may defend against rejection by maintaining distance in most relationships. His intellectual leaning may be perceived as rejection by some people. May defend against hostile or uncooperative people by using sarcasm or humor.",
+      "attributes": []
+    }
+  ]
+}

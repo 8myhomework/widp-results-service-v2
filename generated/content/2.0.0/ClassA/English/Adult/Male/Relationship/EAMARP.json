@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAMARP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Adult/Male/Relationship/EAMARP.txt",
+    "checksum": "7e2b54f9b5aca4356ef43e7f4ac572ca4c2559a2837802b023ee36b9f29ad56d"
+  },
+  "blocks": [
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "Needs to express and receive moderate amounts of love and affection in close relationships. Balanced needs; expresses realistic amounts of love to others; does not need frequent assurances of love. Usually content with a few close relationships. May expect the other person to expend more effort than he does, to maintain the relationship and initiate expressions of love. Strong need to maintain a peaceful, non-demanding lifestyle. Excellent ability to be content with whatever situation he encounters; tends to accept the status quo in life. Conservative in his attachments and expectations of people. Low energy reserve; may choose to expend available energy on tasks, not relationships. Strong need to avoid fatigue; much of his behavior may be directed toward meeting this need. Prefers a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Friendly and sociable; genuinely likes people. Free from compulsive needs, fear of rejection, low self-esteem and other barriers to relationships. Avoids extensive social interaction; people tend to drain his energy. Needs a predictable routine in his life, including his close relationships. Prefers quiet time at home instead of participation in social events. Maintains attitude of non-involvement in life; usually prefers to be a spectator instead of an active participant. Rarely initiates social interactions or friendships, but readily participates when invited. Usually depends on others to initiate and maintain relationships with him. Faithful and committed to friends and loved ones.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Confident and self-contained; satisfied with his abilities and accomplishments. Secure in believing his own opinions and perceptions are correct. Maintains a practical approach to life and people. Despite his ideas and abilities, may be an underachiever because of the need to protect his energy reserve; may seem unconcerned about reaching his potential in life. Calm and complacent; rarely introspective; good self-esteem and self-image. Confident that he is loved and accepted by those close to him.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Calm and stable, even under pressure. Usually perceived as friendly and understanding; finds humor in most situations. Ability to relate well to people, including hostile or difficult personalities. Diplomatic; a natural negotiator; often brings objectivity and peace into troubled situations. Skilled in helping people resolve conflicts but avoids personal involvement in any conflict situation. Non-assertive and non-confrontive; uses his excellent verbal skills, especially sarcastic humor, as a defense. His loved ones may feel neglected at times, wanting more attention and expressions of love than he can give.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Compassionate and understanding of others; empathetic listener. Usually accepting of people; patient; willing to assist and encourage. Views others positively; tolerant of their faults and mistakes. Needs recognition and appreciation for his efforts. Avoids over-involvement in the lives and activities of others; maintains some distance even in close relationships. May become critical of those who attempt to change or control him.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual abilities. Carefully gathers facts and considers options before making a decision; rarely changes his mind once he has formed an opinion. May procrastinate when faced with decision-making; prefers shared responsibility. Objective; practical; highly self-disciplined. Excellent ability to identify problems and inequities; inspires others to develop solutions. Well-organized; accurate and precise in his work. Conservative in his approach to life; unlikely to take risks.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Emotionally stable; usually cheerful and calm. Avoids extremes of emotional expression; uses his sense of humor as a defense. Not prone to moodiness or depression. Experiences strong emotions but does not express them easily, even in close relationships; difficulty verbalizing his love for others. Rarely becomes angry or experiences \"\"hurt feelings.\"\" Avoids confrontation; tries to maintain peace in every situation. May become anxious or fearful when faced with change, or when people place excessive demands on him. Also, may feel anxiety in conflict situations, even if he is not directly involved.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated; needs to be convinced intellectually before taking action. Strong desire to avoid conflict or change; can be stubborn and resistant to change, even if the changes will bring improvement. Seldom motivated by outside influences to change; may change his behavior to avoid conflict (punishment) or achieve peace (reward).",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Usually does not fear rejection or need acceptance by others. Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others. Does not deliberately reject loved ones, but his lack of involvement can be perceived by them as rejection.",
+      "attributes": []
+    }
+  ]
+}

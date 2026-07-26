@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMASP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Social/EYMASP.txt",
+    "checksum": "2ea506a6087e67ee12d549ff8c1f37f81344cf66a5a5ace709f10dfb4bdb3399"
+  },
+  "blocks": [
+    {
+      "headline": "SOCIAL NEEDS AND DESIRES",
+      "paragraph": "Develops good social skills; acquires an excellent ability to interact well with all types of people. Flexible; can adapt easily to solitude or moderate interaction with people. Content and comfortable with or without social interaction. Strong need to maintain a peaceful, non-demanding lifestyle. Acquires an excellent ability to be content with whatever situation he encounters; tends to accept the status quo. Conservative in his attachments and expectations of people. Low energy reserve; chooses to expend available energy on tasks, not relationships. Strong need to avoid fatigue; much of his behavior may be directed toward meeting this need. Needs a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Friendly and sociable; genuinely likes people. Free from compulsive needs, fear of rejection, low self-esteem and other barriers to relationships. Avoids extensive social interaction; people tend to drain his energy. Maintains an attitude of non-involvement in life; usually prefers to be a spectator instead of an active participant. Rarely initiates social interactions or friendships, but readily participates when invited. Usually depends on others to initiate and maintain relationships with him. Faithful and committed to friends and family.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Confident and self-contained; satisfied with his abilities and accomplishments. Secure in believing his own opinions and perceptions are of value. Tends to take a practical approach to people and situations. Despite his ideas and abilities, may be an underachiever because of the need to protect his energy reserve; may seem unconcerned about reaching his potential in life. Tends to be calm and complacent; rarely introspective; good self-esteem and self-image.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "May demonstrate an ability to remain calm and steady, even under pressure. Usually perceived as friendly and understanding; finds humor in most situations. Learns to relate well to people, including hostile or difficult personalities. A natural negotiator; acquires the ability to bring objectivity and peace into troubled situations. Becomes skilled in helping people resolve conflicts but will avoid personal involvement in any conflict situation. Non-assertive and non-confrontational; uses his social nature and sarcastic humor as a defense.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Compassionate and understanding of others; empathetic listener. Usually accepting of people; patient; willing to assist and encourage. Views others positively; tolerant of their faults and mistakes. This youth needs recognition and appreciation for his efforts. Avoids over-involvement in the lives and activities of others; maintains some distance even in close relationships. May become critical of those who attempt to change or control him.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential. Prefers to carefully gather facts and consider options before making a decision; rarely changes his mind once he has formed an opinion. Apt to be objective, practical, and highly self-disciplined. Acquires an excellent ability to identify problems and inequities; will also inspire others to develop solutions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Tends to be emotionally stable; usually cheerful and calm. Avoids extremes of emotional expression; uses his sense of humor as a defense. Not prone to moodiness or depression. Experiences strong emotions but does not express them easily. Rarely becomes angry or experiences \"hurt feelings.\" Usually avoids confrontation; tries to maintain peace in every situation. May become anxious or fearful when faced with change, or when people place excessive demands on him. Also may feel anxiety in conflict situations, even if he is not directly involved.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Task-oriented rather than people-oriented. Prefers to take a well-organized approach to tasks. Strives to be accurate and precise in his work; perfectionistic about details. Can handle routine or tedious assignments efficiently. Slow and steady work pace, producing consistently good results; may be exhausted by the end of the day. Tends to be disciplined and efficient; draws his good self-concept from successful work performance. Learns to relate well with people for short time periods; ideal career involves tasks, not people. Willing to accommodate friends and co-workers; readily assists when asked. Adapts well to those in authority. Can become a capable leader, but often does not seek leadership roles; may prefer to work independently or as part of a team. Needs reassurance from others before assuming responsibilities. Conservative in his approach; unlikely to take risks. Functions best in a stable, controlled school and work environment. His calm style will bring harmony to his work area; will also provide stability to teams composed of varied work styles. May procrastinate when faced with decision-making. Can be stubborn and resistant to change, even if the changes will bring improvement.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated; does not like to take action until he is convinced of its merit. Strong desire to avoid conflict or change. Seldom motivated by outside influences to change; may change his behavior to avoid conflict (punishment) or achieve peace (reward).",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Usually does not fear rejection or need acceptance by others. Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others.",
+      "attributes": []
+    }
+  ]
+}

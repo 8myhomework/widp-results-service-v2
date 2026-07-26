@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "PAMCSCC",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Portuguese/Adult/Male/Social/PAMCSCC.txt",
+    "checksum": "d929ddb837805dd1de0d13f8ec375b9471d8d5c3cffd71ea7ee1304556726e96"
+  },
+  "blocks": [
+    {
+      "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Independente Visionário Produtivo Decisivo Inspirador Resoluto Obstinado",
+      "attributes": []
+    },
+    {
+      "headline": "NECESSIDADES E DESEJOS SOCIAIS",
+      "paragraph": "Sociável e atraente em eventos sociais. Parece querer um alto grau de socialização com muitas pessoas; necessita e deseja somente poucos amigos cuidadosamente selecionados. Pode ter muitos conhecidos casuais. Necessidade compulsiva de realizações; pode escolher atividades e amizades que o auxiliem a atingir suas metas, e não por razões puramente sociais. Forte necessidade de estar no controle de seu próprio destino; tende a ser a personalidade dominante na maioria das situações.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITÉRIOS PARA AMIZADES",
+      "paragraph": "Orientado para realizações ao invés de pessoas. Confia em seus próprios conhecimentos e habilidades; tem mínima necessidade de relacionamentos interpessoais íntimos. Tende a desenvolver relacionamentos como um meio de atingir suas metas pessoais. Procura por pessoas que possam ser influenciadas por ele, especialmente aquelas que possam assisti-lo. Atraído por pessoas que reconhecem e valorizam suas realizações. Pode evitar relacionamentos íntimos com outras pessoas de vontade forte.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE SI MESMO",
+      "paragraph": "Projeta otimismo e confiança; pode ser egoísta; raramente admite ter cometido um erro. Confiante em sua habilidade de conseguir qualquer coisa que desejar, apesar de sua elevada necessidade de controle poder mascarar medos e sentimentos internos de inferioridade. Viceja nos desafios; define objetivos pessoais elevados. Mantém atitude de competência; normalmente tem uma resposta ou solução para os problemas. Pode adaptar seu comportamento às circunstâncias e desempenhar qualquer papel que sinta ser necessário para atingir suas metas. Ativo e envolvido; raramente gasta seu tempo com introspecção; pode enxergar-se apenas segundo uma perspectiva positiva.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO POR OUTROS",
+      "paragraph": "Habilidades inatas de liderança; mantém uma imagem de superioridade e confiança. Boas habilidades sociais. Pode ser sociável e carismático; fisicamente afetuoso. Freqüentemente dá a impressão de que deseja relacionar-se intimamente com muitas pessoas; na realidade, é muito seletivo ao escolher seus amigos. Pode ter pouca compreensão das necessidades e emoções das pessoas. Normalmente é a personalidade dominante nos grupos. Pessoas menos confiantes podem ser intimidadas por sua grande energia e maneira decisiva. Pode confrontar diretamente os que dele discordam; pode ser crítico e discutidor.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE OUTROS",
+      "paragraph": "Individualista; não necessita agradar as pessoas nem satisfazer suas expectativas. Raramente procura a opinião de outros. Geralmente desconfia dos motivos e das habilidades das pessoas; relutante em delegar responsabilidade. Mantém expectativas elevadas com relação aos amigos e companheiros de trabalho; intolerante à incompetência; espera a perfeição de si mesmo e dos outros. Normalmente suas prioridades envolvem metas, não pessoas; pode desprezar os direitos e os sentimentos dos outros em sua busca do sucesso. Tende a motivar as pessoas dominando-as; raramente usa persuasão ou lógica. Valoriza outros individualistas independentes.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO INTELECTUAL",
+      "paragraph": "Capacidades intelectuais elevadas; constantemente concebendo novos objetivos e desafios. Habilidade de desenvolver e implementar técnicas inovadoras; excelentes habilidades para solucionar problemas. Toma decisões intuitivas com rapidez. Bom comunicador. Obstinado; raramente muda de idéia, mesmo quando lhe provam que está errado.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO EMOCIONAL",
+      "paragraph": "Mostra poucas emoções profundas; pode ser repelido por demonstrações emocionais dos outros. Normalmente não verbaliza quaisquer expressões profundas ou amorosas. Teme perder o controle das pessoas e de seu ambiente. A raiva pode ser a emoção expressa com maior proeminência; tende a usar a raiva para conquistar e manter o controle. Pode ser irritadiço; pode guardar rancor e buscar vingança pelos males feitos a ele. Pode reagir com raiva ou hostilidade se sua independência for ameaçada ou se as pessoas discordarem dele ou o criticarem; potencial para raiva abusiva em direção às pessoas. Sob pressão, pode tender a isolar-se das pessoas.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO PARA O TRABALHO",
+      "paragraph": "Orientado para tarefas ao invés de relacionamentos. Trabalhador altamente produtivo e independente. Excelentes habilidades de liderança e para solucionar problemas. Pode assumir e completar uma quantidade impressionante de responsabilidades; abordagem prática às tarefas; perfeccionsita. Transpõe obstáculos que desencorajariam outras pessoas. Disciplinado e bem organizado. Necessita de desafios constantes; facilmente entediado com atividades de rotina. Trabalha num ritmo rápido e eficiente. A relutância em delegar a outros pode levar à fadiga ou à exaustão. Pode interpretar a crítica ao seu trabalho como perda de aprovação; resiste a administradores autoritários. Mais produtivo quando lhe permitem trabalhar independentemente, no controle de sua própria agenda e atividades.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVAÇÃO",
+      "paragraph": "Auto-motivado por suas necessidades compulsivas de realizações e reconhecimento; adicionalmente, muito de seu comportamento pode ser dirigido para manter o controle de sua vida. Pode ser capaz de mudar seu comportamento ou de adotar comportamentos negativos para manter o controle e atingir suas metas. Pode responder com raiva se ameaçado com punição ou perda do controle, mas normalmente não irá mudar.",
+      "attributes": []
+    },
+    {
+      "headline": "PERFIL DE REJEIÇÃO/ACEITAÇÃO",
+      "paragraph": "Auto-confiante. Não teme a rejeição pessoal de outros nem necessita de sua aceitação; depende das pessoas para receber elogios e reconhecimento por suas realizações. Pode rejeitar as pessoas que se opõem aos seus planos. Pode não elogiar nem reconhecer o trabalho dos outros; desapercebido de que as pessoas buscam sua aprovação.",
+      "attributes": []
+    },
+    {
+      "headline": "Sumário de fraquezas POTENCIAIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Não emotivo; insensibilidade aos sentimentos das pessoas.",
+        "2. Auto-suficiente; dificuldade para delegar a outros.",
+        "3. Impetuoso; pode assumir mais responsabilidades do que pode realmente administrar.",
+        "4. Raiva; hostilidade; sarcasmo; incapacidade de perdoar.",
+        "5. Dominador; pode ser manipulador.",
+        "6. Tendência de trabalhar excessivamente; suscetível à exaustão."
+      ]
+    },
+    {
+      "headline": "Sumário de valores PROVÁVEIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Independente; fortes habilidades de liderança.",
+        "2. Obstinado; resoluto; não vacila sob pressão.",
+        "3. Visionário; desafiado pelo desconhecido; voltado para objetivos.",
+        "4. Prático; organizado.",
+        "5. Decisivo; julga intuitivamente pessoas e situações.",
+        "6. Disciplinado; altamente produtivo; viceja com atividades."
+      ]
+    }
+  ]
+}

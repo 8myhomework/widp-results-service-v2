@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMASISP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Social/EYMASISP.txt",
+    "checksum": "06bde6e6a048a9a2210d0bebebb9e95f01d8a1cbc894adc718bc2edee12ae780"
+  },
+  "blocks": [
+    {
+      "headline": "SOCIAL NEEDS AND DESIRES",
+      "paragraph": "Develops good social skills but may appear shy and introverted; rarely initiates friendships or socialization. However, he needs a moderate amount of social interaction; responds when others reach out to establish and maintain friendships with him. Becomes friendly and outgoing in secure relationships. Needs approval and acceptance from others, but fear of rejection prevents him from initiating relationships. May experience some conflict between his fear of rejection and his need for social interaction. Strong need for security in his life and relationships. Low energy reserve; avoids over-involvement in many areas of life. Often appears to be an observer rather than an active participant.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Genuinely likes people. Moderate need for socialization; needs to be accepted and included. Tends to be cautious and restrained toward people; waits for others to assure him of acceptance before he commits to relationships or activities. Very responsive once he feels secure; can learn to interact well with most people. Faithful and loving in established relationships. Likely to demonstrate an ability to be content with whatever situation he encounters; usually accepts the status quo. Prefers a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "May have some difficulty with low self-esteem and insecurities. Tends to lack confidence in his abilities. May be reluctant to express his needs to others; sometimes expects people to know instinctively what he wants. Tends to take a practical approach to people and situations. Tends to be self-protective because of low energy reserve; avoids over-involvement in the lives and activities of others. May lack the motivation to reach his full potential in life.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Often seems quiet and passive in social situations; may give the impression that he is uninterested in socialization. Friendly and responsive when assured of acceptance. Ability to find humor in most situations. Can learn to relate well to people, including those who are hostile or difficult. Sensitive and tactful in his interactions; a natural negotiator. Becomes skilled in helping people resolve conflicts, but will avoid personal involvement in any conflict situation. May demonstrate an ability to remain calm and steady, even under pressure. Avoids arguments; rarely disagrees with people's opinions. Non-confrontational; may express disagreement through dry humor or sarcasm.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people. Compassionate and understanding; empathetic listener. Usually accepting of people; tolerant of their faults and mistakes. Willing to serve and assist others; this youth needs recognition and appreciation for his efforts. Loving and kind to friends and family. Tends to avoid competitive situations; avoids conflict and aggression. May become critical of people who place demands on him or try to control him.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential. Prefers to carefully gather facts and considers options before making decisions; rarely changes his mind once he has formed an opinion. Apt to be objective, practical, and self-disciplined. Resists pressure from others by becoming strong-willed and stubborn. Acquires an excellent ability to identify problems and inequities; will also inspire others to develop solutions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Tends to be emotionally steady; usually cheerful and calm. Responds well to acceptance; can be emotionally expressive in established relationships. Avoids confrontation; values a peaceful environment; tries to resolve conflicts quickly. May use his sense of humor, rather than emotional expression, as a defense. Can become moody at times. May internalize anger; can become critical of others. Tendency to become anxious when faced with change, or when excessive demands are placed on him.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Task-oriented rather than people-oriented but learns to relate well to people when necessary. Prefers to take a well-organized approach to tasks. Strives to be accurate and precise in his work; perfectionistic about details. Can handle routine or tedious assignments efficiently. Apt to be disciplined and efficient; consistent school and work performance. Willing to accommodate friends and co-workers; readily assists when asked. Usually adapts well to those in authority. Works well independently or as part of a team. Usually does not seek leadership roles but can become a capable leader in a supportive work environment. May seek reassurance from others before assuming responsibilities. Conservative in his approach; unlikely to take risks. May procrastinate when faced with decision-making; can be stubborn and resistant to change. Responds best to a stable, predictable school and work environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Usually self-motivated; does not like to take action until he is convinced of its merit. Strong desire to avoid conflict or change. At times may respond to reward or punishment; can modify his behavior to maintain peace.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor. Accepting of people without attempting to change them. Rarely rejects others, but they may interpret his lack of involvement as rejection.",
+      "attributes": []
+    }
+  ]
+}

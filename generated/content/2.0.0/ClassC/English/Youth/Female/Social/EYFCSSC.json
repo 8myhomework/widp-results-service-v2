@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYFCSSC",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Youth/Female/Social/EYFCSSC.txt",
+    "checksum": "f1a2b432c4218f80fdac0e078de3400809912cf0b4558c0b45c5706b0cf34abb"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS YOUTH SOCIAL PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Outgoing People-oriented Enthusiastic Responsive Talkative Loving Compassionate",
+      "attributes": []
+    },
+    {
+      "headline": "SOCIAL NEEDS AND DESIRES",
+      "paragraph": "Develops excellent social skills; outgoing and friendly. Compulsive need and desire to be with people; often feels driven to socialize and interact with others. Difficulty being alone for extended time periods; avoids solitary activities. Strong need to give and receive affection; uses frequent touches, hugs and other physical demonstrations of love toward others. High energy level; prefers to keep active and fast-paced. High need for attention and unlimited approval; strong desire to be popular with everyone. May exhibit a variety of attention-seeking behaviors.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Enthusiastic about life; accepting of all types of people. Needs unlimited numbers of friends and acquaintances; tends to choose friends who share her need for energetic, fun-filled activities. Frequently initiates friendships; usually the center of attention. Attracted to people who express the unlimited love and approval she craves; usually avoids hostile or rejecting people. Seeks out people who share her desire to communicate. May be drawn to stable, serious people for deep or long-term relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Optimistic and enthusiastic about life. Tends to focus on her successes and ignore her failures. Projects self-confidence but struggles with low self-esteem and insecurities. Fears rejection and loss of approval. Needs constant reassurance that she is approved and accepted; uses her strong social nature and constant activity to defend against her fear of rejection. Strong need to project the right image to others, to gain their approval. May unconsciously assume different roles to please people; may be unaware of her inner needs and desires. Often responds to environmental stimuli rather than inward convictions; constant activity and people contact allow her little time for self-introspection.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Friendly and open, even with strangers. Contagious excitement about life; attracts many people by her warmth, empathy and readily-expressed approval toward them. Innate ability to make people feel loved and valued. Develops excellent verbal communication skills; sense of humor. Usually the center of attention in most settings; tries to dominate conversations; may unintentionally exaggerate. Strong need to please and assist people; willing to listen, do favors, encourage anyone who needs her. Her high energy level and enthusiasm may be overwhelming to less extroverted people. May appear demanding and manipulative at times.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people; responsive to their needs. Conveys acceptance; focuses on their positive qualities rather than on their faults. Compassionate; learns quickly and easily to identify with the feelings of others. Gives frequent positive reinforcement to people. Freely expresses praise and compliments, even to strangers. Alert to verbal cues indicating acceptance or rejection by others; will conform her behavior to please them. Needs frequent verbal feedback that her behavior is correct. Can be susceptible to peer pressure; may conform to a group's values, even if the behavior conflicts with her own values. May allow herself to be depleted and exhausted by people's demands.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Good intellectual potential; better understanding of people than of ideas and concepts. Short attention span; responsive to outward stimuli; may be easily distracted by her environment. Decision-making can be impulsive, based on emotions and people's needs instead of on possible consequences. Lives in the present; may not learn from past mistakes; may postpone goal-setting and planning for the future.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Emotionally open and expressive with most people. Laughs and cries easily; may appear emotionally volatile at times. Usually cheerful and optimistic. May be hot-tempered; expresses anger verbally, but quickly forgives and forgets. Rarely internalizes anger or holds grudges. However, if her needs for attention and approval are frustrated, she may become bitter and hostile. Can feel jealous of those who appear to compete with her for attention. Rarely depressed; can generally improve her mood by a change of environment. Can become \"high\" and excited by contacts with people. Prefers to be recognized for good behavior, but can use negative behaviors (crying, pouting, tantrums) to get attention; also, may adopt destructive habits. Often expresses the desire to improve behaviors but may lack the self-discipline to implement her good intentions. May become anxious through forced inactivity or if required to spend much time alone.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Relationship-oriented; develops an excellent ability to inspire and motivate people. Outstanding promotional potential; acquires good verbal skills. Will excel in communication and interpersonal relationships; easily bored with tasks, systems and routine work. Can assume many responsibilities and be self-sacrificing for others. May have difficulty directing energies toward task completion; tends to be impractical and disorganized. Good leadership potential; strong motivator as part of a team. Influential in groups; valued by others for her efforts to help people work together. High energy level; needs constant activity. Needs constant recognition for her accomplishments; needs frequent opportunities to interact with people in her school and work environments. May have difficulty working under authoritarian leadership or in a highly structured environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Highly motivated by her need for approval; motivated by the reward of being recognized and loved for herself. Little desire to be rewarded with money or possessions. Also motivated by her fear of losing recognition or approval; adapts behavior to meet people's expectations.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Strong fear of rejection; needs extensive social interaction to meet her constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance. If rejected, she quickly forms new friendships.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Lack of discipline; disorganized; short attention span.",
+        "2. Emotionally volatile; mood swings.",
+        "3. Impractical; inability to focus energies productively.",
+        "4. Egotistical; needs to be the center of attention; use of negative behaviors to gain attention.",
+        "5. Conflicting needs for dependence/independence.",
+        "6. Indirect behavior; can be manipulative and controlling."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Extroverted; outgoing; people-oriented.",
+        "2. Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
+        "3. Talkative; develops excellent communication skills.",
+        "4. Enthusiastic; optimistic; lives one day at a time.",
+        "5. Compassionate; gentle and kind.",
+        "6. Loving; emotionally expressive."
+      ]
+    }
+  ]
+}

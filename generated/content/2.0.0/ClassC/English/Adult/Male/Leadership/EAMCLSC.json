@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAMCLSC",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Adult/Male/Leadership/EAMCLSC.txt",
+    "checksum": "ef6933d093bcc151c63cd358961bed8f18333b52414597749361f4467e2dee57"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Outgoing People-oriented Enthusiastic Responsive Talkative Loving Compassionate",
+      "attributes": []
+    },
+    {
+      "headline": "LEADERSHIP NEEDS AND DESIRES",
+      "paragraph": "Conflicting needs for independence/dependence; behavior may vary widely as he tries to satisfy both extremes of needs. Independence needs include compulsive needs for approval and recognition from people. To meet these needs, he can assume many responsibilities and decision-making tasks to attain a goal; can function as a productive leader. If he does not receive the desired approval and recognition, he may begin to feel deprived by unmet compulsive dependency needs; may temporarily abandon his responsibilities and become self-indulgent with social activities, hobbies or avoidance behaviors. Feelings of guilt and worthlessness will eventually drive him back to independence; he will assume responsibilities until the dependency needs again become overwhelming. As he gains an understanding of his needs and behavior patterns, these inconsistencies can be moderated.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Excellent social skills; outgoing and friendly. Strong need and desire to be with people; may feel compulsively driven to socialize and interact with others. Enthusiastic about life; accepting of all types of people. May have unlimited numbers of friends and acquaintances; prefers those who share his need for energetic, fun-filled activities. Difficulty being alone for extended time periods; avoids solitary activities. Attracted to people who express the unlimited love and approval he craves; usually avoids hostile or rejecting people. Values people who share his excellent communication abilities. In his independent mode, may be drawn to people he can influence and motivate. In his dependent mode, wants others to meet his needs and make decisions for him.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Optimistic and enthusiastic about life. Tends to focus on his successes and ignore his failures. Projects self-confidence but struggles with low self-esteem and insecurities. Fears rejection and loss of approval. Needs constant reassurance that he is approved and accepted; uses his strong social skills and constant activity to defend against his fear of rejection. Strong need to project the right image to others, to gain their approval. May unconsciously assume different roles to please people; may be unaware of his inner needs and desires. Often responds to environmental stimuli rather than inward convictions; constant activity and people contact allow him little time for self-introspection. May express some concern about his cycle of behaviors, as he attempts to meet conflicting needs for independence and dependence, especially when this cycle causes others to disapprove of him.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Friendly and open, even with strangers. Contagious excitement about life; attracts many people by his warmth, empathy and readily expressed approval toward them. Innate ability to make people feel loved and valued. Excellent verbal communication skills; sense of humor. Usually the center of attention in most settings; dominates conversations; may unintentionally exaggerate. Strong need to please and assist people; willing to listen, do favors, encourage anyone who needs him. His high energy level and enthusiasm may be overwhelming to less extroverted people. May appear demanding and manipulative at times, especially when functioning in a leadership capacity. Friends and coworkers may be confused when he alternates between independence and dependence; may resent assuming the responsibilities he abandons.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people; responsive to their needs. Conveys acceptance; focuses on their positive qualities rather than on their faults. Compassionate; identifies easily with the feelings of others. Gives frequent positive reinforcement to people. Freely expresses praise and compliments, even to strangers. Alert to verbal cues indicating acceptance or rejection by others; will conform his behavior to please them. Needs frequent verbal feedback that his behavior is correct. Can be susceptible to peer pressure; may conform to a group's values, even if the behavior conflicts with his own values. May allow himself to be depleted and exhausted by people's demands.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Good intellectual abilities; better understanding of people than of ideas and concepts. Short attention span; responsive to outward stimuli; may be easily distracted by his environment. Decision-making can be impulsive, based on emotions and people's needs instead of on possible consequences. Lives in the present; may not learn from past mistakes; may postpone goal-setting and planning for the future.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Emotionally open and expressive with most people. Laughs and cries easily; may appear emotionally volatile at times. May be hot-tempered; expresses anger verbally, but quickly forgives and forgets. Rarely internalizes anger or holds grudges. However, if his needs for attention and approval are frustrated, he may become bitter and hostile. Feeling unappreciated can trigger the slide into dependence; during the dependent phase of the cycle, he may feel guilty and worthless. These negative feelings will drive him back to independence. Can become jealous of attention given to others. Prefers to be recognized for good behavior, but can use negative behaviors (crying, pouting, tantrums) to get attention; also may adopt destructive habits. Often expresses the desire to improve behaviors but may lack the self-discipline to implement his good intentions. May become anxious through forced inactivity or if required to spend much time alone.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK ORIENTATION",
+      "paragraph": "Relationship-oriented; excellent ability to inspire and motivate people. Outstanding promotional abilities; good verbal skills. Excels in communication and interpersonal relationships; easily bored with tasks, systems and routine work. Can assume many responsibilities and be self-sacrificing for others. May have difficulty directing energies toward task completion; tends to be impractical and disorganized. Good leadership capabilities; can function as an aggressive leader, assuming many responsibilities and making good decisions. If criticized or deprived of recognition, may abandon all his projects and temporarily become dependent. Influential in groups; valued by others for his ability to help people work together. High energy level; needs constant activity. Needs recognition for his accomplishments; needs frequent opportunities to interact with people in his employment setting. May have difficulty working under authoritarian leadership or in a highly structured environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Strongly motivated by his compulsive needs for recognition and approval; driven by rewards that meet these needs. Little desire to be rewarded with money or possessions. Also motivated by his fear of losing recognition or approval; adapts behavior to meet people's expectations.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Strong fear of rejection; needs extensive social interaction to meet his constant need for approval. Unwilling to hurt others by rejecting them; conveys unconditional love and acceptance. Remains independent and productive when his efforts produce approval and appreciation from people. Rejection or criticism by others may trigger his dependent behavior.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Lack of discipline; disorganized; short attention span.",
+        "2. Emotionally volatile; mood swings.",
+        "3. Impractical; inability to focus energies productively.",
+        "4. Egotistical; needs to be the center of attention; use of negative behaviors to gain attention.",
+        "5. Conflicting needs for dependence/independence.",
+        "6. Indirect behavior; can be manipulative and controlling."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Extroverted; outgoing; people-oriented.",
+        "2. Warm and friendly; makes people feel accepted; freely gives compliments, hugs and touches.",
+        "3. Talkative; excellent communication skills.",
+        "4. Enthusiastic; optimistic; lives one day at a time.",
+        "5. Compassionate; gentle and kind.",
+        "6. Loving; emotionally expressive."
+      ]
+    }
+  ]
+}

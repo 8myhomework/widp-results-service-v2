@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMASPC",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Social/EYMASPC.txt",
+    "checksum": "18264d6d92a1a271e3de6a8eb212216ae0f2bcf52625de45d0b9b177ad462201"
+  },
+  "blocks": [
+    {
+      "headline": "SOCIAL NEEDS AND DESIRES",
+      "paragraph": "Develops good social skills; outgoing and personable; strong ability to interact well with all types of people. Appears to desire more social contact than he actually wants; uses his social skills to select a few close friends. May have many casual acquaintances. Flexible; can adapt easily to solitude or moderate socialization with people. Strong need for accomplishment; may choose activities and friendships that will assist him in attaining goals, not for purely social reasons. Low energy reserve; may expend available energy on tasks instead of social activities. Tends to place relationships secondary in importance to his needs for achievement. Prefers to have a significant influence in regard to his own schedule and activities.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Friendly and sociable, but selective in choosing friends. Achievement-oriented rather than people-oriented. Tends to develop relationships as a means to help accomplish personal goals. Likely to establish his own mental criteria for friendships; may choose friends who can be easily influenced, especially those who can assist him. Drawn to people who recognize and appreciate his accomplishments. May have high expectations of others. Usually avoids over-involvement in people's lives and activities; at times may assume the role of observer rather than active participant.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Optimistic; self-confident; high opinion of his abilities. Good self-esteem and self-image. Secure in believing his own opinions and perceptions are of value. Maintains an attitude of competence; often able to formulate an answer or solution to problems. Sets high personal goals. Begins to organize each area of his life toward achieving these goals; will then take deliberate, well-planned actions. Willing to adapt his behavior to circumstances and fill any role he feels is necessary for achievement. May be self-protective because of low energy reserves; maintains an attitude of non-involvement in many aspects of life. Rarely introspective; may view himself only from a positive perspective.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Likely to demonstrate an ability to remain calm and steady, even under pressure. Usually perceived as friendly and understanding; finds humor in most situations. Learns to relate well to hostile or difficult personalities. Projects an image of stability and competence. Can be blunt and outspoken; at times may be tactless in his dealings with others. Will be able to assist others in resolving conflicts, although he will not become involved himself. Uses his social nature and sarcastic humor as a defense.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Task-oriented; may have a limited understanding of people's needs and desires. Usually evaluates others pragmatically rather than emotionally. Self-reliant; tends to distrust people's motives. May become impatient with people who do not meet his high expectations for performance; can seem demanding of others. Seeks out productive, task-oriented people; may dominate less aggressive people. Independent; maintains some distance even in close relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential. Quickly and easily learns to envision projects; sets and accomplishes realistic goals. Perfectionistic. Apt to be objective, practical, and self-disciplined. Learns to make quick intuitive decisions; rarely changes his mind once he has formed an opinion. Strong-willed in implementing decisions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Optimistic; rarely discouraged. Reserved in his emotional expression; does not usually acknowledge or show deep emotions. Uses his sense of humor as a defense. May react with frustration if pressured, or if people do not meet his expectations. Can be quick-tempered; may express his anger through sarcastic humor. May internalize resentment and carry grudges. Tends to experience fear when not feeling in control of the people and situations in his environment.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Independent. Task-oriented rather than people-oriented. Apt to be disciplined, well-organized, and highly committed to excellence in his work. Determined and persistent in completing projects; not discouraged by obstacles. Prefers to take a practical approach to work; perfectionistic; steady, productive work pace. May be reluctant to share responsibility with others; often prefers to work alone. Excellent leadership and problem-solving potential. Resists authoritarian teachers and managers; may procrastinate if pressured. Most productive when permitted to work independently, in control of his own schedule and activities.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated by his need for achievement; motivated by the promise of recognition for his accomplishments. Seldom motivated to change by outside influences. If threatened with punishment, may respond with anger or sarcasm. Can be stubborn when pressured to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Self-confident. Does not fear rejection by others or need their acceptance; does not take rejection personally.",
+      "attributes": []
+    }
+  ]
+}

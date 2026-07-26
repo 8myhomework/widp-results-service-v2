@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAFASPS",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Adult/Female/Social/EAFASPS.txt",
+    "checksum": "be87e42face3b2dcf204c98dd93253ff46e70dc151b259d82f8f0b99d116dc53"
+  },
+  "blocks": [
+    {
+      "headline": "SOCIAL NEEDS AND DESIRES",
+      "paragraph": "Good social skills; excellent ability to interact well with all types of people. Strong need to be included in social interactions but may not appear extroverted; may appear to be an observer rather than an active participant. Rarely initiates social interaction or friendships, but readily participates when approached. Becomes outgoing and friendly when people include her. High need for socialization; strong desire for acceptance and approval. Low energy reserve; chooses to expend available energy on relationships, not tasks.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Friendly and sociable. Strong need for acceptance; drawn to people who express affection toward her. Easily makes friends, but prefers that others reach out to her first. May be sensitive to perceived rejection; avoids hostile or aggressive people. Values commitment and loyalty in others. Faithful and committed to friends and coworkers. In established friendships, needs frequent assurances that she is loved and accepted.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Optimistic; tends to focus on her successes and ignore her failures. Projects self-confidence but may struggle with insecurities and low self-esteem. Some fear of rejection and loss of people's approval. Uses her social skills and kindness to others to gain acceptance. Responsive to environmental cues; alert to signs of rejection by others. Avoids placing herself in competitive situations; avoids conflict and aggression. Tendency to be self-protective because of low energy level. Maintains a practical approach to life and people.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Good communication skills; compassionate and empathetic toward others. Innate ability to make people feel loved and valued; physically affectionate with friends. Good verbal communication skills. Calm and stable, even under pressure. Usually perceived as friendly and understanding; finds humor in most situations. Can be a loving and loyal friend. Excellent ability to listen without trying to solve people's problems; supportive while maintaining attitude of non-involvement. Diplomatic; a natural negotiator; often brings objectivity and peace into troubled situations. Skilled in helping people resolve conflicts without becoming personally involved. Strong need to please and assist people; willing to listen, do favors, encourage anyone who needs her. Others may suspect her motives or take advantage of her generosity.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people. Accepting of others; tolerant of their faults and mistakes. May hesitate to approach people, but responds well when they share their needs. Compassionate; identifies easily with their feelings. Welcomes expressions of love from others. Careful not to offend people; her fear of disapproval may make her susceptible to peer pressure. Non-assertive and non-confrontive; uses her excellent verbal skills, especially sarcastic humor, as a defense. Protects her low energy reserve by avoiding over-involvement in the lives and activities of others.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Good intellectual capabilities; better understanding of people than of ideas and concepts. Decision-making may be impulsive at times, based on emotion and people's needs instead of on possible consequences; usually practical and objective. May procrastinate under pressure. Rarely changes her mind once she has formed an opinion. Tends to live in the present; may have difficulty learning from past mistakes.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Emotionally stable; can express emotions easily but avoids extremes. May use her sense of humor as a defense. Optimistic and cheerful; rarely depressed. Usually avoids confrontation and conflict; may avoid or appease hostile people; tries to maintain peace in every situation. May express anger, but quickly forgives and forgets; usually does not internalize anger or carry grudges. May become anxious if pressured or faced with disapproval by others; also, can become anxious if deprived of social interaction with people.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK ORIENTATION",
+      "paragraph": "Relationship-oriented; excellent ability to motivate people. Excels in communication and interpersonal relationships; creates a caring and supportive work environment. Practical and organized approach to most tasks. Able to inspire people and promote projects; can be very persuasive. Highly service-oriented; readily assists others when asked. Can assume and complete many responsibilities. Conservative in her approach; unlikely to take risks. Good leadership abilities; strong motivator as part of a team. Influential in groups; valued by others for her ability to help people work together. Management style tends to be democratic, not autocratic; may be susceptible to manipulation by more aggressive people. Needs recognition and approval for her accomplishments. May be undisciplined in completing projects; can make people's problems a higher priority than task completion.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Motivated by her need for acceptance and approval, the reward of having people love her for herself. Also motivated by her fear of losing approval. Strong desire to avoid conflict or change; can modify behavior to achieve peace. May be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval. If rejected, she usually recovers quickly and tries harder to gain approval. Good ability to make people feel accepted; rarely rejecting of them.",
+      "attributes": []
+    }
+  ]
+}

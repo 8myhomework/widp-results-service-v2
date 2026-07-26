@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYFCRPS",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Youth/Female/Relationship/EYFCRPS.txt",
+    "checksum": "1af2292a9d127518851c42397ce2da59f65f520f79bd5911ff5a14f9166065fb"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calm Friendly Objective Diplomatic Practical Humorous Dependable",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Outgoing People-oriented Enthusiastic Responsive Talkative Loving Compassionate",
+      "attributes": []
+    },
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "This youth is capable of expressing moderate amounts of love and affection in close relationships and has a high need to receive love and approval from those close to her. Tends to be cautious about becoming closely involved with people; needs assurance that the other can be trusted. Learns to interact well with all types of people but avoids involvement until she feels safe. In established, close relationships, expresses love freely; uses frequent touches, hugs and other physical demonstrations of affection towards significant others. Needs constant reassurance of affection, verbally and physically, from loved ones. Low energy reserve; responds best to a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Develops good social skills; genuinely likes people. Strong need to be included and accepted; drawn to people who express affection toward her. Easily makes friends, but prefers that others reach out to her first. Sensitive to perceived rejection; avoids hostile or aggressive people. Looks for commitment and loyalty in friends and family. Needs frequent reassurances that she is loved by those close to her.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Optimistic; tends to focus on her successes and ignore her failures. Projects self-confidence but may struggle with insecurities and low self-esteem. Experiences some fear of rejection and loss of people's approval. Uses her social nature and kindness to gain acceptance from others. Responsive to environmental cues; alert to signs of rejection by others. Often tries to avoid being placed in competitive situations; avoids conflict and aggression. Tendency to be self-protective because of low energy level.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Develops good communication skills; compassionate and empathetic towards others. Tends to make her friends feel loved and needed. Loving and loyal to those close to her. Uses praise to reinforce others; can be uninhibited in expressing love or affection. Apt to inspire and motivate people; finds humor in most situations. Excellent listener; likely to respond supportively while maintaining an attitude of non-involvement. A natural negotiator; will develop an ability to resolve conflict by bringing objectivity and peace into troubled situations. Strong need to please and assist people; willing to listen, do favors, encourage anyone who needs her. Others may suspect her motives or take advantage of her generosity. At times may seem demanding in close relationships; needs frequent attention and assurances of love.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people; focuses on their strengths, not their weaknesses. Compassionate; learns quickly and easily to identify with the feelings of others and respond to their needs. May hesitate to approach people but responds well when they share their needs. Loving and loyal in close relationships; welcomes expressions of love from others. Careful not to offend people; her fear of disapproval may make her susceptible to peer pressure. Non-assertive and non-confrontive; uses her social nature and sarcastic humor as a defense. Places greater emphasis on relationships than on material possessions. Depends on her close relationships to provide unlimited love and approval; may express disappointment or jealousy if she has to share their attention with others. Protects her low energy reserve by avoiding over-involvement in the lives and activities of others.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Good intellectual potential; finds it easier to understand people than ideas and concepts. Decision-making may be impulsive at times, based on emotion rather than on possible consequences; usually practical and objective. Rarely changes her mind once she has formed an opinion. May procrastinate under pressure. Tends to live in the present; may have difficulty learning from past mistakes.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Tends toward emotional stability; can express emotions easily but avoids extremes. May use her sense of humor as a defense. Optimistic and cheerful; rarely depressed. Usually avoids confrontation and conflict; may avoid or appease hostile people; tries to maintain peace in every situation. May express anger, but quickly forgives and forgets; usually does not internalize anger or carry grudges. May become anxious without frequent expressions of love and approval from close relatives and friends, or if faced with disapproval from others.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Motivated by her need for acceptance and approval, the reward of having people love her for herself. Also motivated by her fear of losing approval. This youth needs recognition and approval for her accomplishments. Strong desire to avoid conflict or change; can modify behavior to achieve peace. May be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval. If rejected, she usually recovers quickly and tries harder to gain approval. Strong tendency to make people feel accepted; rarely rejecting of them.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Stubborn; resistant to change.",
+        "2. Low energy reserve; avoids involvement.",
+        "3. Procrastination; can be undisciplined.",
+        "4. Indecisive; avoids situations that require action.",
+        "5. Sarcastic humor as a defense.",
+        "6. Low self-esteem."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Outgoing; people-oriented; warm and friendly.",
+        "2. Prone to be stable; cheerful; rarely agitated by people or situations.",
+        "3. Loving; emotionally expressive.",
+        "4. Compassionate; diplomatic; develops good communication skills.",
+        "5. Humorous; ability to see the lighter side of life.",
+        "6. Dependable; practical; faithful to relationships."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPEAMCIS",
+  "kind": "area-introduction",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Adult/Male/Supporting/Social Introduction.txt",
+    "checksum": "ec7f30a42ca532fc4ab68fa9bfbf55d06a8a161e812a6f263ee13ba0239be168"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "The Adult Social Profile identifies general social orientation. This profile outlines the individual's needs and desires for friendships, work/career associations and other casual relationships. By comparing the Social Profile with the individual's current life situation, you can target conflict areas and help the individual achieve a comfortable level of interpersonal contact in the work or social environment.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "The Social Profile should be applied only to the individual's casual social/career contacts. To determine the individual's needs and desires in close personal relationships, please consult the Relationship Profile.",
+      "attributes": []
+    }
+  ]
+}

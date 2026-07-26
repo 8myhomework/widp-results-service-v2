@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAMCRPC",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Adult/Male/Relationship/EAMCRPC.txt",
+    "checksum": "dce551adaa55cf0c468b47808d47027503cd598e6b73a6bb373e8491af06b103"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS ADULT RELATIONSHIP PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calm Friendly Objective Diplomatic Practical Humorous Dependable",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Independent Visionary Productive Decisive Inspiring Determined Strong Willed",
+      "attributes": []
+    },
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "Good social skills; outgoing and personable; strong ability to interact well with all types of people. Appears receptive to interaction with many people but needs only a few close relationships. Expresses moderate amounts of love and affection; prefers minimal demonstrations of love from others. May define love as people's willingness to perform tasks for him; desires expressions of love on these terms, not with physical expressions. Strong need to lead and influence his close relationships. Strong need for accomplishment; may choose activities and friendships that will assist him in attaining goals, not for purely social reasons. Low energy reserve; may expend available energy on tasks instead of people. Tends to place relationships secondary in importance to his needs for achievement. Prefers to be in control of his own life and destiny.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Friendly and personable in social situations, but selective in forming close relationships. May have many casual acquaintances. Achievement-oriented rather than people-oriented. Tends to develop relationships as a means to help accomplish personal goals. Maintains his own mental criteria for friendships; may choose people who can be easily influenced, especially those who can assist him. Drawn to people who recognize and appreciate his accomplishments. Usually avoids over-involvement in people's lives and activities; may assume the role of observer rather than active participant. At times may seem minimally involved, even in close relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Optimistic; self-confident; high opinion of his abilities. Good self-esteem and self-image. Secure in believing his own opinions and perceptions are correct. Maintains attitude of competence; usually has an answer or solution to problems. Sets high personal goals. Organizes every area of his life toward achieving these goals; takes deliberate, well-planned actions. Can adapt his behavior to circumstances and fill any role he feels is necessary for achievement. May be self-protective because of low energy reserves. Rarely introspective; may view himself only from a positive perspective.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Calm and stable, even under pressure. Usually perceived as friendly and understanding; finds humor in most situations. Can relate well to hostile or difficult personalities. Projects image of stability and competence. Can be blunt and outspoken; at times may be tactless in his dealings with others. Can assist others in resolving conflicts, although he will not become involved himself. Uses his excellent verbal skills, especially sarcastic humor, as a defense. Those close to him may be affected by his sarcasm or anger; may feel unable to live up to his standards for their behavior. They sometimes may feel unloved or neglected, wanting more involvement than he is able to give.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Task-oriented; may have limited understanding of people's needs and desires. Usually evaluates others logically rather than emotionally; maintains an objective and practical view of life. Self-reliant; tends to distrust people's motives; may look for hidden agendas in people who express love for him. May become impatient with people who do not meet his high standards of performance; can seem demanding of others. Values productive, task-oriented people; may dominate less aggressive people. Independent; maintains some distance even in close relationships. Faithful and committed in established relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual capabilities. Easily envisions projects; sets and accomplishes realistic goals. Perfectionistic. Good leadership skills and problem-solving abilities. Objective; practical; self-disciplined. Ability to make quick intuitive decisions; rarely changes his mind once he has formed an opinion. Strong-willed in implementing decisions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Optimistic; rarely discouraged. Disciplined in emotional expression; does not usually acknowledge or show deep emotions. Uses his sense of humor as a defense. May react with frustration if pressured, or if people do not meet his expectations. May respond to pressure or control by procrastinating or becoming stubborn. Can be quick-tempered; may express his anger through sarcastic humor. May internalize resentment and carry grudges. Tends to fear losing control of people and situations in his environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated by his need for achievement; motivated by the promise of recognition for his accomplishments. Needs approval and recognition from those close to him. Seldom motivated to change by outside influences. If threatened with punishment, may respond with anger or sarcasm. Can be stubborn when pressured to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Self-confident. Does not fear rejection by others or need their acceptance; does not take rejection personally.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Unemotional; task-oriented rather than people-oriented.",
+        "2. Stubborn; resistant to change.",
+        "3. Self-protective; self-centered; avoids involvement.",
+        "4. Anger; hostility; sarcastic humor.",
+        "5. Procrastination.",
+        "6. Low energy reserve."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Calm and stable; cheerful; rarely agitated by people or situations.",
+        "2. Sociable; friendly; faithful to people and responsibilities.",
+        "3. Independent; good leadership abilities.",
+        "4. Strong-willed; determined; does not vacillate under pressure.",
+        "5. Logical; objective; practical; goal-oriented.",
+        "6. Humorous; ability to see the lighter side of life."
+      ]
+    }
+  ]
+}

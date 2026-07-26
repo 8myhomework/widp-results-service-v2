@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMCRISP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Youth/Male/Relationship/EYMCRISP.txt",
+    "checksum": "0b59cfc24fb819787021f02351716cbe2377e2af9cffe7c385fd5d3370e8ad8d"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "People-oriented Gentle Diligent Loving Compassionate Supportive Loyal",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calm Friendly Objective Diplomatic Practical Humorous Dependable",
+      "attributes": []
+    },
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "Needs to express and receive moderate amounts of love and affection in close relationships. Usually content with a few close relationships; balanced expectations of others; does not express or demand excessive affection. Rarely initiates relationships but can be very responsive; becomes friendly and outgoing with those close to him. May expect the other person to expend more effort than he does, to maintain the relationship and initiate expressions of love. Strong need for security in his life and relationships. Low energy reserve; avoids over-involvement in most areas of life. Prefers a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Genuinely likes people. Develops good social skills but may appear shy and introverted; responds when others reach out to establish and maintain friendships with him. Moderate need for socialization; needs to be accepted and included. Tends to be cautious and restrained toward people; waits for others to assure him of acceptance before he commits to relationships or activities. Very responsive once he feels secure; can interact well with most people. Faithful and loving in established relationships. Likely to demonstrate an ability to be content with whatever situation he encounters; usually accepts the status quo.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "May have some difficulty with low self-esteem and insecurities. May hesitate to initiate relationships because he fears rejection and hurt but is secure and confident with those close to him. Tends to lack confidence in his ability to make decisions and assume responsibilities; seeks reassurance before acting. May be reluctant to express his needs to others; sometimes expects people to know instinctively what he wants. Prefers to take a practical approach to people and situations. Tends to be self-protective because of low energy reserve; may lack the motivation to reach his full potential in life.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Often seems quiet and passive in social situations; may give the impression that he is uninterested in socialization. Friendly and responsive when assured of acceptance. Ability to find humor in most situations. Can relate well to people, including those who are hostile or difficult. A natural negotiator; acquires the ability to relate well with people, including hostile or difficult personalities, and to resolve conflict by bringing objectivity and peace into troubled situations. Prone to be calm and steady, even under pressure. Avoids arguments; rarely disagrees with people's opinions. Non-confrontational; may express disagreement through dry humor or sarcasm. Reacts with stubborn resistance if pressured or controlled; can become critical of people who place excessive demands on him.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people. Compassionate and understanding; empathetic listener. Usually accepting of people; tolerant of their faults and mistakes. Willing to serve and assist others; needs recognition and appreciation for his efforts. Loving and kind to family and friends. Tends to avoid competitive situations; avoids conflict and aggression. Willing to let others take charge, even when he could handle the responsibility himself. May have difficulty contradicting the opinions of others.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential. Prefers to carefully gather facts and consider many options before making decisions; rarely changes his mind once he has formed an opinion. This youth will not be inclined in the future to take sole charge of situations. He prefers to share decision-making and other responsibilities with loved ones. Apt to be objective, self-disciplined, and practical. Task-oriented; tends to be accurate and precise in his work. Can be perfectionistic. Conservative in his approach to people and situations; unlikely to take risks. Resists pressure from others by becoming strong-willed and stubborn. Develops a good ability to identify problems and inequities, and to inspire others to develop solutions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Tends toward emotional stability; usually cheerful and calm. Responds well to acceptance; can be emotionally expressive in established relationships. Avoids confrontation; responds best to a peaceful environment; tries to resolve conflicts quickly. May use his sense of humor, rather than emotional expression, as a defense. Can become moody at times. May internalize anger; can become critical of others. Tendency to become anxious when faced with change, or when excessive demands are placed on him.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Usually self-motivated; needs to be motivated intellectually, with data and facts. Strong desire to avoid conflict or change. At times may respond to reward or punishment; can modify his behavior to maintain peace.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor. Generally confident in his close relationships. Accepting of people without attempting to change them. Rarely rejects others, but they may interpret his lack of involvement as rejection.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Low self-esteem; insecurities; fear of rejection.",
+        "2. Non-assertive; indirect behavior; procrastination.",
+        "3. Lack of motivation; low energy reserve.",
+        "4. Self-protective; avoids involvement in life.",
+        "5. Stubborn; resistant to change.",
+        "6. Anger; sarcastic humor as a defense."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Relationship-oriented; sociable; responsive to people.",
+        "2. Loving; kind and gentle; supportive.",
+        "3. Diligent; dependable and consistent worker.",
+        "4. Compassionate; loyal and faithful in relationships.",
+        "5. Objective; diplomatic; natural peacemaker.",
+        "6. Practical; organized; efficient."
+      ]
+    }
+  ]
+}

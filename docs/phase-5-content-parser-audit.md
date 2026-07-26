@@ -120,9 +120,21 @@ The build must fail when:
    punctuation, and dotted leaders are excluded from the comparison because
    they become typed structure.
 4. Apply known Portuguese and dotted-profile structural repairs at build time.
+   Complete for the normalized block pipeline: dotted profile lines become
+   attributes during parsing, and a language-neutral repair stage combines any
+   heading-only section with its immediately following list-only block. This
+   replaces the Portuguese request-time merge while also normalizing equivalent
+   Class C characteristic sections. The frozen `1.0.0` catalog produces 1,205
+   section merges across 613 records; tests pin both counts to expose drift.
 5. Validate every compiled block with the shared contract validator.
 6. Emit a new versioned JSON catalog and a machine-readable conversion report.
+   Complete: `generated/content/2.0.0` contains 1,276 structured JSON records,
+   11,175 strict blocks, `catalog-index.json`, and `migration-log.json`. It
+   retains text catalog `1.0.0` as its immutable source and refuses to overwrite
+   an existing divergent version. Its catalog checksum is
+   `16f2e3aa85c25b402843c77e99197db5c2a3dac812cb6c162f3c7177c6f67248`.
 7. Compare normalized narrative text against the `1.0.0` catalog before
-   promoting the new version.
+   promoting the new version. Complete: lexical narrative parity was verified
+   for every record before staging and is recorded in the migration log.
 8. Only after parity is approved, replace runtime parsing and design the shared
    JSON/HTML response renderer.

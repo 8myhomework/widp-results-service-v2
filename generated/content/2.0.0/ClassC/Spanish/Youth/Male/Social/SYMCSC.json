@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SYMCSC",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Spanish/Youth/Male/Social/SYMCSC.txt",
+    "checksum": "d9747a1be0464bc00d83717270c1a14e99e08c2da69934def13c07e529e5dd55"
+  },
+  "blocks": [
+    {
+      "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Independiente Visionario Productivo Decidido Inspirador Determinado Voluntad fuerte",
+      "attributes": []
+    },
+    {
+      "headline": "NECESIDADES Y DESEOS SOCIALES",
+      "paragraph": "Extrovertido y personable en los ambientes sociales; parece desear un grado alto de socialización con mucha gente; necesita y desea solamente unos pocos amigos cuidadosamente seleccionados. Puede conocer a mucha gente casualmente. Fuerte necesidad de logro; puede escoger actividades y amistades que le ayuden a realizar sus metas, no por razones puramente sociales. Baja reserva de energía; fuerte necesidad de ejercer mucha influencia en cuanto a su horario y sus actividades.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIO PARA LAS AMISTADES",
+      "paragraph": "Orientado hacia los logros en vez de hacia la gente. Prefiere depender de su propio conocimiento y sus propias habilidades; tiene poca necesidad para las relaciones interpersonales íntimas. Tiende a desarrollar las relaciones como una forma de ayudarse a realizar sus metas personales. Busca la gente a la que él/ella puede influenciar, especialmente aquéllos que le pueden ayudar. Le atrae la gente que lo reconoce y lo aprecia por sus logros. Puede evitar las relaciones con otras personas de fuerte voluntad.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION DE SI MISMO",
+      "paragraph": "Proyecta optimismo y seguridad en sí mismo; puede ser egoísta; pocas veces admite haber cometido un error. Tiene mucha confianza en sus habilidades potenciales, aunque su alta necesidad de control puede esconder las inseguridades internas y la inferioridad. Le encantan los retos; fija metas personales muy altas. Mantiene una actitud de competencia; será proficiente en resolver los problemas. Puede adaptar su comportamiento a las circunstancias y puede asumir cualquier papel que cree que sea necesario para realizar sus metas. Activo y participante en todo; raras veces pasa tiempo en la introspección; puede verse solamente desde una perspectiva positiva.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION POR LOS DEMAS",
+      "paragraph": "Potencial natural de mandar; mantiene una imagen de superioridad y confianza entre sus compañeros. Desarrolla buenas habilidades sociales. Puede ser extrovertido y carismático; afectuoso físicamente. Muchas veces da la impresión de querer relaciones íntimas con mucha gente; en realidad selecciona los amigos con mucho cuidado. Puede tener poca comprensión de las necesidades y las emociones de la gente. Tiende a ser la figura dominante en los grupos. La gente con menos confianza puede intimidarse por su alto nivel de energía y su naturaleza decisiva. Puede enfrentarse directamente a la gente que no está de acuerdo con él/ella; puede ser crítico o argumentativo.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION DE LOS DEMAS",
+      "paragraph": "Individualista; no necesita agradar a la gente o cumplir con sus expectativas. Pocas veces busca las opiniones de los demás. Generalmente no se fia de los motivos y las habilidades de la gente; poco dispuesto a delegar la responsibilidad. Mantiene expectativas altas para sus amigos y su familia; espera la perfección de sí mismo y de los demás. Su enfoque está en las metas y no la gente; puede no prestarle ninguna atención a los derechos y los sentimientos de los demás mientras busca su propio éxito. Intenta motivar a la gente al tratar de dominarla; raras veces usa la persuasión o la razón. Busca otros individualistas independientes; puede dejar de respetar a la gente más débil; se resiste fuertemente al control de los demás.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION INTELECTUAL",
+      "paragraph": "Alto potencial intelectual; siempre imaginando nuevas metas y nuevos retos. Desarrolla la habilidad de crear e implementar las técnicas innovadoras; también adquerirá excelentes habilidades de comunicación y de resolver los problemas. Tiende a tomar decisiones rápidas e intuitivamente. Fuerte voluntad; raras veces cambia de opinión, aún cuando le demuestran que está equivocado.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION EMOCIONAL",
+      "paragraph": "Enseña pocas emociones profundas; le pueden repeler las demostraciones de emoción de los demás. Generalmente no verbaliza ninguna emoción profunda o cariñosa. Puede experimentar el miedo si no se siente que está en control de la gente y las situaciones en su ambiente. Su emoción más abiertamente expresada puede ser el enojo; tiende a usar el enojo para lograr y mantener el control. Puede tener un temperamento inconstante; puede sentir resentimiento y buscar la venganza por los agravios que le han hecho. Puede reaccionar con enojo u hostilidad si amenazan su independencia o si la gente le critica; potencial para el enojo abusivo hacia la gente. Bajo presión, puede tender a aislarse de la gente.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION AL TRABAJO/LA ESCUELA",
+      "paragraph": "Se orienta hacia las tareas en vez de hacia la gente. Tiende a ser un trabajador altamente productivo e independiente. Excelente potencial de mandar y de resolver problemas. Puede asumir y tratar de completar una cantidad impresionante de responsabilidades; prefiere un acercamiento práctico a las tareas; perfeccionista. Vence los obstáculos que desanimarían a otra gente. Es probable que sea disciplinado y bien organizado. Necesita retos constantes; se aburre fácilmente con las actividades rutinarias. Trabaja a un paso rápido y eficaz. Puede experimentar dificultad al compartir las responsibilidades; esto puede resultar en la fatiga. Puede igualar la crítica de su trabajo con la pérdida de la aprobación; se resiste a instructores autoritarios. Más productivo cuando le dejan trabajar independientemente y cuando le dan alguna influencia en cuanto a su horario y sus actividades.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVACION",
+      "paragraph": "Se motiva por su propia cuenta por su necesidad de reconocimiento y de logro; también, mucho de su comportamiento puede dirigirse hacia asumir más y más control en su vida. Puede ser capaz de cambiar su comportamiento o de adoptar un comportamiento negativo para asumir el control y para realizar sus metas. Si le amenazan con el castigo o la pérdida de control, puede responder con enojo y generalmente no cambiará.",
+      "attributes": []
+    },
+    {
+      "headline": "RETRATO DE ACEPTACION/ RECHAZO",
+      "paragraph": "Se siente seguro de sí mismo. No tiene miedo al rechazo por los demás ni necesita su aceptación; depende de la gente para alabanza y el reconocimiento de sus logros. Puede rechazar a la gente que se opone a sus planes. Es probable que no alabe a los demás con facilidad ni reconozca su trabajo; no se da cuenta de que la gente busca su aprobación.",
+      "attributes": []
+    },
+    {
+      "headline": "Resumen de los puntos fuertes PROBABLES",
+      "paragraph": "",
+      "attributes": [
+        "1. Independiente; fuertes habilidades de mandar.",
+        "2. Fuerte voluntad; determinado; es probable que no vacile bajo presión.",
+        "3. Visionario; le estimula lo deconocido; se orienta hacia las metas.",
+        "4. Práctico; tiende a ser organizado.",
+        "5. Decidido; juez intuitivo de la gente y de las situaciones.",
+        "6. Disciplinado; altamente productivo; le encanta la actividad."
+      ]
+    },
+    {
+      "headline": "Resumen de las debilidades POSIBLES",
+      "paragraph": "",
+      "attributes": [
+        "1. No emocional; insensible a los sentimientos de la gente.",
+        "2. Auto-suficiente; dificultad en delegar a los demás.",
+        "3. Impetuoso; puede asumir más responsibilidad de lo que puede manejar de una manera realista.",
+        "4. Dominante; puede manipular a la gente.",
+        "5. El enojo; hostilidad; sarcasmo; inhabilidad de perdonar.",
+        "6. Tendencia a trabajar demasiado; susceptible a la fatiga."
+      ]
+    }
+  ]
+}

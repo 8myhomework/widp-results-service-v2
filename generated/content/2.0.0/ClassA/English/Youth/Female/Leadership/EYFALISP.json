@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYFALISP",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Female/Leadership/EYFALISP.txt",
+    "checksum": "00cc6c40a29e59e2f7364abf877ab7b94ece353755f614acd965b607bf2774a7"
+  },
+  "blocks": [
+    {
+      "headline": "LEADERSHIP NEEDS AND DESIRES",
+      "paragraph": "Desires minimal influence over the lives and activities of others; seeks and appreciates a moderate amount of input and direction for her own life. Needs support and reassurance before making decisions and accepting responsibilities. This youth needs acceptance and approval from others; avoids criticism and failure by seeking advice and assurance before acting. May appear dependent at times but responds with stubborn independence if pushed beyond her abilities. Prefers to share tasks rather than carry responsibility alone. Strong need for security in her life and relationships. Low energy reserve; avoids over-involvement in most areas of life.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Genuinely likes people. Develops good social skills but may appear shy and introverted; responds when others reach out to establish and maintain friendships with her. Moderate need for socialization; needs to be accepted and included. Tends to be cautious and restrained toward people; waits for others to assure her of acceptance before she commits to relationships or activities. Very responsive once she feels secure; learns to interact well with most people. Faithful and loving in established relationships. Acquires an ability to be content with whatever situation she encounters; usually accepts the status quo. Prefers a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "May have some difficulty with low self-esteem and insecurities. May hesitate to initiate relationships because she fears rejection and hurt. Tends to lack confidence in her ability to make decisions and assume responsibilities; seeks reassurance before acting. May be reluctant to express her needs to others; sometimes expects people to know instinctively what she wants. Tends to take a practical approach to people and situations. Tends to be self-protective because of low energy reserve; may lack the motivation to reach her full potential in life.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Often seems quiet and passive in social situations; may give the impression that she is uninterested in socialization. Friendly and responsive when assured of acceptance. Ability to find humor in most situations. Learns to relate well to people, including those who are hostile or difficult. Sensitive and tactful in her interactions; a natural negotiator. Becomes skilled in helping people resolve their conflicts, although she will avoid getting involved herself. Likely to demonstrate an ability to remain calm and steady, even under pressure. Avoids arguments; rarely disagrees with people's opinions. Non-confrontational; may express disagreement through dry humor or sarcasm. Her need for reassurance may give the impression that she is vulnerable to excessive control and manipulation; reacts with stubborn resistance if she feels pressured or controlled. Can become critical of people who place excessive demands on her.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people. Compassionate and understanding; empathetic listener. Usually accepting of people; tolerant of their faults and mistakes. Willing to serve and assist others; this youth needs recognition and appreciation for her efforts. Loving and kind to friends and family. Tends to avoid competitive situations; avoids conflict and aggression. Willing to let others take charge, even when she could handle the responsibility herself. May have difficulty contradicting the opinions of others. Prefers a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential. Prefers to carefully gather facts and consider all options before making decisions; rarely changes her mind once she has formed an opinion. Apt to be objective, practical, and self-disciplined. Resists pressure from others by becoming strong-willed and stubborn. Likely to develop an excellent ability to identify problems and inequities, and to inspire others to develop solutions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Tends toward emotional stability; usually cheerful and calm. Responds well to acceptance; can be emotionally expressive in established relationships. Avoids confrontation; values a peaceful environment; tries to resolve conflicts quickly. May use her sense of humor, rather than emotional expression, as a defense. Can become moody at times. May internalize anger; can become critical of others. Tendency to become anxious when faced with change, or when excessive demands are placed on her.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Task-oriented rather than people-oriented but learns to relate well to people when necessary. Prefers to be well-organized in her approach to tasks. Strives to be accurate and precise in her work; perfectionistic about details. Can handle routine or tedious assignments efficiently. Tends to be disciplined and efficient; consistent work performance. Willing to accommodate friends and co-workers; readily assists when asked. Usually adapts well to those in authority. Works well independently or as part of a team. Usually does not seek leadership roles but can become a capable leader in a supportive work environment. May seek reassurance from others before assuming responsibilities. Conservative in her approach; unlikely to take risks. May procrastinate when faced with decision-making; can be stubborn and resistant to change. Functions best in a stable, predictable school and work environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Usually self- motivated; does not like to take action until she is convinced of its merit. Strong desire to avoid conflict or change. At times may respond to reward or punishment; can modify her behavior to maintain peace.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some fear of rejection; may defend against this fear by her passive stance and sarcastic humor. Accepting of people without attempting to change them. Rarely rejects others, but they may interpret her lack of involvement as rejection.",
+      "attributes": []
+    }
+  ]
+}

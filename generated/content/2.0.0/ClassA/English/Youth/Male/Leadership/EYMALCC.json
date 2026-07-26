@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMALCC",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Leadership/EYMALCC.txt",
+    "checksum": "8fe1bd6d3d1001bf382107bb9f6c35fbe07cf203f7b70c56fe21ed41e0b107f9"
+  },
+  "blocks": [
+    {
+      "headline": "LEADERSHIP NEEDS AND DESIRES",
+      "paragraph": "Strives to be extremely independent, self-reliant, and self-sufficient. Compulsive need for influence over people and events in his life. Strongly resists control or interference from others. Excellent leadership potential; assumes and tries to complete many responsibilities; makes intuitive decisions. Single-minded in his drive for accomplishment and power; Will continually strive for accomplishment and power. Strong need for success and recognition for his accomplishments; needs to promote himself and his goals.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Achievement-oriented rather than people-oriented. Depends on his own knowledge and skills; has minimal need for close interpersonal relationships. Tends to develop relationships as a means to help accomplish personal goals. Seeks out people who can be influenced by him, especially those who can assist him. Drawn to people who admire and appreciate him for his accomplishments; this youth needs constant recognition and praise. May avoid close relationships with other strong-willed people.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Projects optimism and self-confidence; can be egotistical; seldom admits making a mistake. Confident of his potential abilities, although his high need for control may mask inner fears and feelings of inferiority. Thrives on challenges; sets high personal goals. Maintains an attitude of competence; will become proficient in problem-solving. Can adapt his behavior to circumstances and fill any role he feels is necessary to achieve his goals; may resort to negative behaviors to try to take control. Active and involved; rarely spends time in self-introspection; may view himself only from a positive perspective.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Natural leadership potential; maintains an image of superiority and confidence among peers. Develops good social skills. Can be outgoing and charismatic; physically affectionate; may have little understanding of people's needs and emotions. Tends to be the dominant figure in groups. Less confident people can be intimidated by his high energy and decisive manner. May directly confront those who disagree with him; can be critical or argumentative.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Individualistic; does not need to please people or meet their expectations. Seldom seeks the opinions of others. Generally, distrusts people's motives and abilities; reluctant to share responsibility. Maintains high expectations of family and friends; expects perfection from himself and others. His focus centers on goals, not people; may disregard the rights and feelings of others in his quest for success. Attempts to motivate people by trying to dominate them; rarely uses persuasion or reasoning. Seeks out other independent individualists for friendships; may tend to lose respect for weaker people; strongly resists control by others.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential; constantly envisioning new goals and challenges. Develops an ability to create and implement innovative techniques; will also acquire excellent problem-solving and communication skills. Tends to make quick intuitive decisions. Strong-willed; rarely changes his mind, even when proven wrong.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Shows few deep emotions; can be repelled by emotional displays from others. Usually does not verbalize any deep or loving emotions. May experience fear when not feeling in control of the people and situations in his environment. Most prominent expressed emotion may be anger; tends to use anger to try to take and maintain control. Can be quick-tempered; may carry grudges and seek revenge for wrongs done to him. May react with anger or hostility if he feels his independence is threatened or if people criticize him; has the potential for abusive anger toward people.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Task-oriented rather than people-oriented. Tends to be a highly productive and independent worker. Excellent leadership and problem-solving potential. Can assume and try to complete an impressive amount of responsibility; prefers a practical approach to tasks; perfectionistic. Overcomes obstacles that would discourage other people. Apt to be disciplined and well-organized. Needs constant challenges; easily bored with routine activities. Works at a fast-efficient pace. May have difficulty sharing responsibility; could eventually lead to fatigue or burnout. May equate criticism of his work with loss of approval; resists authoritarian teachers. Most productive when permitted to work independently and to have some influence regarding his own schedule and activities.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated by his needs for accomplishment and recognition; in addition, many of his behaviors may be directed toward assuming greater control of his life. May be capable of changing his behavior or adopting negative behaviors to try to take control and attain his goals. If threatened with punishment or loss of control, may respond in anger but will not usually change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Self-confident. Does not fear personal rejection by others or need their acceptance; depends on people for praise and recognition of his accomplishments. Can be rejecting of people who oppose his plans. May not easily compliment others or recognize their work; unaware that peers seek his approval.",
+      "attributes": []
+    }
+  ]
+}

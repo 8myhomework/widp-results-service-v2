@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAMCSCP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Adult/Male/Social/EAMCSCP.txt",
+    "checksum": "c419a2f89e167a34fcc3925477e7013dcd78f48f93f1782585827960905fd9ad"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS ADULT SOCIAL PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Independent Visionary Productive Decisive Inspiring Determined Strong Willed",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calm Friendly Objective Diplomatic Practical Humorous Dependable",
+      "attributes": []
+    },
+    {
+      "headline": "SOCIAL NEEDS AND DESIRES",
+      "paragraph": "Outgoing and personable; well-developed social skills. Can interact well with all types of people. May appear to desire more social contact than he actually wants; needs and desires only a moderate amount of social interaction with others. Content and comfortable with or without social interaction. Desires recognition for his accomplishments. May choose activities and friendships that will help him attain his goals, not for purely social reasons. Low energy reserve; tends to expend available energy on tasks, not relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Achievement-oriented rather than people-oriented. Depends on his own knowledge and skills. Purposeful; drawn to people who can help him achieve his objectives in life and appreciate his accomplishments. Generally prefers people who share his logical, unemotional viewpoint. Avoids extensive social interaction; people tend to drain his energy. Maintains attitude of non-involvement in many aspects of life; may prefer to be a spectator rather than an active participant in relationships. Faithful and committed to friends and coworkers.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Projects optimism and confidence in his abilities. Good self-esteem and self-image; rarely introspective. Free from compulsive needs and fear of rejection. Secure in believing his opinions and perceptions are correct. Maintains attitude of competence; usually has an answer or solution to problems. Organizes every area of his life toward achieving goals; takes deliberate goal-oriented action. Usually avoids non-productive activity. Can adapt his behavior to the circumstances to reach his goals. May be self-protective because of low energy level; avoids over-extending himself; prefers a quiet lifestyle.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Good social skills; projects image of confidence and stability. Friendly and outgoing; finds humor in most situations. Ability to remain self-controlled even in pressure situations. Skilled in helping others resolve conflicts, although he avoids personal involvement in their problems. Can be blunt and outspoken; at times may be tactless in his dealings with others. May use his excellent verbal skills, especially sarcastic humor, as a defense. Individualistic; usually does not need to please people or meet their expectations.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Uses a practical, objective approach to life and people. Usually evaluates people logically rather than emotionally; makes impartial judgments based on facts. May have limited understanding of people's needs and emotions, although he can respond with empathy if necessary. Offers logical solutions to people's problems. May distrust people's motives; may express his criticism through humor. Maintains high expectations of friends and coworkers; low tolerance for incompetence. Needs recognition and appreciation for his efforts. Avoids over-involvement in the lives and activities of others; maintains some distance even in close relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual abilities. Analytical mind; logical and orderly thinking processes. Easily envisions projects; has the ability to accomplish his goals. Objective; practical; highly self-disciplined. Ability to make quick intuitive decisions; rarely changes his mind once he has formed an opinion. Strong-willed in implementing decisions. Can readily identify problems and inequities and inspire others to develop solutions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Optimistic; rarely discouraged. Self-disciplined in emotional expression. Avoids emotional extremes; uses his sense of humor as a defense. Good ability to remain calm in chaotic situations. Can be quick-tempered; may express his anger through sarcastic humor. May internalize resentments and carry grudges instead of resolving conflicts. Usually avoids confrontation; attempts to maintain peace when possible.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK ORIENTATION",
+      "paragraph": "Independent. Task-oriented rather than people-oriented. Disciplined; well-organized approach to tasks. Accurate and precise in his work; perfectionistic about details. Determined and persistent in completing projects; not discouraged by obstacles. Steady, productive work pace. Good leadership abilities; motivates others by his own example of excellence. Can delegate and share responsibilities, but often prefers to work alone. Resists authoritarian managers. Values order in his work environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated by his needs for accomplishment and recognition. Seldom motivated by reward or punishment. Can become stubborn when pressured to change. May procrastinate under pressure.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Usually self-confident and self-sufficient. Shows little concern about rejection or acceptance by others; does not take rejection personally.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Unemotional; task-oriented rather than people-oriented.",
+        "2. Stubborn; resistant to change.",
+        "3. Self-protective; self-centered; avoids involvement.",
+        "4. Anger; hostility; sarcastic humor.",
+        "5. Procrastination.",
+        "6. Low energy reserve."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Calm and stable; cheerful; rarely agitated by people or situations.",
+        "2. Sociable; friendly; faithful to people and responsibilities.",
+        "3. Independent; good leadership abilities.",
+        "4. Strong-willed; determined; does not vacillate under pressure.",
+        "5. Logical; objective; practical; goal-oriented.",
+        "6. Humorous; ability to see the lighter side of life."
+      ]
+    }
+  ]
+}

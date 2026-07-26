@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMASISC",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Social/EYMASISC.txt",
+    "checksum": "57bdb84a32fca6a2b2bb50450ed16297f0f10d8df0afdb771786de3b162de5e6"
+  },
+  "blocks": [
+    {
+      "headline": "SOCIAL NEEDS AND DESIRES",
+      "paragraph": "Expresses himself as an introvert but is relationship-oriented; has a high need for acceptance and socialization with people. Tends to remain introverted until others initiate contact; responds as an extrovert when others welcome him into relationship. Approach/avoidance conflict: strong need and desire for socialization, but unable to express his needs. Inhibited by a severe fear of rejection. Compulsive need to be accepted and included by people but is dependent on others to take the initiative in establishing and maintaining friendships. Needs frequent assurances of approval in established relationships. Strong need for security in his life. Loving and kind in relationships where his needs are recognized and met. May experience varying conflicts caused by his dependence on others and his inability to express and meet his needs. Although he has many talents and excellent character qualities to contribute to relationships, he may frequently encounter difficulties caused by being non-assertive in a hostile world. As he gains self-understanding and confidence, he can begin to ensure that his needs are expressed and met.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Strong need to be included in social relationships but does not express this need. May remain socially isolated unless people reach out to him. Very responsive when others initiate socialization; becomes friendly and outgoing. Learns to relate well to people who are friendly, supportive and sensitive to him. Loving and committed once trust is established; needs frequent reassurance that he is accepted and needed, even in long-standing friendships.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Tends to be self-protective because of his low self-esteem and poor self-image. May perceive himself as worthless in comparison to others; readily takes the blame for problems even when he is not responsible. Tends to project his negative self-image onto others and fear their rejection; his reluctance to initiate relationships may be a defense against possible hurt and rejection. The low self-esteem and fear of rejection are barriers to the expression of his abilities and his compassionate, people-oriented nature. Working toward a more positive self-concept will help him achieve his full potential in life.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Often appears passive and quiet in social situations; remains alone until personally invited to join the group. Behavior often indirect; may express behavior that is opposite from what he really desires. May appear uninterested in pursuing friendships; very responsive when included and encouraged by others. Gentle and kind; loving and self-sacrificing with people who have earned his trust. Non-assertive; may be used or taken for granted by more aggressive people.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Strong need to assist people and make them happy. Sensitive to their problems; very willing to serve and support them. May have difficulty refusing their requests; can become exhausted trying to meet the requests and demands of others, while neglecting his own needs. May expect others to know instinctively what he needs and wants. Strong desire for recognition for his efforts. Tends to be suspicious of people until they earn his trust; may distrust their motives or have difficulty believing they sincerely accept him. Usually tries to maintain peace at any cost. Susceptible to peer pressure; may seek approval by following the crowd, even if the behavior conflicts with his own values. Checks with friends for advice and assistance in decision-making; may become dependent on those close to him.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential. His talents and abilities can be hidden by his low self-esteem, which prevents him from expressing his ideas and achieving his potential. Wants support and assistance from others in assuming responsibilities and making decisions; prefers joint responsibility and decision-making.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Emotionally guarded but can be emotionally expressive in established relationships. Reluctant to share negative emotions. Because of the inner conflict caused by his unmet needs, he may struggle with emotional difficulties such as fear, stress, guilt, feeling unloved, feeling unappreciated, etc.; needs assistance to assert himself and express his needs directly. Avoids confrontation and rarely expresses anger but may experience much internalized anger and resentment. May feel frustrated when his indirect behavior is not interpreted accurately by others, or when he does not receive needed attention and approval. Reluctant to acknowledge anger; may describe his anger as \"hurt feelings.\" Unresolved anger may be manifested as moodiness, depression, withdrawal and further isolation from people; can become vengeful toward those who hurt him. As he learns to express anger and deal with it appropriately, he will experience a marked increase in emotional stability and inner peace.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Apt to be diligent and dependable in his school and work performance; steady work pace. Works tirelessly to meet deadlines and achieve goals. Usually most comfortable in structured, non-leadership positions; works well as part of a team. Relies on teachers and supervisors for direction and encouragement. Efficient; supportive of others; readily volunteers his assistance. Relationship-oriented rather than task-oriented; functions best in work situations that include opportunities to interact with people. This youth needs recognition and appreciation from others for his work; performs tasks accurately to gain approval. Strong need for security in his roles.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Motivated by the threat of punishment; may be highly responsive to emotional punishment such as guilt, rejection and loss of recognition. Also, can be motivated by the reward of approval and appreciation for his accomplishments. Willing to modify his behavior to avoid negative consequences or to gain approval.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Severe fear of rejection; directs much of his behavior toward avoiding rejection and gaining acceptance. Needs frequent reassurances of love and affection from those close to him; may never feel secure in their acceptance. His indirect manner may appear rejecting to others, when in reality he is very accepting of people.",
+      "attributes": []
+    }
+  ]
+}

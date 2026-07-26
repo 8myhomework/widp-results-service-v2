@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMARSP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Relationship/EYMARSP.txt",
+    "checksum": "c8c2e167baea7276c63083eb74d8c62a63d399f4f68a91b1bbf9909c82d2457b"
+  },
+  "blocks": [
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "Outgoing and personable; develops strong social skills. Appears to want deep involvement in his close relationships but wants only moderate amounts of love and affection from others. Usually content with a few close friends; conservative in his attachments and expectations of people. This youth needs attention and recognition; has good ability to inspire and encourage others. Expresses affection easily; uses frequent touches, hugs and other physical demonstrations of love toward people. Expresses more affection than he needs to receive. Low energy reserve; chooses to expend available energy on people, not tasks.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Develops excellent interpersonal skills. Enthusiastic about life; accepting of all types of people. Appears very approachable but does not need unlimited numbers of friends. Avoids extensive social interaction; may use his dry sense of humor to maintain distance. Attracted to people who express the love and approval he needs. Faithful and committed to friends and family. Prefers a predictable routine in his life, including in his close relationships; may choose quiet time at home instead of participating in social events.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Projects an optimistic and confident self-image; seems satisfied with himself and his potential. Tends to focus on his successes and ignore his failures. Some inner insecurities and fear of rejection. Tries to project the right image to people, to gain approval; may cover insecurities by pleasing people. Tends to take a practical approach to situations and people. May be self-protective of his low energy reserves; tends to avoid over-involvement with people or problems. Confident that he is loved and accepted by those close to him.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Friendly and open; readily reaches out to assist people and meet their needs. Attracts many people by his empathy and warmth. Innate ability to make people feel loved and valued. Tries to be understanding of people's problems; willing to listen. Often the center of attention in groups. Appears more willing to be involved than he really is; may talk rather than act. Freely gives advice to others; may appear domineering at times.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Strong need to keep people happy and satisfied. Genuinely likes people; focuses on their positive qualities and ignores their weaknesses. Compassionate; learns quickly and easily to identify with people's feelings. Give frequent positive reinforcement. Accepting of people; indirect and tactful in offering alternative views. This youth needs recognition and appreciation for his efforts. May be too trusting at times; has the potential to be manipulated by more aggressive people. Uses humor as a defense against hostile or controlling people, or to avoid pressure by others.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Good intellectual potential; better understanding of people than of ideas and concepts. Develops good decision-making abilities; rarely changes his mind once he has formed an opinion. Objective and practical; can assume and complete many responsibilities. May procrastinate under pressure; can be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Calm and steady nature; cheerful; rarely moody or depressed. Experiences deep emotions, but avoids extremes of expression. May use his sense of humor as a defense. Easily expresses love and approval toward others; can use his social nature to create a caring and supportive home environment. Rarely becomes angry or expresses \"hurt feelings.\" Usually does not internalize anger or carry grudges. Avoids confrontation; appreciates a peaceful environment; tries to resolve conflicts quickly. May become anxious or fearful when faced with change, or when people place excessive demands on him; reacts by becoming stubborn.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated; seldom motivated by reward or punishment. Will not take action until he is convinced of its merit. Strong desire to avoid conflict or change; can be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Under certain circumstances, may express fear of rejection. Usually does not fear rejection; confident in close relationships. Prefers to receive approval from people, but often finds it possible to retain self- image and respect even when rejected. Accepts people without attempting to change them. Strong need to make people feel accepted; usually does not reject others.",
+      "attributes": []
+    }
+  ]
+}

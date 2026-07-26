@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYFCRP",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Youth/Female/Relationship/EYFCRP.txt",
+    "checksum": "0685d83caddf50aff030c0d7d0e0311372cce77384ee8e40b4d95535353bd1e2"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS YOUTH RELATIONSHIP PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calm Friendly Objective Diplomatic Practical Humorous Dependable",
+      "attributes": []
+    },
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "Needs to express and receive moderate amounts of love and affection in close relationships. Balanced needs; expresses realistic amounts of love to others; does not need frequent assurances of love. Usually content with a few close relationships. May expect the other person to expend more effort in maintaining the friendship or relation; also prefers the other to take more initiative than she in expressing love or affection. Likely to demonstrate an excellent ability to be content with whatever situation she encounters; tends to accept the status quo. Conservative in her attachments and expectations of people. Low energy reserve; may choose to expend available energy on tasks, not relationships. Strong need to avoid fatigue; much of her behavior may be directed toward meeting this need. Responds best to a peaceful, non-demanding lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Friendly and sociable; genuinely likes people. Free from compulsive needs, fear of rejection, low self-esteem and other barriers to relationships. Avoids extensive social interaction; people tend to drain her energy. This youth needs a predictable routine in her life and in her close relationships. Prefers quiet time at home instead of participation in social events. Maintains an attitude of non-involvement in most situations; usually prefers to be a spectator instead of an active participant. Rarely initiates social interactions or friendships, but readily participates when invited. Usually depends on others to initiate and maintain relationships with her. Faithful and committed to friends and loved ones.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Tends to project an image of confidence and self-containment; satisfied with her abilities and accomplishments. Secure in believing her own opinions and perceptions are of value. Tends to take a utilitarian approach to people and situations. Despite her ideas and abilities, may be an underachiever because of the need to protect her energy reserve; may seem unconcerned about reaching her potential in life. Calm and complacent; rarely introspective; good self-esteem and self-image. Confident that she is loved and accepted by those close to her.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Prone to be calm and steady, even under pressure. Usually perceived as friendly and understanding; finds humor in most situations. A natural negotiator; acquires the ability to relate well with people, including hostile or difficult personalities, and to resolve conflict by bringing objectivity and peace into troubled situations. Avoids personal involvement in any conflict situation. Non-assertive and non-confrontational; uses her social nature and sarcastic humor as a defense. Her loved ones may feel neglected at times, wanting more attention and expressions of love than she can give.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Inclined to be compassionate and understanding of others; empathetic listener. Endeavors to be patient and accepting of people; willing to assist and encourage. Views others positively; tolerant of their faults and mistakes. Needs recognition and appreciation for her efforts. Avoids over-involvement in the lives and activities of others; maintains some distance even in close relationships. May become critical of those who attempt to change or control her.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential. Prefers to carefully gather facts and consider many options before making a decision; rarely changes her mind once she has formed an opinion. May procrastinate when faced with decision-making; prefers shared responsibility. Apt to be objective, practical, well-organized, and highly self-disciplined. Likely to develop an excellent ability to identify problems and inequities, and to inspire others to develop solutions. Conservative in her approach to situations and people; unlikely to take risks.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Tends toward emotional stability; usually cheerful and calm. Avoids extremes of emotional expression; uses her sense of humor as a defense. Not prone to moodiness or depression. Experiences strong emotions but does not express them easily, even in close relationships; difficulty verbalizing her love for others. Rarely becomes angry or experiences \"hurt feelings.\" Avoids confrontation; tries to maintain peace in every situation. May become anxious or fearful when faced with change, or when people place excessive demands on her. Also, may feel anxiety in conflict situations, even if she is not directly involved.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated; needs to be motivated intellectually, with data and facts. Strong desire to avoid conflict or change; can be stubborn and resistant to change, even if the changes will bring improvement. Seldom motivated by outside influences to change; may change her behavior to avoid conflict (punishment) or achieve peace (reward).",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Usually does not fear rejection or need acceptance by others. Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others. Does not deliberately reject loved ones, but her lack of involvement can be perceived by them as rejection.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Slow-paced; lack of motivation; rarely does more than is expected.",
+        "2. Procrastination.",
+        "3. Self-centered; self-protective; avoids involvement whenever possible.",
+        "4. Stubborn; resistant to change.",
+        "5. Indecisive; avoids situations that require action.",
+        "6. Sarcastic humor as a defense."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Apt to be calm and stable; cheerful; rarely agitated by people or situations.",
+        "2. Sociable; friendly; sympathetic and kind to people.",
+        "3. Objective; natural peacemaker in conflicts.",
+        "4. Dependable and consistent; faithful to people and responsibilities.",
+        "5. Humorous; ability to see the lighter side of life.",
+        "6. Practical; tends to be organized and efficient."
+      ]
+    }
+  ]
+}

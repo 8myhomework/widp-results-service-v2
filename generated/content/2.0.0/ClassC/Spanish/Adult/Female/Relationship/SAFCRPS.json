@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SAFCRPS",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Spanish/Adult/Female/Relationship/SAFCRPS.txt",
+    "checksum": "31fe807195cbc87ca1889a5f56a4e1a7ec784b467fd26b74f3c3b7fed32fd76a"
+  },
+  "blocks": [
+    {
+      "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO DE RELACIONES",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Tranquilo Amistoso Objetivo Diplomático Práctico Humorístico Fiable",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Extrovertido Orientado hacia la gente Entusiasmado Responsivo Locuaz Cariñoso Compasivo",
+      "attributes": []
+    },
+    {
+      "headline": "NECESIDADES Y DESEOS DE RELACIONES",
+      "paragraph": "Capaz de expresar cantidades moderadas de amor y afecto en las relaciones íntimas. Alta necesidad de recibir amor y aprobación de la gente cerca de él/ella. Tiende a ser cauteloso en cuanto a involucrarse íntimamente con la gente; necesita asegurarse de que se puede confiar de la persona. Puede actuar bien recíprocamente con todo tipo de persona, pero evita involucrarse hasta que se siente seguro. En las relaciones íntimas establecidas, expresa el amor libremente; usa el contacto físico, abrazos y otras demostraciones físicas de afecto hacia los demás. Necesita que los seres queridos le aseguren constantemente de su afecto, física y verbalmente. Baja reserva de energía; prefiere un estilo de vida muy tranquilo y una rutina diaria estructurada.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIO PARA LAS RELACIONES",
+      "paragraph": "Buenas habilidades sociales; a él/ella verdaderamente le gusta la gente. Fuerte deseo de ser incluído y aceptado; la gente que expresa afecto lo atrae. Obtiene amistades fácilmente, pero prefiere que otros inicien el contacto con él/ella. Puede ser susceptible al rechazo percibido; evita la gente hostil y la gente agresiva. Valora el compromiso y la lealtad en sus amigos y los compañeros de trabajo. Necesita que la gente cerca de él/ella le aseguren con frecuencia que lo aman y que lo aceptan.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION DE SI MISMO",
+      "paragraph": "Optimista; tiende a concentrarse en sus éxitos e ignorar sus fracasos. Proyecta auto-confianza, pero puede luchar con un bajo nivel de amor propio y con inseguridades. Siente algún miedo del rechazo y de la pérdida de aprobación de la gente. Usa sus habilidades sociales y su simpatía como medio de ganar la aceptación. Responde bien a las señales ambientales; alerto a las señales de rechazo por otros. Evita ponerse en las situaciones de alta competencia; evita el conflicto y la agresión. Se protege a sí mismo por su baja reserva de energía.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION POR LOS DEMAS",
+      "paragraph": "Buenas habilidades de comunicación; compasivo y simpatiza con la gente. Habilidad de hacer que sus amigos se sientan amados y necesitados. Cariñoso y leal con la gente cerca de él/ella. Usa alabanzas para asegurarles a los demás; puede expresar el amor sin inhibiciones. Puede inspirar y motivar a la gente; encuentra el humor en la mayoría de las situaciones. Excelente habilidad de escuchar sin tratar de resolver los problemas de la gente; apoya mientras mantiene una actitud de no involucrarse. Diplomático, un negociador natural; muchas veces trae la objetividad y paz a una situación problemática. Hábil en ayudar a la gente a resolver sus problemas sin involucrarse personalmente. Fuerte necesidad de ayudar y caerle bien a la gente; dispuesto a escuchar, hacer favores, animar a cualquiera que lo necesite. Otros pueden ser sospechosos de sus motivos o de su generosidad. A veces parece que exige mucho en las relaciones íntimas; necesita atención y que le aseguren de su amor con frecuencia.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION DE LOS DEMAS",
+      "paragraph": "A él/ella verdaderamente le gusta la gente; se enfoca en sus puntos fuertes y no en sus debilidades. Compasivo; se identifica con sus sentimientos con facilidad; responsivo con sus necesidades. Puede vacilar en acercarse a la gente, pero responde cuando comparten sus necesidades. Cariñoso y leal en las relaciones íntimas; recibe las expresiones de amor de otra gente muy bien. Cuidadoso de no ofender a la gente; su miedo de la desaprobación puede hacerle vulnerable a la presión por sus compañeros. No se afirma y evita las confrontaciones; usa sus excelentes habilidades verbales, especialmente el humor sarcástico, como defensa. Pone más énfasis en las relaciones que en las posesiones materiales. Depende de sus relaciones íntimas para que le provean infinito amor y aprobación; puede expresar desilusión o celos si tiene que compartir la atención con otros. Protege su baja reserva de energía al evitar el exceso de envolvimiento en la vida y actividades de los demás.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION INTELECTUAL",
+      "paragraph": "Buenas capacidades intelectuales; comprende las relaciones mejor que las ideas y los conceptos. Su forma de tomar decisiones puede ser impulsiva a veces, basada en la emoción y en las necesidades de la gente en vez de las consecuencias posibles; generalmente práctico y objetivo. Puede procrastinar bajo presión. Raras veces cambia su opinion una vez que la haya formado. Tiende a vivir en el presente; puede experimentar dificultades aprendiendo de sus errores del pasado.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION EMOCIONAL",
+      "paragraph": "Emocionalmente estable; puede expresar sus emociones con facilidad pero evita los extremos. Puede usar su sentido del humor como una defensa. Optimista y alegre; se deprime poco. Generalmente evita la confrontación y el conflicto; puede evitar o apaciguar a la gente hostil; trata de mantener la paz en todas las situaciones. Puede expresar el enojo, pero perdona y olvida rápidamente; generalmente no internaliza su enojo ni siente resentimiento. Puede ponerse ansioso sin expresiones frecuentes de cariño y aprobación en sus relaciones íntimas o si percibe la desaprobación de los demás.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVACION",
+      "paragraph": "Se motiva por la necesidad de la aceptación y la aprobación, la recompensa de que la gente lo amen por sí mismo; También se motiva por el miedo a perder la aprobación. Necesita reconocimiento y aprobación por sus logros. Fuerte deseo de evitar el conflicto o cambiar; puede modificar su comportamiento para conseguir la paz. Puede ser obstinado y puede resistir el cambio.",
+      "attributes": []
+    },
+    {
+      "headline": "RETRATO DE ACEPTACION/ RECHAZO",
+      "paragraph": "Siente algún miedo del rechazo; necesita complacer a la gente y evitar su desaprobación. Si lo rechazan, generalmente se recupera rápido y trata de ganar más aprobación. Buena habilidad de hacer que la gente se sienta aceptada; los rechaza en raras ocasiones.",
+      "attributes": []
+    },
+    {
+      "headline": "Resumen de los puntos fuertes PROBABLES",
+      "paragraph": "",
+      "attributes": [
+        "1. Extrovertido; orientado hacia la gente; cariñoso y sociable.",
+        "2. Estable; alegre; se agita pocas veces por las situaciones o por la gente.",
+        "3. Cariñoso; emocionalmente expresivo.",
+        "4. Compasivo; diplomático; buenas habilidades de comunicación.",
+        "5. Humorístico; habilidad de ver el lado más positivo de la vida.",
+        "6. Fiable; práctico; fiel a las relaciones."
+      ]
+    },
+    {
+      "headline": "Resumen de las debilidades POSIBLES",
+      "paragraph": "",
+      "attributes": [
+        "1. Obstinado; resiste el cambio.",
+        "2. Baja reserva de energía, evita el envolvimiento.",
+        "3. Procrastinación; es posible que le falte la disciplina.",
+        "4. Indeciso; evita las situaciones que requieren acción.",
+        "5. El humor sarcástico como defensa.",
+        "6. Bajo nivel de amor propio."
+      ]
+    }
+  ]
+}

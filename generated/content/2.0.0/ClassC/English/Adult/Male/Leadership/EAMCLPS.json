@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAMCLPS",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Adult/Male/Leadership/EAMCLPS.txt",
+    "checksum": "ce677e051c97cde5ac8185992b861de574479bef0c7bc323ab02702303ee1665"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "ca",
+      "attributes": []
+    },
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calm Friendly Objective Diplomatic Practical Humorous Dependable",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Outgoing People-oriented Enthusiastic Responsive Talkative Loving Compassionate",
+      "attributes": []
+    },
+    {
+      "headline": "LEADERSHIP NEEDS AND DESIRES",
+      "paragraph": "Capable of making decisions and assuming responsibilities necessary for successful daily functioning. Desires only a moderate amount of control over people's lives and decisions. Allows moderate to high degree of influence over his life by others. Prefers to share tasks instead of carrying responsibility alone. May experience some conflict between his need for independence and his need to depend on others. To meet his need for recognition and approval, will assume responsibilities and make decisions; avoids excessive or long-term commitments. To meet his need for pleasurable activities, he may allow others to assume his responsibilities, leaving him free to be self-indulgent. Avoids over-involvement in most areas of life; at times may appear to be an observer rather than an active participant.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Friendly and sociable; genuinely likes people. Needs to feel accepted; drawn to people who express affection toward him. Interacts well with most people. Rarely initiates social interactions or friendships, but readily responds when approached. Becomes outgoing and friendly when people include him. May be sensitive to perceived rejection; avoids hostile or aggressive people. Values commitment and loyalty in others. Faithful and committed to friends and coworkers. In established friendships, may need frequent reassurance that he is loved and accepted. Low energy reserve; prefers a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Optimistic; tends to focus on his successes and ignore his failures. Projects self-confidence but may struggle with insecurities and low self-esteem. Some fear of rejection and loss of people's approval. Uses his social skills and kindness to others to gain acceptance. Responsive to environmental cues; alert to signs of rejection by others. Avoids placing himself in competitive situations; avoids conflict and aggression. Tendency to be self-protective because of low energy reserves. Feels competent to assume responsibilities but may be unwilling to allow tasks to interfere with his socialization needs. Maintains a practical approach to life and people; generally calm and complacent.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Good communication skills; compassionate and empathetic toward others. Innate ability to make people feel loved and valued; physically affectionate with friends. Good verbal communication skills. Calm and stable, even under pressure. Usually perceived as friendly and understanding; finds humor in most situations. Can be a loving and loyal friend. Excellent ability to listen without trying to solve people's problems; supportive while maintaining attitude of non-involvement. Diplomatic; a natural negotiator; often brings objectivity and peace into troubled situations. Skilled in helping people resolve conflicts without becoming personally involved. Strong need to please and assist people; willing to listen, do favors, encourage anyone who needs him. Others may suspect his motives or take advantage of his generosity. If he neglects responsibilities to become self-indulgent, those who must assume his responsibilities may feel resentment toward him.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people. Accepting of others; tolerant of their faults and mistakes. May hesitate to approach people but responds well when they share their needs. Compassionate; identifies easily with their feelings. Welcomes expressions of love from others. Careful not to offend people; his fear of disapproval may make him susceptible to peer pressure. Non-assertive and non-confrontive; uses his excellent verbal skills, especially sarcastic humor, as a defense. Protects his low energy reserve by avoiding over-involvement in the lives and activities of others.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Good intellectual capabilities; better understanding of people than of ideas and concepts. Decision-making may be impulsive at times, based on emotion and people's needs instead of on possible consequences; usually practical and objective. May procrastinate under pressure. Rarely changes his mind once he has formed an opinion. Tends to live in the present; may have difficulty learning from past mistakes.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Emotionally stable; can express emotions easily but avoids extremes. May use his sense of humor as a defense. Optimistic and cheerful; rarely depressed. Usually avoids confrontation and conflict; may avoid or appease hostile people; tries to maintain peace in every situation. May express anger, but quickly forgives and forgets; usually does not internalize anger or carry grudges. May become anxious if pressured or faced with disapproval by others.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK ORIENTATION",
+      "paragraph": "Relationship-oriented; excellent ability to motivate people. Excels in communication and interpersonal relationships; creates a caring and supportive work environment. Practical and organized approach to most tasks. Able to inspire people and promote projects; can be very persuasive. Highly service-oriented; readily assists others when asked. Can assume and complete many responsibilities. Conservative in his approach; unlikely to take risks. Good leadership abilities; strong motivator as part of a team. Influential in groups; valued by others for his ability to help people work together. Management style tends to be democratic, not autocratic; may be susceptible to manipulation by more aggressive people. Needs recognition and approval for his accomplishments. May be undisciplined in completing projects; may view people's problems or his own needs as higher priorities than task completion.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Motivated by his need for acceptance and approval, the reward of having people love him for himself. Also motivated by his fear of losing approval. Strong desire to avoid conflict or change; can modify behavior to achieve peace. May be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval. If rejected, he usually recovers quickly and tries harder to gain approval. Good ability to make people feel accepted; rarely rejecting of them.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Stubborn; resistant to change.",
+        "2. Low energy reserve; avoids involvement.",
+        "3. Procrastination; can be undisciplined.",
+        "4. Indecisive; avoids situations that require action.",
+        "5. Sarcastic humor as a defense.",
+        "6. Low self-esteem."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Outgoing; people-oriented; warm and friendly.",
+        "2. Stable; cheerful; rarely agitated by people or situations.",
+        "3. Loving; emotionally expressive.",
+        "4. Compassionate; diplomatic; good communication skills.",
+        "5. Humorous; ability to see the lighter side of life.",
+        "6. Dependable; practical; faithful to relationships."
+      ]
+    }
+  ]
+}

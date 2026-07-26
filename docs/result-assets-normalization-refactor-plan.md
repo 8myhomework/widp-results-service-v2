@@ -361,6 +361,14 @@ Acceptance criteria:
 
 Replace the Class A parser, Class C parser, one-off fix scripts, and runtime repair functions with one build-time normalizer.
 
+Current catalog status: the build-time parser, structural repairs, strict block
+validation, and narrative-parity checks produce the immutable structured catalog
+at `generated/content/2.0.0`. It contains 1,276 records and 11,175 blocks with
+catalog checksum
+`16f2e3aa85c25b402843c77e99197db5c2a3dac812cb6c162f3c7177c6f67248`.
+Runtime lookup still uses the legacy datasets and will be cut over only after
+the new factory and response-contract work is characterized and tested.
+
 Post-normalization TODO: implement a single content-negotiation contract that
 returns either structured JSON or safely rendered HTML according to a required
 `responseFormat: "json" | "html"` request-body attribute.

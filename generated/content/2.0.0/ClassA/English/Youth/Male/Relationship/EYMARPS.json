@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMARPS",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Relationship/EYMARPS.txt",
+    "checksum": "dc3283ebf863527eb4b44cc79cf7fda8b93ad0cfdc7df4f2ab043372ca4a767e"
+  },
+  "blocks": [
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "This youth is capable of expressing moderate amounts of love and affection in close relationships and has a high need to receive love and approval from those close to him. Tends to be cautious about becoming closely involved with people; needs assurance that the other can be trusted. Learns to interact well with all types of people but avoids involvement until he feels safe. In established, close relationships, expresses love freely; uses frequent touches, hugs and other physical demonstrations of affection towards significant others. Needs constant reassurance of affection, verbally and physically, from loved ones. Low energy reserve; responds best to a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Develops good social skills; genuinely likes people. Strong need to be included and accepted; drawn to people who express affection toward him. Easily makes friends, but prefers that others reach out to him first. Sensitive to perceived rejection; avoids hostile or aggressive people. Looks for commitment and loyalty in friends and family. Needs frequent reassurances that he is loved by those close to him.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Optimistic; tends to focus on his successes and ignore his failures. Projects self-confidence but may struggle with insecurities and low self-esteem. Experiences some fear of rejection and loss of people's approval. Uses his social nature and kindness to gain acceptance from others. Responsive to environmental cues; alert to signs of rejection by others. Often tries to avoid being placed in competitive situations; avoids conflict and aggression. Tendency to be self-protective because of low energy level.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Develops good communication skills; compassionate and empathetic towards others. Tends to make his friends feel loved and needed. Loving and loyal to those close to him. Uses praise to reinforce others; can be uninhibited in expressing love or affection. Apt to inspire and motivate people; finds humor in most situations. Excellent listener; likely to respond supportively while maintaining an attitude of non-involvement. A natural negotiator; will develop an ability to resolve conflict by bringing objectivity and peace into troubled situations. Strong need to please and assist people; willing to listen, do favors, encourage anyone who needs him. Others may suspect his motives or take advantage of his generosity. At times may seem demanding in close relationships; needs frequent attention and assurances of love.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people; focuses on their strengths, not their weaknesses. Compassionate; learns quickly and easily to identify with the feelings of others and respond to their needs. May hesitate to approach people but responds well when they share their needs. Loving and loyal in close relationships; welcomes expressions of love from others. Careful not to offend people; his fear of disapproval may make him susceptible to peer pressure. Non-assertive and non-confrontive; uses his social nature and sarcastic humor as a defense. Places greater emphasis on relationships than on material possessions. Depends on his close relationships to provide unlimited love and approval; may express disappointment or jealousy if he has to share their attention with others. Protects his low energy reserve by avoiding over-involvement in the lives and activities of others.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Good intellectual potential; finds it easier to understand people than ideas and concepts. Decision-making may be impulsive at times, based on emotion rather than on possible consequences; usually practical and objective. Rarely changes his mind once he has formed an opinion. May procrastinate under pressure. Tends to live in the present; may have difficulty learning from past mistakes.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Tends toward emotional stability; can express emotions easily but avoids extremes. May use his sense of humor as a defense. Optimistic and cheerful; rarely depressed. Usually avoids confrontation and conflict; may avoid or appease hostile people; tries to maintain peace in every situation. May express anger, but quickly forgives and forgets; usually does not internalize anger or carry grudges. May become anxious without frequent expressions of love and approval from close relatives and friends, or if faced with disapproval from others.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Motivated by his need for acceptance and approval, the reward of having people love him for himself. Also motivated by his fear of losing approval. This youth needs recognition and approval for his accomplishments. Strong desire to avoid conflict or change; can modify behavior to achieve peace. May be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval. If rejected, he usually recovers quickly and tries harder to gain approval. Strong tendency to make people feel accepted; rarely rejecting of them.",
+      "attributes": []
+    }
+  ]
+}

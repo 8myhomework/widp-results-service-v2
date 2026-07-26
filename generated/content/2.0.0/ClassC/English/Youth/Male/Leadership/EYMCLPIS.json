@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMCLPIS",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Youth/Male/Leadership/EYMCLPIS.txt",
+    "checksum": "d7e0e76a120515861480fe085eea5aaeb5448fa91b28200ef709406fc68932f3"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calm Friendly Objective Diplomatic Practical Humorous Dependable",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "People-oriented Gentle Diligent Loving Compassionate Supportive Loyal",
+      "attributes": []
+    },
+    {
+      "headline": "LEADERSHIP NEEDS AND DESIRES",
+      "paragraph": "This youth can learn to make the decisions and assume the responsibilities which are necessary for successful daily functioning; avoids excessive or long-term commitments. Desires only a moderate amount of influence over people's lives and decisions. Appreciates a moderate to high degree of influence over his life by others; appears independent, but at times may become very dependent. Prefers to share tasks instead of carrying responsibility alone. May experience some conflict between his need for independence and his need to depend on others. Rarely expresses his dependency needs directly; most comfortable when people recognize his needs and respond by providing direction. Low energy reserve; chooses to expend available energy on relationships, not tasks. Avoids over-involvement in most areas of life.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Friendly and sociable; acquires an excellent ability to interact well with all types of people. Strong need to be accepted and included by others; high need for social interaction, but may not appear extroverted. Rarely initiates friendships or socialization, but readily responds when approached by others. Becomes outgoing when people include him. Drawn to people who express affection and approval toward him; needs to be assured of acceptance before responding. Usually depends on others to develop and maintain relationships with him. Faithful and committed to friends and family. Avoids hostile or rejecting people. Needs frequent reassurance that he is loved and accepted, even in long-standing friendships. Strong need for security in his life and relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Projects confidence and consistency but may struggle with low self-esteem and insecurities. Tends to lack confidence in his potential abilities; avoids failure and criticism by sharing responsibilities with others. Experiences some fear of rejection and loss of people's approval; his reluctance to initiate relationships may be a defense against possible hurt. Responsive to environmental cues; alert to signs of rejection by others; may react with silence or withdrawal. May be inclined to accept blame for problems in relationships, even when he is not responsible. Uses his social nature and willingness to assist as means of gaining acceptance. May have difficulty expressing his needs to people. Self-protective because of low energy reserve; paces his activities to avoid fatigue.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Tends to be calm and steady. Friendly, but may appear uninterested in socialization until others reach out to him. Ability to find humor in most situations. Gentle and kind; can be loving and self-sacrificing with people who have earned his trust. May have difficulty refusing requests for assistance. Non-assertive and non-confrontational; may use sarcastic humor as a defense. May be susceptible to being used or manipulated by more aggressive people.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Compassionate and understanding of others; empathetic listener. Can be a loyal and compassionate friend to many people. Strong need to assist people and make them happy. Sensitive to their problems; willing to serve and support others. This youth needs recognition and appreciation for his actions. May be suspicious of people until they have earned his trust. Avoids placing himself in competitive situations; avoids conflict and aggression. Sensitive and tactful in his interactions; usually tries to maintain peace at any cost. Welcomes expressions of love and affection from others. May depend on those close to him for advice and assistance in decision-making.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential; relates better to people than to ideas and concepts. May prefer to share decision-making responsibilities with others. Inclined to be objective, practical, and self-disciplined. Tendency to become stubborn under pressure.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Usually appears calm and controlled. Can be emotionally expressive in close relationships, once trust has been established. May be reluctant to express negative emotions. Difficulty with confrontation; may internalize anger and become vengeful toward those who hurt or control him. Also, may become angry if he feels unappreciated. Tends to mask anger as \"hurt feelings.\" Unresolved anger may be manifested as moodiness, depression or withdrawal. May use sarcastic humor, rather than emotional expression, as a defense. Can become anxious if required to carry responsibilities alone; may become anxious or fearful when faced with change or loss of approval.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Relationship-oriented rather than task-oriented but can perform tasks well to gain recognition and establish relationships. Likely to be a diligent and dependable worker; careful and accurate in his work; steady work pace. Can handle tedious or routine assignments efficiently. Prone to work tirelessly to meet deadlines and achieve goals. Likes to take an efficient and organized approach to his work. Supportive of others; readily volunteers his assistance. Prefers a structured work environment that provides frequent opportunities to interact with people. Usually most comfortable in non-leadership positions; works well as part of a team. Prefers to share tasks with others. Adapts well to those in authority; relies on supervisors for direction and encouragement. Needs recognition for his work. Will have a strong need for security in his career. May procrastinate when faced with decision-making.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Motivated by the promise of reward; needs approval and recognition. Also may be motivated by emotional punishment such as guilt and rejection. At times may be willing to modify his behavior to gain approval, but also can become stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Experiences some fear of rejection; needs to please people and avoid their disapproval. Needs frequent assurances that he is accepted by friends and family. Accepting of people; rarely rejects others.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Low self-esteem; insecurities; fear of rejection.",
+        "2. Non-assertive; indirect behavior; procrastination.",
+        "3. Lack of motivation; low energy reserve.",
+        "4. Self-protective; avoids involvement in life.",
+        "5. Stubborn; resistant to change.",
+        "6. Anger; sarcastic humor as a defense."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Relationship-oriented; sociable; responsive to people.",
+        "2. Loving; kind and gentle; supportive.",
+        "3. Diligent; dependable and consistent worker.",
+        "4. Compassionate; loyal and faithful in relationships.",
+        "5. Objective; diplomatic; natural peacemaker.",
+        "6. Practical; organized; efficient."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "PAFCLCP",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Portuguese/Adult/Female/Leadership/PAFCLCP.txt",
+    "checksum": "d69c588cbead42e6533e098851d79acd4a36f7853e4192479636f0019c4eb8f9"
+  },
+  "blocks": [
+    {
+      "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Independente Visionário Produtivo Decisivo Inspirador Resoluto Obstinado",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calmo Amistoso Objetivo Diplomático Prático Bem-humorado Confiável",
+      "attributes": []
+    },
+    {
+      "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
+      "paragraph": "Independente. Forte necessidade de assumir a liderança na maioria das situações; habilidade de tomar decisões intuitivas. Deseja exercer significativo controle sobre as pessoas e sobre as situações em sua vida; relutante em aceitar muita orientação dos outros. Boas habilidades de liderança. Forte necessidade de reconhecimento por suas realizações; pode assumir responsabilidades excessivas a fim de satisfazer esta necessidade. Prefere ordem e estabilidade em sua vida e em seus relacionamentos.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITÉRIOS PARA RELACIONAMENTOS",
+      "paragraph": "Sociável e atraente; habilidades sociais bem desenvolvidas. Pode interagir bem com todos os tipos de pessoas. Pode parecer que deseja mais contato social do que realmente quer; necessita apenas uma quantidade moderada de interação com outros. Pode escolher amizades e atividades que o auxiliem a atingir suas metas, e não por razões puramente sociais. Orientado para realizações ao invés de pessoas. Confia em seu próprio conhecimento e em suas habilidades. Resoluto; atraído por pessoas que podem ajudá-lo a atingir seus objetivos de vida e que reconhecem suas realizações. Normalmente prefere pessoas que compartilham seu ponto de vista lógico e não emocional. Evita interações sociais intensas; as pessoas tendem a drenar sua baixa reserva de energia. Mantém uma atitude de não envolvimento em muitos aspectos da vida; pode preferir ser um expectador ao invés de um participante ativo nos relacionamentos. Fiel e dedicado aos amigos e companheiros de trabalho.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE SI MESMO",
+      "paragraph": "Projeta otimismo e confiança em suas habilidades. Boa auto-estima e boa auto-imagem; raramente introspectivo. Livre de necessidades e de medo de rejeição compulsivos. Seguro de que suas próprias opiniões e percepções são corretas. Mantém atitude de competência; normalmente quer uma resposta ou solução para os problemas. Organiza cada área de sua vida com vistas a alcançar objetivos; toma ações deliberadas para alcançá-los. Normalmente evita atividades não produtivas. Pode adaptar seu comportamento às circunstâncias para atingir suas metas. Pode ser auto-protetor devido a sua baixa reserva de energia; evita ultrapassar seus limites; prefere um estilo de vida calmo.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO POR OUTROS",
+      "paragraph": "Boas habilidades sociais; projeta imagem de confiança e estabilidade. Amistoso e sociável; encontra humor na maioria das situações. Habilidade de manter o auto-controle mesmo em situações de pressão. Habilitado a auxiliar os outros a resolver conflitos, apesar de evitar envolver-se pessoalmente em seus problemas. Pode ser franco e direto; às vezes pode carecer de tato ao lidar com os outros. Pode usar suas excelentes habilidades verbais, especialmente o humor sarcástico, como defesa. Individualista; normalmente não necessita agradar as pessoas ou satisfazer às expectativas que elas têm com relação a ele.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE OUTROS",
+      "paragraph": "Usa uma abordagem prática e objetiva em relação à vida e às pessoas. Normalmente avalia as pessoas logicamente ao invés de emocionalmente. Pode ter uma compreeensão limitada das necessidades e emoções das pessoas, apesar de ser capaz de responder com empatia se necessário. Oferece soluções lógicas aos problemas das pessoas. Pode desconfiar dos motivos das pessoas; pode expressar crítica através do humor. Mantém expectativas elevadas com relação aos amigos e companheiros de trabalho; baixa tolerância à incompetência. Necessita de reconhecimento e apreciação por seus esforços. Evita envolvimento excessivo nas vidas e nas atividades dos outros; mantém alguma distância mesmo em relacionamentos íntimos.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO INTELECTUAL",
+      "paragraph": "Capacidades intelectuais elevadas. Mente analítica; processos de raciocínio lógicos e ordenados. Facilmente concebe projetos; tem a habilidade de alcançar seus objetivos. Objetivo; prático; altamente auto-disciplinado. Habilidade de tomar decisões intuitivas com rapidez; raramente muda de idéia uma vez que tenha formado uma opinião. Obstinado na implementação de decisões. Pode identificar prontamente problemas e injustiças e inspirar os outros a trabalhar para encontrar soluções.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO EMOCIONAL",
+      "paragraph": "Otimista; raramente desencorajado. Auto-disciplinado quanto à expressão emocional. Evita extremos emocionais; usa seu senso de humor como defesa. Boa capacidade de permanecer calmo em situações caóticas. Pode ser irritadiço; pode expressar sua raiva através do humor sarcástico. Pode internalizar ressentimentos e carregar mágoas. Normalmente evita a confrontação; tenta manter a paz quando possível.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO PARA O TRABALHO",
+      "paragraph": "Independente. Orientado para tarefas ao invés de relacionamentos. Disciplinado; abordagem bem organizada às tarefas. Acurado e preciso em seu trabalho; perfeccionista quanto aos detalhes. Resoluto e persistente em concluir projetos; não é desencorajado por obstáculos. Ritmo de trabalho estável e produtivo. Boas habilidades de liderança; motiva os outros por meio de seu próprio exemplo de excelência. Pode delegar ou compartilhar responsabilidades, mas freqüentemente prefere trabalhar só. Pode tender a assumir mais responsabilidades do que pode verdadeiramente cumprir. Resiste a administradores autoritários. Valoriza a ordem em seu ambiente de trabalho.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVAÇÃO",
+      "paragraph": "Auto-motivado por suas necessidades de realizações e reconhecimento; normalmente atinge a maioria de seus objetivos. Raramente motivado por recompensa ou punição. Resiste à mudança ou ao controle tornando-se teimoso e inflexível. Pode procrastinar sob pressão.",
+      "attributes": []
+    },
+    {
+      "headline": "PERFIL DE REJEIÇÃO/ACEITAÇÃO",
+      "paragraph": "Normalmente auto-confiante e auto-suficiente. Mostra pouca preocupação quanto à rejeição ou aceitação por outros; não leva a rejeição para o lado pessoal.",
+      "attributes": []
+    },
+    {
+      "headline": "Sumário de fraquezas POTENCIAIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Não emotivo; orientado para tarefas ao invés de pessoas.",
+        "2. Teimoso; resistente a mudanças.",
+        "3. Auto-protetor; egocêntrico; evita o envolvimento.",
+        "4. Raiva; hostilidade; humor sarcástico.",
+        "5. Procrastinação.",
+        "6. Baixa reserva de energia."
+      ]
+    },
+    {
+      "headline": "Sumário de valores PROVÁVEIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Calmo e estável; alegre; raramente agitado por pessoas ou situações.",
+        "2. Sociável; amistoso; fiel a pessoas e responsabilidades.",
+        "3. Independente; boas habilidades de liderança.",
+        "4. Obstinado; resoluto; não vacila sob pressão.",
+        "5. Lógico; objetivo; prático; voltado para objetivos.",
+        "6. Bem-humorado; habilidade de enxergar o lado mais leve da vida."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPPAMCIL",
+  "kind": "area-introduction",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Portuguese/Adult/Male/Supporting/Leadership Introduction.txt",
+    "checksum": "66ad3629c7f05bd33722aaf5eb793cb265173d5c3cc8519dc229d620546ce3e2"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "O Perfil de Liderança identifica a habilidade do indivíduo para prover liderança, tomar decisões e assumir responsabilidades. Este perfil delineia as necessidades e desejos do indivíduo com respeito a independência, realização e reconhecimento. Como as necessidades e os desejos de liderança são expressos através da socialização com pessoas, o Perfil de Liderança não deve ser avaliado isoladamente. Ele deve ser interpretado juntamente com o Perfil Social ou com o Perfil de Relacionamento.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Avaliados em conjunto, o Perfil de Liderança e o Perfil Social ajudam a determinar as necessidades profissionais do indivíduo. Comparando-se os resultados com a situação profissional atual do indivíduo, você pode atuar sobre áreas de conflito e auxiliar o indivíduo a maximizar suas habilidades profissionais.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Avaliados em conjunto, o Perfil de Liderança e o Perfil de Relacionamento ajudam a determinar as necessidade de dependência/independência do indivíduo em relacionamentos íntimos. Comparando-se os resultados com a situação atual da vida do indivíduo, você pode identificar áreas de conflito e auxiliar o indivíduo a aprimorar seus relacionamentos.",
+      "attributes": []
+    }
+  ]
+}

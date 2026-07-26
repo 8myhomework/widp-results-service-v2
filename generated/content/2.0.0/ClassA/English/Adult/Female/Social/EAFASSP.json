@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAFASSP",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Adult/Female/Social/EAFASSP.txt",
+    "checksum": "309164ec894ee30c80b7b0c38d6dc80d0a4ca0d616965d7e75b642b5e191200d"
+  },
+  "blocks": [
+    {
+      "headline": "SOCIAL NEEDS AND DESIRES",
+      "paragraph": "Outgoing and personable; well-developed social skills. Strong ability to interact well with all types of people. Expresses a moderate to high need for interaction with people. May appear to desire more interaction with people than she really needs; satisfied with moderate social interaction. Realistic in her needs and desires for social interaction; conservative in her attachments and expectations of people. Needs attention and recognition; good ability to inspire and encourage others. Expresses affection easily; uses frequent touches, hugs and other physical demonstrations of love toward people. Expresses more affection than she needs to receive. Low energy reserve; chooses to expend available energy on people, not tasks.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Excellent interpersonal skills. Enthusiastic about life; accepting of all types of people. Appears very approachable but does not need unlimited numbers of friends. Avoids extensive social interaction; may use her dry sense of humor to maintain distance. Attracted to people who express the love and approval she needs. Faithful and committed to friends and coworkers.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Projects an optimistic and confident self-image; seems satisfied with self and accomplishments. Tends to focus on her successes and ignore her failures. Some inner insecurities and fear of rejection. Tries to project the right image to people, to gain approval; may cover insecurities by pleasing people. Maintains a practical approach to life and people. May be self-protective of her low energy reserves; tends to avoid over-involvement with people or problems.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Friendly and open; readily reaches out to assist and meet people's needs. Attracts many people by her empathy and warmth. Innate ability to make people feel loved and valued. Understanding of people's problems; willing to listen. Often the center of attention in groups. Appears more willing to be involved than she really is; may talk rather than act. Freely gives advice to others; may appear domineering at times.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Strong need to keep people happy and satisfied. Genuinely likes people; focuses on their positive qualities and ignores their weaknesses. Compassionate; identifies easily with people's feelings. Give frequent positive reinforcement. Accepting of people; indirect and tactful in correcting them. Needs recognition and appreciation for her efforts. May be too trusting at times; potential to be manipulated by more aggressive people. Uses humor as a defense against hostile or controlling people, or to avoid pressure by others.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Good intellectual abilities; better understanding of people than of ideas and concepts. Good decision-making abilities; rarely changes her mind once she has formed an opinion. Objective and practical. May procrastinate under pressure; can be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Calm and stable; cheerful; rarely moody or depressed. Experiences deep emotions, but avoids extremes of expression. May use her sense of humor as a defense. Rarely becomes angry or expresses \"hurt feelings.\" Usually does not internalize anger or carry grudges. Avoids confrontation; values a peaceful environment; tries to resolve conflicts quickly. May become anxious or fearful when faced with change, or when people place excessive demands on her; reacts by becoming stubborn.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK ORIENTATION",
+      "paragraph": "Strongly people-oriented, but also can accomplish tasks efficiently. Excellent ability to inspire people and promote projects. Can use her strong interpersonal communication skills to create a caring and supportive work environment. Diligent and dependable worker. Willing to accommodate coworkers; readily assists when asked. Ability to assume and fulfill many responsibilities; however, she may prioritize people's needs over task completion. Can be a capable and democratic leader, but often does not seek leadership roles; may prefer to work independently or as part of a team. Conservative in her approach; unlikely to take risks. May procrastinate when faced with decision-making. Tends to function best in a stable, controlled work environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated; seldom motivated by reward or punishment. Will not take action until she is convinced intellectually. Strong desire to avoid conflict or change; can be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Under certain circumstances may express some fear of rejection; usually does not fear rejection. Prefers to receive approval from people; remains stable even when rejected. Accepts people without attempting to change them. Strong need to make people feel accepted; usually does not reject others.",
+      "attributes": []
+    }
+  ]
+}

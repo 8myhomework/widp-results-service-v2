@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAMCLISP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Adult/Male/Leadership/EAMCLISP.txt",
+    "checksum": "1a8d5882655a5892b5d76cd250ff7a68746229358fcdf1af96db71f3808501c8"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS ADULT LEADERSHIP PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "People-oriented Gentle Diligent Loving Compassionate Supportive Loyal",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calm Friendly Objective Diplomatic Practical Humorous Dependable",
+      "attributes": []
+    },
+    {
+      "headline": "LEADERSHIP NEEDS AND DESIRES",
+      "paragraph": "Desires minimal control over the lives and activities of others; seeks and accepts moderate amount of input and direction for his own life. Needs support and reassurance before making decisions and accepting responsibilities. Needs acceptance and approval from others; avoids criticism and failure by seeking advice and assurance before acting. May appear dependent at times but responds with stubborn independence if pushed beyond his abilities. Prefers to share tasks rather than carry responsibility alone. Strong need for security in his life and relationships. Low energy reserve; avoids over-involvement in most areas of life.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Genuinely likes people. Good social skills but may appear shy and introverted; responds when others reach out to establish and maintain friendships with him. Moderate need for socialization; needs to be accepted and included. Tends to be cautious and restrained toward people; waits for others to assure him of acceptance before he commits to relationships or activities. Very responsive once he feels secure; can interact well with most people. Faithful and loving in established relationships. Ability to be content with whatever situation he encounters; usually accepts the status quo in life. Prefers a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "May have some difficulty with low self-esteem and insecurities. May hesitate to initiate relationships because he fears rejection and hurt. Tends to lack confidence in his ability to make decisions and assume responsibilities; seeks reassurance before acting. May be reluctant to express his needs to others; sometimes expects people to know instinctively what he wants. Maintains a practical approach to life and people. Tends to be self-protective because of low energy reserve; may lack the motivation to reach his full potential in life.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Often seems quiet and passive in social situations; may give the impression that he is uninterested in socialization. Friendly and responsive when assured of acceptance. Ability to find humor in most situations. Can relate well to people, including those who hostile or difficult. Diplomatic and tactful in his interactions; a natural negotiator. Skilled in helping people resolve their conflicts, although he avoids getting involved himself. Calm and stable, even under pressure. Avoids arguments; rarely disagrees with people's opinions. Non-confrontive; may express disagreement through dry humor or sarcasm. His need for reassurance may give the impression that he can be controlled or manipulated; reacts with stubborn resistance if pressured or controlled. Can become critical of people who place excessive demands on him.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Genuinely likes people. Compassionate and understanding; empathetic listener. Usually accepting of people; tolerant of their faults and mistakes. Willing to serve and assist others; needs recognition and appreciation for his efforts. Loving and kind to friends and coworkers. Tends to avoid competitive situations; avoids conflict and aggression. Willing to let others take charge, even when he could handle the responsibility himself. May have difficulty contradicting the opinions of others. Prefers a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual capabilities. Carefully gathers facts and considers options before making decisions; rarely changes his mind once he has formed an opinion. Objective and practical; self-disciplined. Resists pressure from others by becoming strong-willed and stubborn. Good ability to identify problems and inequities; can inspire others to develop solutions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Emotionally stable; usually cheerful and calm. Responds well to acceptance; can be emotionally expressive in established relationships. Avoids confrontation; values a peaceful environment; tries to resolve conflicts quickly. May use his sense of humor, rather than emotional expression, as a defense. Can become moody at times. May internalize anger; can become critical of others. Tendency to become anxious when faced with change, or when excessive demands are placed on him.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK ORIENTATION",
+      "paragraph": "Task-oriented rather than people-oriented but relates well to people when necessary. Well-organized approach to tasks. Accurate and precise in his work; perfectionistic about details. Can handle routine or tedious assignments efficiently. Disciplined and efficient; consistent work performance. Willing to accommodate coworkers; readily assists when asked. Usually adapts well to those in authority. Works well independently or as part of a team. Usually does not seek leadership roles but can be a capable leader in a supportive work environment. May seek reassurance from others before assuming responsibilities. Conservative in his approach; unlikely to take risks. May procrastinate when faced with decision-making; can be stubborn and resistant to change. Functions best in a stable, predictable work environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Usually self-motivated; needs to be convinced intellectually before taking action. Strong desire to avoid conflict or change. At times may respond to reward or punishment; can modify his behavior to maintain peace.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some fear of rejection; may defend against this fear by his passive stance and sarcastic humor. Accepting of people without attempting to change them. Rarely rejects others, but they may interpret his lack of involvement as rejection.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Low self-esteem; insecurities; fear of rejection.",
+        "2. Non-assertive; indirect behavior; procrastination.",
+        "3. Lack of motivation; low energy reserve.",
+        "4. Self-protective; avoids involvement in life.",
+        "5. Stubborn; resistant to change.",
+        "6. Anger; sarcastic humor as a defense."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Relationship-oriented; sociable; responsive to people.",
+        "2. Loving; kind and gentle; supportive.",
+        "3. Diligent; dependable and consistent worker.",
+        "4. Compassionate; loyal and faithful in relationships.",
+        "5. Objective; diplomatic; natural peacemaker.",
+        "6. Practical; organized; efficient."
+      ]
+    }
+  ]
+}

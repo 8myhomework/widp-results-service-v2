@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "PAMCLM",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Portuguese/Adult/Male/Leadership/PAMCLM.txt",
+    "checksum": "4dfdb84c16aca40e83925986bc14e5eea1649ad2c49686542bed526b7a399e88"
+  },
+  "blocks": [
+    {
+      "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL DE LIDERANÇA DE ADULTO",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Criativo Analítico Talentoso Auto-sacrificante Compassivo Perfeccionista Disciplinado",
+      "attributes": []
+    },
+    {
+      "headline": "NECESSIDADES E DESEJOS DE LIDERANÇA",
+      "paragraph": "Muito independente. Deseja exercer influência e controle mínimos sobre a vida e sobre o comportamento das pessoas; resiste à tentativa de outros para controlar sua vida. Prefere evitar assumir responsabilidades e tomar decisões; pode ser fortemente influenciado pelo medo de falhar. Forte necessidade de parecer competente e de evitar críticas. Boas habilidades de liderança; atua bem em áreas de responsabilidade com as quais está familiarizado. Evita assumir novas responsabilidades até que se sinta confortável com elas.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITÉRIOS PARA RELACIONAMENTOS",
+      "paragraph": "Grande necessidade de privacidade; raramente inicia amizades. O medo de rejeição o impede de envolver-se com as pessoas. Permite-se a ficar vulnerável somente com pessoas cuidadosamente selecionadas; Leal e dedicado às poucas pessoas que escolhe como seus amigos. Atraído por pessoas com semelhantes necessidades de uma elevada independência. Confiável; rápido em fazer sacrifícios por seus amigos; desejoso de tornar-se envolvido em causas humanitárias que beneficiem a humanidade. Tende a avaliar as pessoas intelectualmente ao invés de emocionalmente; valoriza aquelas que compartilham sua abordagem lógica e racional da vida. Evita conflitos em relacionamentos interpessoais. Tende a resistir à liderança de pessoas dominadoras; evita pessoas agressivas.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE SI MESMO",
+      "paragraph": "Apesar de bem dotado intelectualmente e talentoso em muitas áreas, é reprimido em seu viver devido a sua baixa auto-estima e pelo medo de rejeição. Tende a ser introspectivo e auto-crítico. Pode analisar interminavelmente seu comportamento e as falhas que percebe em si mesmo. Freqüentemente seus pensamentos são focalizados para dentro de si, ao invés de para fora, em pessoas ou eventos. Pode sentir-se inferior em comparação a outras pessoas. Perfeccionista; pode estabelecer padrões impossíveis para si mesmo e ficar deprimido quando não consegue atingi-los. Pode duvidar de sua capacidade para sobressair-se em novas áreas de responsabilidade; necessita que lhe seja permitido assumir novas responsabilidades em seu próprio ritmo.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO POR OUTROS",
+      "paragraph": "Projeta imagem de competência e confiança; adepto a ocultar suas inseguranças; teme a crítica e cometer erros. Pode ser amistoso e extrovertido com pessoas que conquistaram sua confiança. Apesar de compassivo e sensível às necessidades das pessoas, sua atitude lógica pode dar a impressão de que é frio ou indiferente. Pode ser percebido como inamistoso; uma pessoa solitária. Meticuloso e preciso em suas comunicações; tem dificuldade com conversas casuais ou sobre o cotidiano. Relutante em compartilhar seu conhecimento com outros, especialmente em grupos grandes.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE OUTROS",
+      "paragraph": "Devido ao seu medo de rejeição, pode suspeitar dos motivos das pessoas; pode projetar sua própria auto-percepção negativa sobre outros. Normalmente avalia sua palavras e comportamento para determinar se está sendo rejeitado; pode silenciar-se ou retrair-se se perceber rejeição. Valoriza pessoas com boas habilidades intelectuais, especialmente aquelas que compartilham sua abordagem altamente analítica para a tomada de decisões. Relaciona-se melhor com figuras de autoridade que lhe são intelectualmente iguais ou superiores. Não assertivo mesmo quando sua opinião está correta; evita conflito e agressão interpessoais. Pode aplicar seus próprios padrões elevados a outros; pode tornar-se crítico para com aqueles que falham em atingi-los.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO INTELECTUAL",
+      "paragraph": "Bem dotado intelectualmente; um pensador criativo; pode pontuar na faixa de gênio em testes de inteligência. Capacidade ilimitada para adquirir novos conhecimentos e habilidades. Lógico e analítico em sua abordagem à vida; freqüentemente formula questões para obter todos os fatos. Coleta dados antes de tomar decisões ou de iniciar novas tarefas. Muito observador das pessoas e de seu ambiente. Pensa, avalia e questiona constantemente. Mentalmente enxerga quadros vívidos e detalhados; pode ser muito criativo. Se aprender a controlar seus pensamentos, pode ser altamente produtivo e manter uma atitude positiva. Se seus pensamentos não forem controlados, pode experimentar oscilações emocionais. Pode reviver eventos negativos com freqüência.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO EMOCIONAL",
+      "paragraph": "Compassivo e empático para com os outros, mas relutante em compartilhar suas próprias emoções. Reservado emocionalmente; pode enxergar a expressão emocional como perda de controle. Pode tender a ser temperamental e pessimista; pode lutar com a depressão. Freqüentemente sente raiva de si mesmo ou de outros, mas a internaliza ao invés de expressá-la. Pode permitir que a raiva cresça com o tempo e então exploda devido a uma situação de pequena relevância. Tende a guardar rancor e a planejar mentalmente vingança contra o ofensor. Pode tender a padecer de males físicos associados à tensão emocional. Pode ficar ansioso se for obrigado a socializar-se com freqüência ou por muito tempo; também pode sentir ansiedade se for privado de um período diário de isolamento. Pode sentir ansiedade se criticado; forte necessidade de não cometer erros. Experimenta tensão se outra pessoa ficar sob sua responsabilidade exclusiva, ou se as pessoas o pressionam ou tentam controlá-lo.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO PARA O TRABALHO",
+      "paragraph": "Orientado para tarefas ao invés de pessoas. Analítico; aborda as tarefas de maneira lógica e organizada. Pode visualizar projetos do início ao fim; trabalha incansavelmente para alcançar metas e cumprir prazos. Desenvolve uma excepcional habilidade de manter o controle de qualidade no ambiente de trabalho; considera a qualidade como mais importante do que a quantidade. Perfeccionista; verifica o trabalho até o mínimo detalhe para assegurar que não contém erro; raramente satisfeito com os resultados. Auto-disciplinado; trabalha bem independentemente; resiste à liderança autoritária. Reúne fatos antes de tomar decisões, para evitar cometer erros; às vezes pode parecer indeciso. Excelente capacidade de liderança em áreas de responsabilidade com as quais está familiarizado. Necessita reunir e avaliar dados antes de avançar em áreas de responsabilidade desconhecidas. Prefere não correr riscos; procastinará ou rebelar-se-á se for empurrado para áreas com as quais não está familiarizado, antes de sentir-se apto. Pode perceber certas figuras de autoridade como exigentes; rebelar-se-á para evitar ser controlado. Desempenha bem dentro de uma rotina diária estruturada.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVAÇÃO",
+      "paragraph": "Independente e auto-motivado; necessita desempenhar bem para satisfazer aos seus elevados padrões pessoais. Obstinado; pode ser teimoso. Normalmente não é motivado pela promessa de recompensa ou pela ameaça de punição. Pode ter um forte medo do fracasso econômico; isto pode ser um fator auto-motivante primordial no ambiente de trabalho.",
+      "attributes": []
+    },
+    {
+      "headline": "PERFIL DE REJEIÇÃO/ACEITAÇÃO",
+      "paragraph": "Medo intenso de rejeição; evita pessoas e situações que o fazem sentir-se rejeitado. Preocupa-se em não parecer incompetente. Obtém auto-estima por meio da precisão e da aplicação prática de seu trabalho; pode tornar-se defensivo se for criticado ou corrigido.",
+      "attributes": []
+    },
+    {
+      "headline": "Sumário de fraquezas POTENCIAIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Temperamental; tendência a ser depressivo; pessimista.",
+        "2. Indeciso; teme cometer erros.",
+        "3. Introspectivo; centrado em si mesmo e auto-crítico.",
+        "4. Crítico; elevada expectativa para com as pessoas; impossível de agradar.",
+        "5. Sensibilidade à mágoa e à rejeição.",
+        "6. Introvertido; tende a ser solitário; desconfiado das pessoas."
+      ]
+    },
+    {
+      "headline": "Sumário de valores PROVÁVEIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Intelectualmente bem dotado; habilidades criativas.",
+        "2. Analítico; voltado para os detalhes; perfeccionista.",
+        "3. Auto-sacrificante; diligente; trabalha incansavelmente para atingir metas e cumprir prazos.",
+        "4. Disciplinado e organizado; preciso nas comunicações.",
+        "5. Fiel nos relacionamentos; dedicado e confiável.",
+        "6. Sensível e compassivo com as pessoas."
+      ]
+    }
+  ]
+}

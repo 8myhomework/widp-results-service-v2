@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAMALP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Adult/Male/Leadership/EAMALP.txt",
+    "checksum": "bdefc5474b4d8c2f5504b64fba643fc3a5e58876fe2ef709849e376893853858"
+  },
+  "blocks": [
+    {
+      "headline": "LEADERSHIP NEEDS AND DESIRES",
+      "paragraph": "Relatively independent. Desires only a moderate amount of influence and control over other people; allows others to have moderate influence over his life. Good decision-making skills and ability to assume responsibilities, but usually prefers to share tasks instead of carrying the responsibility alone. Strong need to maintain a peaceful, non-demanding lifestyle. Excellent ability to be content with whatever situation he encounters; tends to accept the status quo in life. Low energy reserve; chooses to expend available energy on tasks, not relationships. Strong need to avoid fatigue; much of his behavior may be directed toward meeting this need. Needs a quiet lifestyle and structured daily routine.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR FRIENDSHIPS",
+      "paragraph": "Friendly and sociable; genuinely likes people. Good social skills; can interact well with all types of people. Content with or without social interaction. Free from compulsive needs, fear of rejection, low self-esteem and other barriers to relationships. Avoids extensive socialization; people tend to drain his energy. Maintains attitude of non-involvement in life; usually prefers to be a spectator instead of an active participant. Rarely initiates social interactions or friendships, but readily participates when invited. Usually depends on others to initiate and maintain relationships with him. Faithful and committed to friends and coworkers. Needs friends to encourage his plans and decisions, and to motivate him to get more involved in life.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Confident and self-contained; satisfied with his abilities and accomplishments. Usually secure in believing his own opinions and perceptions are correct. His need to share responsibility helps allay concerns about criticism or failure. Maintains a practical approach to life and people. Despite his ideas and abilities, may be an underachiever because of the need to protect his energy reserve; may seem unconcerned about reaching his potential in life. Calm and complacent; rarely introspective; good self-esteem and self-image.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Calm and stable, even under pressure. Usually perceived as friendly and understanding; finds humor in most situations. Ability to relate well to people, including hostile or difficult personalities. Diplomatic; a natural negotiator; often brings objectivity and peace into troubled situations. Skilled in helping people resolve conflicts but avoids personal involvement in any conflict situation. Non-assertive and non-confrontive; uses his excellent verbal skills, especially sarcastic humor, as a defense. May appear indecisive because of his tendency to procrastinate.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Compassionate and understanding of others; empathetic listener; realistic expectations of others. Usually accepting of people; patient; willing to assist and encourage. Views others positively; tolerant of their faults and mistakes. Needs recognition and appreciation for his efforts but does not call attention to his achievements. Avoids over-involvement in the lives and activities of others; maintains some distance even in close relationships. May become critical of those who attempt to change or control him.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual abilities. Carefully gathers facts and considers options before making a decision. Although he seeks input and support from others, he does not necessarily change his mind if people disagree with his decision. Objective; practical; highly self-disciplined. Excellent ability to identify problems and inequities; inspires others to develop solutions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Emotionally stable; usually cheerful and calm. Avoids extremes of emotional expression; uses his sense of humor as a defense. Not prone to moodiness or depression. Experiences strong emotions but does not express them easily. Rarely becomes angry or experiences \"hurt feelings.\" Usually avoids confrontation; tries to maintain peace in every situation. May become anxious or fearful when faced with change, or when people place excessive demands on him. Also, may feel anxiety in conflict situations, even if he is not directly involved.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK ORIENTATION",
+      "paragraph": "Task-oriented rather than people-oriented. Well-organized approach to tasks. Accurate and precise in his work; perfectionistic about details. Can handle routine or tedious assignments efficiently. Slow and steady work pace, producing consistently good results; may be exhausted by the end of the day. Disciplined and efficient; draws his good self-concept from successful work performance. Good ability to relate to people for short time periods; ideal career involves tasks, not people. Willing to accommodate coworkers; readily assists when asked. Adapts well to those in authority. Can be a capable leader, but often does not seek leadership roles; may prefer to work independently or as part of a team. Needs reassurance from others before assuming responsibilities. Conservative in his approach; unlikely to take risks. Functions best in a stable, controlled work environment. His calm style brings harmony to his work area; provides stability to teams composed of varied work styles. May procrastinate when faced with decision-making. Can be stubborn and resistant to change, even if the changes will bring improvement.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated; needs to be convinced intellectually before taking action. Strong desire to avoid conflict or change. Seldom motivated by outside influences to change; may change his behavior to avoid conflict (punishment) or achieve peace (reward).",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Usually does not fear rejection or need acceptance by others. Does not take rejection personally. Good ability to make people feel accepted; rarely uses rejection against others.",
+      "attributes": []
+    }
+  ]
+}

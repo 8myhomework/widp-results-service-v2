@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMARCP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Relationship/EYMARCP.txt",
+    "checksum": "ab4438f93b8cfa8b4c234151253c0b86107add6e513f29c75a803373c9d2fe81"
+  },
+  "blocks": [
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "Outgoing and personable; develops strong social skills. Can interact well with all types of people. May appear to desire deep involvement in close relationships but wants only moderate amounts of love and affection from others. Realistic in his needs and expectations from those close to him; does not need frequent assurances or demonstrations of love. Usually content with a few close friends. Needs attention and recognition for his accomplishments. Low energy reserve; tends to expend available energy on tasks, rather than on socializing. Strong need for order in his life and in his relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Achievement-oriented rather than people-oriented. Depends on his own knowledge and skills. Purposeful; attracted to people who can help him achieve his objectives in life and appreciate his accomplishments. Generally, prefers friends who share his logical, unemotional viewpoint. Avoids extensive social interaction; people tend to drain his energy. Maintains attitude of non-involvement in many aspects of life; may prefer to be a spectator rather than an active participant in relationships. Bound to be faithful and committed in close relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Independent. Projects optimism and confidence in his potential. Good self-esteem and self-image; rarely introspective. Free from compulsive needs and fear of rejection. Secure in believing his opinions and perceptions are of value. Maintains attitude of competence; usually not afraid to answer to problems. Takes deliberate, goal-oriented action; will begin to organize each area of his life towards achieving his goals. Usually avoids non-productive activity. Inclined to maintain a disciplined, practical and efficient lifestyle. Can accept hardship if it allows him to reach his goals. May be self-protective because of low energy level; avoids over-extending himself; prefers a quiet lifestyle.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Develops good social skills; projects image of confidence and continuity. Friendly and outgoing; may appear more open to close friendships than he really is. May use his sense of humor to discourage unwanted friendships. May demonstrate an ability to remain self-controlled even in pressure situations. Likely to become skilled in helping others resolve conflicts, although he will often avoid personal involvement in their problems. Can be blunt and outspoken; at times may be tactless in his dealings with others. May use his extrovert nature and, more specifically, his sarcastic humor as a defense. Individualistic; usually does not need to please people or meet their expectations. Those close to him may feel unloved or neglected at times, wanting more attention and involvement than he can give.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Takes a practical, objective approach to situations and people. Usually evaluates people according to the facts available to him rather than on an emotional basis. May have limited understanding of people's needs and emotions, although he can respond with empathy if necessary. Will develop the capacity to formulate practical solutions to people's problems. May distrust people's motives; may express his criticism through humor. Can become critical of people who place excessive demands on him or try to control him. Maintains high expectations of friends and family; low tolerance for incompetence. Needs recognition and appreciation for his efforts. Avoids over-involvement in the lives and activities of others; maintains some distance even in close relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential. Analytical mind; logical and orderly thinking processes. Easily envisions projects; has the ability to accomplish his goals. Objective; practical; highly self-disciplined. Tends to make quick intuitive decisions; rarely changes his mind once he has formed an opinion. Strong-willed in implementing decisions. Recognizes increasingly complex problems and inequities and inspire others to develop solutions.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Optimistic; rarely discouraged. Disciplined in emotional expression. Avoids emotional extremes; uses his sense of humor as a defense. Shows few deep emotions; may have difficulty verbalizing his love for others. Apt to remain calm in chaotic situations. Can be quick-tempered; may express his anger through sarcastic humor. May internalize resentments and carry grudges instead of resolving conflicts. Usually avoids confrontation; attempts to maintain peace when possible. Functions best in a peaceful, orderly environment.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated by his needs for accomplishment and recognition; may become angry if he feels unappreciated in close relationships. Seldom motivated by reward or punishment. Can become stubborn when pressured to change. May procrastinate under pressure.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Usually self-confident and self-sufficient. Shows little concern about rejection or acceptance by others; does not take rejection personally.",
+      "attributes": []
+    }
+  ]
+}

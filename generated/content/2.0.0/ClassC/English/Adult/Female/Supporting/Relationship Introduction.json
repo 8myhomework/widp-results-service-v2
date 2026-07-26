@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPEAFCIR",
+  "kind": "area-introduction",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Adult/Female/Supporting/Relationship Introduction.txt",
+    "checksum": "bee7390c4913ed4652a2b531784cf041ef325e6b2314194959ad7e44d6bac980"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "The Adult Relationship Profile identifies the individual's preferences for emotional involvement and shared affection on a one-to-one basis. This profile outlines the individual's needs and desires for emotional sharing and relationships. For most people, the Relationship Profile is the dominant pattern that influences behavior in the Social and Leadership areas.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "By comparing the Relationship Profile with the individual’s current life situation, you can target conflict areas and help the individual meet inner needs that are not being met.",
+      "attributes": []
+    }
+  ]
+}

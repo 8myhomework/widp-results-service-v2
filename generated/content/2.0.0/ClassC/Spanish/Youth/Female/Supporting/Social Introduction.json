@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPSYFCIS",
+  "kind": "area-introduction",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Spanish/Youth/Female/Supporting/Social Introduction.txt",
+    "checksum": "48ef338e45eae3d3974254c3388e6e6eb4a99348d4aaeffa3552f2b7f467cb00"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "El Retrato Social (Interacción o Inclusión) identifica la orientación social general. Este retrato subraya las necesidades y deseos del joven en la amistad, asociaciones escolares y otras relaciones casuales. Al comparar el Retrato Social con la situación actual de la vida del joven, se pueden encontrar las áreas de conflicto y ayudar al individuo a lograr un nivel cómodo de contacto interpersonal en el hogar, en la escuela o socialmente.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "El Retrato Social se debe aplicar solamente a los contactos casuales sociales o de la escuela del joven. Para determinar las necesidades y los deseos del individuo en las relaciones personales íntimas, por favor vea el Retrato de Relaciones.",
+      "attributes": []
+    }
+  ]
+}

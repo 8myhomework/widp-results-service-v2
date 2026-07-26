@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "PAMCSPIS",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Portuguese/Adult/Male/Social/PAMCSPIS.txt",
+    "checksum": "b835fce51a41b75d2bc47db49970c4ace06098202809d5e73b0ae3b7449a63cc"
+  },
+  "blocks": [
+    {
+      "headline": "CARACTERÍSTICAS CHAVES DESTE PERFIL SOCIAL DE ADULTO",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Calmo Amistoso Objetivo Diplomático Prático Bem-humorado Confiável",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Orientado para pessoas Gentil Diligente Afetuoso Compassivo Apoiador Leal",
+      "attributes": []
+    },
+    {
+      "headline": "NECESSIDADES E DESEJOS SOCIAIS",
+      "paragraph": "Boas habilidades sociais; excelente habilidade para interagir bem com todos os tipos de pessoas. Forte necessidade de ser incluído e aceito em relacionamentos sociais, mas pode não parecer extrovertido; pode parecer um observador ao invés de um participante ativo. Raramente inicia amizades ou socialização, mas responde prontamente quando outros se aproximam dele. Torna-se expansivo e amigável quando as pessoas o acolhem. Elevada necessidade de socialização. Forte desejo de aceitação e aprovação, mas a preocupação com a rejeição o impede de procurar as pessoas. Baixa reserva de energia; escolhe despender a energia disponível em relacionamentos, não em tarefas.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITÉRIOS PARA AMIZADES",
+      "paragraph": "Amigável e sociável, mas raramente expressa sua forte necessidade de ser aceito pelas pessoas. Atraído por pessoas que expressam afeição e aprovação para com ele; necessita assegurar-se de que é aceito antes de responder. Normalmente depende dos outros para desenvolver e manter relalacionamentos com ele. Fiel e dedicado aos amigos e companheiros de trabalho. Evita pessoas hostis ou que expressam rejeição. Necessita de garantias freqüentes de que é amado e aceito, mesmo em amizades antigas. Forte necessidade de segurança em sua vida e em seus relacionamentos.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE SI MESMO",
+      "paragraph": "Projeta estabilidade e confiança, mas pode ter alguma dificuldade com a baixa auto-estima e com suas inseguranças. Tende a carecer de confiança em suas habilidades. Algum medo de rejeição e de perda de aprovação das pessoas; sua relutância em iniciar relacionamentos pode ser uma defesa contra possíveis mágoas. Respondente aos sinais do ambiente em que se encontra; alerta para indícios de rejeição pelos outros; pode reagir com silêncio ou retraimento. Pode ser inclinado a aceitar a culpa por problemas nos relacionamentos, mesmo quando não é o responsável. Usa suas habilidades sociais e boa vontade em ajudar como um meio para ganhar aceitação. Pode ter dificuldade em expressar suas necessidades às pessoas. Auto-protetor devido à baixa reserva de energia; regula suas atividades para evitar a fadiga.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO POR OUTROS",
+      "paragraph": "Calmo e estável. Amistoso, mas pode parecer desinteressado em socializar-se até que os outros o procurem. Habilidade para encontrar humor na maioria das situações. Gentil e bondoso; pode ser afetuoso e auto-sacrificante para com as pessoas que tenham conquistado sua confiança. Pode ter dificuldade em recusar pedidos de auxílio. Não assertivo e não confrontante; pode usar humor sarcástico como defesa. Pode ser suscetível a ser usado ou manipulado por pessoas mais agressivas.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPÇÃO DE OUTROS",
+      "paragraph": "Compassivo e compreensivo; ouve com empatia. Pode ser um amigo leal e compassivo para muitas pessoas. Forte necessidade de ajudar as pessoas e de fazê-las felizes. Sensível a seus problemas; disposto a servir e apoiar os outros. Necessita de reconhecimento e valorização por seus atos. Pode desconfiar das pessoas até que tenham conquistado sua confiança. Evita colocar-se em situações competitivas; evita o conflito e a agressão. Diplomático; normalmente tenta manter a paz a qualquer custo. Aprecia expressões de amor e de afeição dos outros. Pode depender dos que lhe são mais próximos para receber conselhos e assistência ao tomar decisões.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO INTELECTUAL",
+      "paragraph": "Capacidades intelectuais elevadas; relaciona-se melhor com relacionamentos do que com idéias e conceitos. Pode preferir compartilhar as responsabilidades com outros ao tomar decisões. Objetivo; prático; auto-disciplinado. Tendência a se tornar teimoso sob pressão.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO EMOCIONAL",
+      "paragraph": "Normalmente parece calmo e controlado. Pode ser emocionalmente expressivo em relacionamentos próximos, uma vez que a confiança tenha sido estabelecida. Pode ser relutante em expressar emoções negativas. Dificuldade com a confrontação; pode internalizar a raiva e tornar-se vingativo para com aqueles que o ferem ou controlam. Também pode sentir raiva caso se sinta desvalorizado. Tende a mascarar a raiva como \"sentimentos feridos.\" A raiva não resolvida pode ser manifestada como rabugice, depressão ou isolamento. Pode usar humor sarcástico, ao invés da expressão emocional, como forma de defesa. Pode tornar-se ansioso se tiver que permanecer muito tempo solitário; pode tornar-se ansioso ou temeroso quando se defronta com mudanças ou perda de aprovação.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTAÇÃO PARA O TRABALHO",
+      "paragraph": "Orientado para relacionamentos ao invés de tarefas, mas executa tarefas com bom desempenho a fim de ganhar reconhecimento e estabelecer relacionamentos. Trabalhador diligente e confiável; cuidadoso e acurado em seu trabalho; ritmo de trabalho estável. Pode lidar com a rotina ou atribiuições entediantes de forma eficiente. Trabalha incansavelmente para cumprir prazos e alcançar metas. Abordagem eficiente e organizada ao seu trabalho. Apoiador; voluntaria prontamente sua assistência. Prefere um ambiente de trabalho estruturado que ofereça oportunidades freqüentes de interagir com as pessoas. Normalmente sente-se mais confortável em posições de não liderança; trabalha bem como membro de uma equipe. Prefere compartilhar tarefas ao invés de arcar sozinho com a responsabilidade. Adapta-se bem aos que se encontram em posição de autoridade; depende dos supervisores para direção e encorajamento. Necessita de reconhecimento por seu trabalho. Forte necessidade de segurança em sua carreira. Pode procrastinar quando tem que tomar decisões.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVAÇÃO",
+      "paragraph": "Motivado pela promessa de recompensa; necessita de aprovação e reconhecimento. Também pode ser motivado por punição emocional tal como culpa e rejeição. Às vezes pode modificar seu comportamento para ganhar aprovação, mas também pode tornar-se teimoso e resistente a mudanças.",
+      "attributes": []
+    },
+    {
+      "headline": "PERFIL DE REJEIÇÃO/ACEITAÇÃO",
+      "paragraph": "Algum medo de rejeição; necessita agradar às pessoas e evitar sua desaprovação. Necessita de garantias freqüentes de que é aceito por amigos e companheiros de trabalho. Receptivo às pessoas; raramente rejeita os outros.",
+      "attributes": []
+    },
+    {
+      "headline": "Sumário de fraquezas POTENCIAIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Baixa auto-estima; inseguranças; medo de rejeição.",
+        "2. Não assertivo; comportamento indireto; procrastinação.",
+        "3. Falta de motivação; baixa reserva de energia.",
+        "4. Auto-protetor; evita envolvimento na vida.",
+        "5. Teimoso; resistente a mudanças.",
+        "6. Raiva; humor sarcástico como forma de defesa."
+      ]
+    },
+    {
+      "headline": "Sumário de valores PROVÁVEIS",
+      "paragraph": "",
+      "attributes": [
+        "1. Orientado para relacionamentos; sociável; respondente às pessoas.",
+        "2. Afetuoso; afável e gentil; apoiador.",
+        "3. Diligente; trabalhador confiável e consistente",
+        "4. Compassivo; leal e fiel nos relacionamentos.",
+        "5. Objetivo; diplomático; pacificador nato.",
+        "6. Prático; organizado; eficiente."
+      ]
+    }
+  ]
+}

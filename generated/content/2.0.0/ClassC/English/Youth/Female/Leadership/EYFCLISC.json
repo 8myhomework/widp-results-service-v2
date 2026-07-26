@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYFCLISC",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Youth/Female/Leadership/EYFCLISC.txt",
+    "checksum": "b26b15bb558794e664be870404884d041f8e4b793cfe0fbc558a1186969990aa"
+  },
+  "blocks": [
+    {
+      "headline": "KEY CHARACTERISTICS OF THIS YOUTH LEADERSHIP PROFILE",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "People-oriented Gentle Diligent Loving Compassionate Supportive Loyal",
+      "attributes": []
+    },
+    {
+      "headline": "LEADERSHIP NEEDS AND DESIRES",
+      "paragraph": "Usually does not accept responsibilities or make decisions independently; compulsively dependent on others for assistance in directing her life. Desires little control over the lives and behaviors of others. Rarely expresses her dependency needs directly; most comfortable when people recognize and meet her needs. Needs a few close friends/family members to share in her decision-making and responsibilities; this youth needs support and encouragement to achieve goals. Tends to lack confidence in her potential ability to fulfill responsibilities and make decisions successfully. When she does receive the needed assistance from others, this often leads to greater dependence on them, unless her poor self-confidence is improved.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Expresses herself as an introvert but is relationship-oriented; has a high need for acceptance and interaction with people. Tends to remain introverted until others initiate contact; responds as an extrovert when others welcome her into relationship. Approach/avoidance conflict: strong need and desire for socialization, but unable to express her needs. Inhibited by a severe fear of rejection. Strong need to be accepted and included by people but is dependent on others to take the initiative in establishing and maintaining friendships. Needs frequent assurances of approval in established relationships. Strong need for security in her life. Loving and kind in relationships where her needs are recognized and met. May experience varying conflicts caused by her dependence on others and her inability to express and meet her needs. Although she has many talents and excellent character qualities to contribute to relationships, she may frequently encounter difficulties caused by being non-assertive and feeling powerless in a hostile world. As she gains self-understanding and confidence, she can begin to ensure that her needs are expressed and met.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Tends to be self-protective because of her low self-esteem and poor self-image. May perceive herself as worthless in comparison to others; readily takes the blame for problems even when she is not responsible. Tends to project her negative self-image onto others and fear their rejection; her reluctance to initiate relationships may be a defense against possible hurt and rejection. The low self-esteem and fear of rejection are barriers that may prevent her from reaching her full potential and from conveying her compassionate nature to others. Helping her work towards a more positive self-concept will help her achieve her full potential in life.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Often appears passive and quiet in social situations; remains alone until personally invited to join the group. Behavior often indirect; may express behavior that is opposite from what she really desires. May appear uninterested in pursuing friendships; very responsive when included and encouraged by others. Very responsive when others initiate friendships; becomes friendly and outgoing. Relates well to people who are supportive and sensitive to her. Gentle and kind; loving and self-sacrificing with people who have earned her trust. Non-assertive; may be used or taken for granted by more aggressive people. May use guilt to convince others to assist her and meet her dependency needs; can appear controlling at times.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Strong need to assist people and make them happy. Sensitive to their problems; very willing to serve and support them. May have difficulty refusing their requests; can become exhausted trying to meet the requests and demands of others, while neglecting her own needs. May expect others to know instinctively what she needs and wants. Strong desire for recognition for her efforts. Tends to be suspicious of people until they earn her trust; may distrust their motives or have difficulty believing they sincerely accept her. Usually tries to maintain peace at any cost. Susceptible to peer pressure; may seek approval by following the crowd, even if the behavior conflicts with her own values. Checks with friends for advice and assistance in decision-making; may become increasingly dependent on those close to her.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual potential. Her talents and abilities can be hidden by her low self-esteem, which prevents her from expressing her ideas and achieving her potential. Wants support and assistance from others in assuming responsibilities and making decisions; becomes anxious if required to function independently.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Emotionally guarded but can be emotionally expressive in established relationships. Reluctant to share negative emotions. Because of the inner conflict caused by her unmet needs, she may struggle with emotional difficulties such as fear, stress, guilt, feeling unloved, feeling unappreciated, etc.; needs assistance to assert herself and express her needs directly. Avoids confrontation and rarely expresses anger but may experience much internalized anger and resentment. May feel frustrated when her indirect behavior is not interpreted accurately by others, or when she does not receive needed attention and approval. Reluctant to acknowledge anger; may describe her anger as \"hurt feelings.\" Unresolved anger may be manifested as moodiness, depression, withdrawal and further isolation from people; can become vengeful toward those who hurt her. As she learns to express anger and deal with it appropriately, she will experience a marked increase in emotional stability and inner peace.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Task-oriented rather than people-oriented. Tends to be a diligent and dependable student, careful and accurate in her work; steady work pace. Works tirelessly to meet deadlines and achieve goals. Usually finds herself most comfortable in assuming a non-leadership role; works well as part of a team. Relies on teachers and supervisors for direction and encouragement. Efficient; supportive of others. This youth needs constant recognition and appreciation from others for her work; performs tasks accurately to gain approval. Strong need for security in her roles.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Motivated by the threat of punishment; may be highly responsive to emotional punishment such as guilt, rejection and loss of recognition. Also, can be motivated by the reward of approval and appreciation for her accomplishments. Willing to modify her behavior to avoid negative consequences or to gain approval.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Severe fear of rejection; directs much of her behavior toward avoiding rejection and gaining acceptance. Needs frequent reassurances of love and affection from those close to her. Her indirect manner may appear rejecting to others, when in reality she is very accepting of people.",
+      "attributes": []
+    },
+    {
+      "headline": "Summary of POTENTIAL weaknesses",
+      "paragraph": "",
+      "attributes": [
+        "1. Low self-esteem; insecurities; fear of rejection.",
+        "2. Reluctance to initiate friendships; isolation.",
+        "3. Dependent/independent conflict.",
+        "4. Non-assertive; reluctance to refuse requests from others.",
+        "5. Indirect behavior; can appear manipulative or controlling.",
+        "6. Internalized anger; anxiety; depression."
+      ]
+    },
+    {
+      "headline": "Summary of PROBABLE strengths",
+      "paragraph": "",
+      "attributes": [
+        "1. Relationship-oriented; responsive to people.",
+        "2. Kind and gentle to others; loving.",
+        "3. Compassionate; sensitive to people's needs and problems.",
+        "4. Loyal and faithful to family and friends.",
+        "5. Diligent; tireless and dependable worker.",
+        "6. Supportive; willing to assist people."
+      ]
+    }
+  ]
+}

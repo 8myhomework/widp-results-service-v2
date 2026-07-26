@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EAFARPIS",
+  "kind": "area-profile",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Adult/Female/Relationship/EAFARPIS.txt",
+    "checksum": "168d1d8d7cd16532272a82e6db619b4cf9b4bdf1ff74d98043d2fbc0cd2d0999"
+  },
+  "blocks": [
+    {
+      "headline": "RELATIONSHIP NEEDS AND DESIRES",
+      "paragraph": "Good social skills; excellent ability to interact well with all types of people. Strong desire for acceptance and approval, but concern about rejection prevents her from reaching out to people. Rarely initiates friendships or social interaction, but readily responds when approached by others. Capable of expressing moderate amounts of love and affection in close relationships. High need to receive love and approval from those close to her. Tends to be cautious about becoming closely involved with people; often appears to be an observer rather than a participant. Needs assurance that the other can be trusted; avoids involvement until she feels safe. In established close relationships, becomes responsive and outgoing; needs frequent reassurances of love and affection. Strong need for acceptance and approval; tends to be dependent on loved ones. Low energy reserve; avoids over-involvement in most areas of life.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Friendly and sociable, but rarely expresses her strong need for acceptance from people. High need for social interaction but may not appear extroverted; becomes outgoing when people include her. Drawn to people who express affection and approval toward her; needs to be assured of acceptance before responding. Usually depends on others to develop and maintain relationships with her. Faithful and committed in close relationships. Avoids hostile or rejecting people. Needs frequent reassurance that she is loved and accepted, even in long-standing friendships. Strong need for security in her life and relationships.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Projects stability and confidence but may struggle with low self-esteem and insecurities. Tends to lack confidence in her abilities. Some fear of rejection and loss of people's approval; her reluctance to initiate relationships may be a defense against possible hurt. Responsive to environmental cues; alert to signs of rejection by others; may react with silence or withdrawal. May be inclined to accept blame for problems in relationships, even when she is not responsible. Uses her social skills and willingness to assist as means of gaining acceptance. May have difficulty expressing her needs to people. Self-protective because of low energy reserve; paces her activities to avoid fatigue.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Calm and stable. Friendly, but may appear uninterested in socialization until others reach out to her. Ability to find humor in most situations. Gentle and kind; can be loving and self-sacrificing with people who have earned her trust. May have difficulty refusing requests for assistance. Non-assertive and non-confrontive; may use sarcastic humor as a defense. May be susceptible to being used or manipulated by more aggressive people.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Compassionate and understanding of others; empathetic listener. Loving and loyal in close relationships. Strong need to assist people and make them happy. Sensitive to their problems; willing to serve and support others. Needs recognition and appreciation for her actions. May be suspicious of people until they have earned her trust. Avoids placing herself in competitive situations; avoids conflict and aggression. Diplomatic; usually tries to maintain peace at any cost. Welcomes expressions of love and affection from others; depends on her close relationships to meet her strong needs for love and acceptance. May feel deprived without frequent attention from loved ones. Tends to depend on those close to her for advice and assistance in decision-making.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "High intellectual capabilities; relates better to relationships than to ideas and concepts. Diligent and dependable worker; efficient and organized approach to tasks. May prefer to share decision making responsibilities with others. Objective; practical; self-disciplined. Tendency to become stubborn under pressure; may procrastinate when faced with decision-making.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Usually appears calm and controlled. Can be emotionally expressive in close relationships, once trust has been established. May be reluctant to express negative emotions. Difficulty with confrontation; may internalize anger and become vengeful toward those who hurt or control her. Also, may become angry if she feels unappreciated. Tends to mask anger as \"hurt feelings.\" Unresolved anger may be manifested as moodiness, depression or withdrawal. May use sarcastic humor, rather than emotional expression, as a defense. Can become anxious if required to spend much time alone; may become anxious or fearful when faced with change or loss of approval. May feel insecure without frequent assurances that she is loved.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Motivated by the promise of reward; needs approval and recognition. Also, may be motivated by emotional punishment such as guilt and rejection. At times may be willing to modify her behavior to gain approval, but also can become stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Some fear of rejection; needs to please people and avoid their disapproval. Tends to fear rejection by those close to her. Accepting of people; rarely rejects others.",
+      "attributes": []
+    }
+  ]
+}

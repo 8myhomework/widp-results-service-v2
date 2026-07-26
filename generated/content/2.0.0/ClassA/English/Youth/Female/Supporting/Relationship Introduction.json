@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPEYFAIR",
+  "kind": "area-introduction",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Female/Supporting/Relationship Introduction.txt",
+    "checksum": "1b0030114e0701451a0f8a1c18007eff39a08d4781dba7eccd8fdbb64e5c2d04"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "The Youth Relationship Profile identifies the youth’s preferences for emotional involvement and shared affection on a one-to-one basis. This profile outlines the youths needs and desires for emotional sharing and relationships. For most people, the Relationship Profile is the dominant pattern that influences behavior in the Social and Leadership areas.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "By comparing the Relationship Profile with the youth’s current life situation, you can target conflict areas and help the youth meet inner needs for love and affection.",
+      "attributes": []
+    }
+  ]
+}

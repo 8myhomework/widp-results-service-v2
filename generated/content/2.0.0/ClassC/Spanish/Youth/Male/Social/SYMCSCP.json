@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SYMCSCP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Spanish/Youth/Male/Social/SYMCSCP.txt",
+    "checksum": "e0184a347f61349faec60076f4dce41fcde4920531325a0b17c8e0c97687b67a"
+  },
+  "blocks": [
+    {
+      "headline": "CARACTERISTICAS CLAVES DE ESTE RETRATO SOCIAL",
+      "paragraph": "",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Independiente Visionario Productivo Decidido Inspirador Determinado Voluntad fuerte",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Tranquilo Amistoso Objetivo Diplomático Práctico Humorístico Fiable",
+      "attributes": []
+    },
+    {
+      "headline": "NECESIDADES Y DESEOS SOCIALES",
+      "paragraph": "Extrovertido y personable; adquiere buenas habilidades sociales. Puede actuar bien recíprocamente con todo tipo de persona. Puede verse como que desea más contacto social de lo que realmente quiere; necesita y desea solamente una cantidad moderada de interacción social con otros. Contento y cómodo con o sin la interacción social. Desea el reconocimiento por sus logros. Puede escoger las actividades y las amistades que le ayuden a realizar sus metas, no por razones puramente sociales. Baja reserva de energía; puede gastar la energía disponible en las tareas en vez de las relaciones.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIO PARA LAS AMISTADES",
+      "paragraph": "Orientado hacia los logros en vez de hacia la gente. Prefiere depender de su propio conocimiento y habilidades. Es muy decidido; le atrae la gente que le puede ayudar a realizar sus objetivos en la vida y que puede apreciar sus logros. Generalmente prefiere a la gente que comparte su acercamiento práctico y objetivo a la gente y las situaciones. Evita la interacción social extensa; la gente tiende a agotar su energía. Mantiene una actitud de no involucrarse en muchos de los aspectos de la vida; puede preferir ser espectador en vez de un participante activo en las relaciones. Leal y fiel a los amigos y a la familia.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION DE SI MISMO",
+      "paragraph": "Proyecta el optimismo y la seguridad en sus habilidades potenciales. Buen nivel de amor propio y buena imagen de sí mismo; raras veces se pone introspectivo. Libre de las necesidades compulsivas y el miedo al rechazo. Mantiene una actitud de competencia; su necesidad de compartir la responsibilidad en algunas situaciones puede ayudar a defender en contra del miedo de la crítica o el fracaso. Toma la acción orientada hacia las metas deliberadamente;comenzará a organizar cada área de su vida hacia realizar sus metas. Usualmente evita la acción poco productiva. Puede adaptar su comportamiento a las circunstancias para realizar sus metas. Puede protegerse a sí mismo por su baja reserva de energía. No se sobreextiende; prefiere una vida tranquila.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION POR LOS DEMAS",
+      "paragraph": "Desarrolla buenas habilidades sociales; proyecta una imagen de seguridad y estabilidad. Amistoso y extrovertido; encuentra el humor en la mayoría de las situaciones. Puede demostrar una habilidad de quedarse controlado, aún en las situaciones de mucha presión. Es probable que sea hábil en ayudar a la gente a resolver sus conflictos, aunque evitará involucrarse personalmente en sus problemas. Puede ser muy directo y franco. A veces puede faltarle el tacto en su trato con los demás. Puede usar su naturaleza social y el humor sarcástico como una defensa. Individualista; generalmente no necesita complacer a la gente o cumplir con sus expectativas.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPCION DE LOS DEMAS",
+      "paragraph": "Prefiere tomar un acercamiento práctico y objetivo a la gente y a las situaciones. Tiende a escoger a los amigos que él/ella considera inteligentes. Puede tener una comprensión limitada de las necesidades y las emociones de la gente, aunque puede responder con simpatía si es necesario. Buscará soluciones lógicas a los problemas de los demás. Puede desconfiar de los motivos de la gente; puede expresar su crítica a través del humor. Mantiene expectativas altas para sus amigos y su familia; baja tolerancia para la incompetencia. Este joven necesita el reconocimiento y la apreciación por sus esfuerzos. Evita involucrarse demasiado en las vidas y las actividades de los demás; mantiene alguna distancia aún en las relaciones íntimas.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION INTELECTUAL",
+      "paragraph": "Alto potencial intelectual. Una mente analítica; procesos de pensamiento muy lógicos y ordenados. Puede imaginar los proyectos con facilidad; tiene la habilidad de realizar sus metas. Es probable que sea objetivo, práctico, muy auto-disciplinado. Tiende a tomar decisiones intuitivas muy rápidamente; raras veces cambia su opinión una vez que la haya formado. Fuerte voluntad en implementar las decisiones. Es probable que desarrolle una excelente habilidad de identificar los problemas y las injusticias, y de inspirar a los demás a desarrollar las soluciones.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION EMOCIONAL",
+      "paragraph": "Optimista; raras veces se desanima. Reservado en cuanto a la expresión emocional. Evita los extremos emocionales; usa su sentido del humor como defensa. Muchas veces demuestra una buena habilidad de quedarse tranquilo en las situaciones caóticas. Puede tener un temperamento inconstante; puede expresar su enojo a través del humor sarcástico. Puede internalizar el enojo y sentir el resentimiento. Generalmente evita la confrontación; trata de mantener la paz cuando sea posible.",
+      "attributes": []
+    },
+    {
+      "headline": "ORIENTACION AL TRABAJO/LA ESCUELA",
+      "paragraph": "Independiente. Se orienta hacia las tareas en vez de hacia la gente. Tiende a ser disciplinado; tiene un acercamiento bien organizado a las tareas. Acertado y preciso con su trabajo; perfeccionista en cuanto a los detalles. Determinado y persistente en completar los proyectos; no se desanima por los obstáculos. Trabaja a paso constante, productivo. Buenas habilidades de mandar, motiva a los demás por su propio ejemplo de excelencia. Puede compartir las responsibilidades, pero a menudo prefiere trabajar solo. Se resiste a instructores y gerentes autoritarios. Estima el orden en su escuela y su ambiente de trabajo.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVACION",
+      "paragraph": "Se motiva por su propia cuenta por su necesidad de reconocimiento y logro. Pocas veces se motiva por la recompensa o el castigo. Puede llegar a estar obstinado cuando le aplican presión para cambiar. Puede procrastinar bajo presión.",
+      "attributes": []
+    },
+    {
+      "headline": "RETRATO DE ACEPTACION/ RECHAZO",
+      "paragraph": "Tiende a ser seguro de sí mismo y auto-suficiente. Demuestra poca preocupación por el rechazo o la aceptación de los demás; no toma el rechazo personalmente.",
+      "attributes": []
+    },
+    {
+      "headline": "Resumen de los puntos fuertes PROBABLES",
+      "paragraph": "",
+      "attributes": [
+        "1. Tiende a ser tranquilo y estable; raras veces se molesta por la gente o las situaciones.",
+        "2. Sociable; amistoso; fiel a la gente y a las responsabilidades.",
+        "3. Independiente; buen potencial de mandar.",
+        "4. Fuerte voluntad; determinado; no vacila bajo presión.",
+        "5. Lógico; objetivo; práctico; se orienta hacia las metas.",
+        "6. Humorístico; habilidad de ver el lado positivo de la vida."
+      ]
+    },
+    {
+      "headline": "Resumen de las debilidades POSIBLES",
+      "paragraph": "",
+      "attributes": [
+        "1. No emocional; se orienta hacia las tareas en vez de hacia la gente.",
+        "2. Obstinado; resiste el cambio.",
+        "3. Se protege a sí mismo; egoísta; evita el envolvimiento.",
+        "4. El enojo; la hostilidad; el humor sarcástico como defensa.",
+        "5. Procrastinación.",
+        "6. Baja reserva de energía."
+      ]
+    }
+  ]
+}

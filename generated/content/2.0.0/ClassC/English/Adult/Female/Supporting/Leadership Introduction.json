@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPEAFCIL",
+  "kind": "area-introduction",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/English/Adult/Female/Supporting/Leadership Introduction.txt",
+    "checksum": "73b3a3a6bd19e2d29292f7bae3fc17d283623080598db7b0cb0dd18711914303"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "The Adult Leadership Profile identifies the individual's ability to provide leadership, make decisions and assume responsibilities. This profile outlines the individual's needs and desires for independence, achievement and recognition. Since Leadership needs and desires are expressed through socializing with people, the Leadership Profile should not be evaluated alone. It should be interpreted with either the Social Profile or the Relationship Profile.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Evaluated together, the Leadership Profile and the Social Profile help determine the individual's career needs. By comparing the results with the individual's current employment situation, you can target conflict areas and help the individual maximize career skills.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Evaluated together, the Leadership Profile and the Relationship Profile help determine the individual's independence dependence needs in close relationships. By comparing the results with the individual's current life situation, you can target conflict areas and help the individual enhance relationships.",
+      "attributes": []
+    }
+  ]
+}

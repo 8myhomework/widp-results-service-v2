@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "EYMALSP",
+  "kind": "area-profile",
+  "targetGender": "Male",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassA/English/Youth/Male/Leadership/EYMALSP.txt",
+    "checksum": "873769b8c8db931544d6969758ff2c55ac5d4f58338b04892cc3400574a0cf75"
+  },
+  "blocks": [
+    {
+      "headline": "LEADERSHIP NEEDS AND DESIRES",
+      "paragraph": "Strives to be independent. Strongly prefers to take the leadership in most situations; tends to make intuitive decisions. Desires significant influence over the people and situations in his life; reluctant to accept much direction from others. Good leadership potential. This youth has a strong need for attention and approval; may assume excessive responsibilities to meet this need. Prefers to pursue goals that are personally satisfying and pleasurable.",
+      "attributes": []
+    },
+    {
+      "headline": "CRITERIA FOR RELATIONSHIPS",
+      "paragraph": "Develops excellent interpersonal skills; outgoing and personable. Enthusiastic about life; strong tendency to interact well with all types of people. Appears very approachable but does not need unlimited numbers of friends. Avoids extensive social interaction; may use his dry sense of humor to maintain distance. Needs attention and recognition; good ability to inspire and encourage others. Expresses affection easily; attracted to people who express the moderate amount of love and approval he needs. Faithful and committed to friends and family. Low energy reserve; chooses to expend available energy on people, not tasks. Tends to choose friends who share his aptitude for verbal communication.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF SELF",
+      "paragraph": "Projects an optimistic and confident self-image; seems satisfied with self and accomplishments. Tends to focus on his successes and ignore his failures. Some inner insecurities and fear of rejection. Tries to project the right image to people, to gain approval; may cover insecurities by pleasing people. Tends to take a practical approach to people and situations. May be self-protective of his low energy reserves; tends to avoid over-involvement with people or problems.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION BY OTHERS",
+      "paragraph": "Friendly and open; readily reaches out to assist and meet people's needs. Attracts many people by his empathy and warmth. Innate ability to make people feel loved and valued. Understanding of people's problems; willing to listen. Often the center of attention in groups. Appears more willing to be involved than he really is; may talk rather than act. Freely gives advice to others; may appear domineering at times.",
+      "attributes": []
+    },
+    {
+      "headline": "PERCEPTION OF OTHERS",
+      "paragraph": "Realistic in his attachments and expectations of people. Strong need to keep people happy and satisfied. Genuinely likes people; focuses on their positive qualities and ignores their weaknesses. Compassionate; learns quickly and easily to identify with people's feelings. Give frequent positive reinforcement. Accepting of people; indirect and tactful in correcting them. Needs recognition and appreciation for his efforts. May be too trusting at times; potential to be manipulated by more aggressive people. Uses humor as a defense against hostile or controlling people, or to avoid pressure by others.",
+      "attributes": []
+    },
+    {
+      "headline": "INTELLECTUAL ORIENTATION",
+      "paragraph": "Good intellectual potential; better understanding of people than of ideas and concepts. Develops good decision-making abilities; rarely changes his mind once he has formed an opinion. Tends to be objective and practical. May procrastinate under pressure; can be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "EMOTIONAL ORIENTATION",
+      "paragraph": "Apt to be calm and consistent; cheerful; rarely moody or depressed. Experiences deep emotions, but avoids extremes of expression. May use his sense of humor as a defense. Rarely becomes angry or expresses \"hurt feelings.\" Usually does not internalize anger or carry grudges. Avoids confrontation; responds best to a peaceful environment; tries to resolve conflicts quickly. May become anxious or fearful when faced with change, or when people place excessive demands on him; reacts by becoming stubborn.",
+      "attributes": []
+    },
+    {
+      "headline": "WORK/SCHOOL ORIENTATION",
+      "paragraph": "Strongly people-oriented, but also can accomplish tasks efficiently. Develops an excellent ability to inspire people and promote projects. Can use his strong social nature to create a caring and supportive work environment. Tends to be a diligent and dependable student. Willing to accommodate friends; readily assists when asked. Ability to assume and try to complete many responsibilities; however, he may prioritize people's needs over task completion. May assume more responsibilities at times than he can reasonably accomplish. Could become a capable and democratic leader, but often does not seek leadership roles; may prefer to work independently or as part of a team. Conservative in his approach; unlikely to take risks. May procrastinate when faced with decision-making. Tends to function best in a stable, controlled environment that offers many opportunities to interact with people.",
+      "attributes": []
+    },
+    {
+      "headline": "MOTIVATION",
+      "paragraph": "Self-motivated by his needs for recognition and approval; seldom motivated by reward or punishment. Does not like to take action until he is convinced of its merit. Strong desire to avoid conflict or change; can be stubborn and resistant to change.",
+      "attributes": []
+    },
+    {
+      "headline": "REJECTION/ACCEPTANCE PROFILE",
+      "paragraph": "Under certain circumstances may express some fear of rejection; may have difficulty taking stands contrary to popular opinion. Usually does not fear rejection. Prefers to receive approval from people; may demonstrate an ability to feel secure, even when rejected. Accepts people without attempting to change them. Strong need to make people feel accepted; usually does not reject others.",
+      "attributes": []
+    }
+  ]
+}

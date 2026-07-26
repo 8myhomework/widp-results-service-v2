@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2.0.0",
+  "key": "SUPSAFCIR",
+  "kind": "area-introduction",
+  "targetGender": "Female",
+  "source": {
+    "contentVersion": "1.0.0",
+    "path": "ClassC/Spanish/Adult/Female/Supporting/Relationship Introduction.txt",
+    "checksum": "59f6cc44cd30f868ec0d7e9549f845ec14a66c3ac982d1cb5802427289720263"
+  },
+  "blocks": [
+    {
+      "headline": "",
+      "paragraph": "El Retrato de Relaciones (Intimidad o Afecto) identifica las preferencias del joven para el envolvimiento emocional y el afecto compartido a un nivel individual. Este retrato subraya las necesidades y los deseos del joven de compartir emociones y en cuanto a sus relaciones. Para la mayoría de la gente, el Retrato de Relaciones es el patrón dominante que influye el comportamiento en las áreas Social y de dotes de mando.",
+      "attributes": []
+    },
+    {
+      "headline": "",
+      "paragraph": "Al comparar el Retrato de Relaciones con la situación actual de la vida del joven, se pueden encontrar áreas de conflicto y ayudarle al joven a cumplir con las necesidades interiores de amor y afecto.",
+      "attributes": []
+    }
+  ]
+}
