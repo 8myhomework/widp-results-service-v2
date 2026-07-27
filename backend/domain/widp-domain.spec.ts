@@ -12,6 +12,7 @@ import {
   WIDP_CLASSIFICATIONS,
   assessmentOptions,
   buildCanonicalResultKey,
+  buildSupportingContentKey,
   classificationForScore,
   parseCanonicalResultKey,
 } from "./widp-domain";
@@ -67,6 +68,35 @@ test("round-trips canonical keys through backend-owned rules", () => {
     area: "Social",
     temperamentCode: "C",
   });
+});
+
+test("builds exact overview and Area introduction keys", () => {
+  const dimensions = {
+    language: "English",
+    ageGroup: "Adult",
+    gender: "Male",
+    reportClass: "C",
+  } as const;
+  assert.equal(
+    buildSupportingContentKey({ ...dimensions, kind: "overview" }),
+    "SUPEAMCO"
+  );
+  assert.equal(
+    buildSupportingContentKey({
+      ...dimensions,
+      kind: "area-introduction",
+      area: "Social",
+    }),
+    "SUPEAMCIS"
+  );
+  assert.throws(
+    () =>
+      buildSupportingContentKey({
+        ...dimensions,
+        kind: "area-introduction",
+      }),
+    /Unsupported area/
+  );
 });
 
 test("prevents production backend modules from importing frontend application data", () => {

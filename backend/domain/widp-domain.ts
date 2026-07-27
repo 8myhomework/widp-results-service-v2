@@ -94,6 +94,16 @@ export type CanonicalResultKeyParts = {
   temperamentCode: TemperamentAssetCode;
 };
 
+/** Controlled dimensions used to identify overview or Area introduction content. */
+export type SupportingContentKeyParts = {
+  language: Language;
+  ageGroup: AgeGroup;
+  gender: Gender;
+  reportClass: ReportClass;
+  kind: "overview" | "area-introduction";
+  area?: Area;
+};
+
 /** Error thrown when a value cannot be represented by the WIDP domain model. */
 export class WidpDomainValidationError extends Error {
   constructor(message: string) {
@@ -187,6 +197,39 @@ export function buildCanonicalResultKey(parts: CanonicalResultKeyParts): string 
   ).assetCode;
 
   return `${LANGUAGE_CODES[language]}${AGE_GROUP_CODES[ageGroup]}${GENDER_CODES[gender]}${REPORT_CLASS_CODES[reportClass]}${AREA_CODES[area]}${temperamentCode}`;
+}
+
+/**
+ * Builds an exact key for overview or Area introduction content.
+ *
+ * @param parts - Explicit report dimensions and supporting-content kind.
+ * @returns An uppercase supporting-content catalog key.
+ * @throws {WidpDomainValidationError} When a dimension is unsupported or an
+ * Area introduction omits its Area.
+ */
+export function buildSupportingContentKey(
+  parts: SupportingContentKeyParts
+): string {
+  const language = requireValue(LANGUAGES, parts?.language, "language");
+  const ageGroup = requireValue(AGE_GROUPS, parts?.ageGroup, "age group");
+  const gender = requireValue(GENDERS, parts?.gender, "gender");
+  const reportClass = requireValue(
+    REPORT_CLASSES,
+    parts?.reportClass,
+    "report class"
+  );
+  const base = `${LANGUAGE_CODES[language]}${AGE_GROUP_CODES[ageGroup]}${
+    GENDER_CODES[gender]
+  }${REPORT_CLASS_CODES[reportClass]}`;
+
+  if (parts?.kind === "overview") return `SUP${base}O`;
+  if (parts?.kind !== "area-introduction") {
+    throw new WidpDomainValidationError(
+      `Unsupported supporting content kind: ${JSON.stringify(parts?.kind)}`
+    );
+  }
+  const area = requireValue(AREAS, parts.area, "area");
+  return `SUP${base}I${AREA_CODES[area]}`;
 }
 
 /**

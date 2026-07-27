@@ -47,7 +47,11 @@ Do not rewrite, rename, delete, repair, or re-encode these files without an appr
 
 ## Domain ownership
 
-Use `src/app/data/widp-domain.ts` as the single source for controlled values, classifications, and canonical result keys. Do not create duplicate mappings or derive codes from arbitrary string initials.
+Use `backend/domain/widp-domain.ts` as the authoritative source for controlled
+values, classifications, and canonical result keys. Frontend compatibility
+copies are non-authoritative and must not be imported by backend production
+code. Do not create duplicate mappings or derive codes from arbitrary string
+initials.
 
 Maintain the invariants listed in `AGENTS.md`, including ordered classification codes, score boundaries, required placebo questions, binary gender variants, explicit Age Groups, and Class C access restrictions.
 

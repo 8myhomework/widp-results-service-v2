@@ -35,7 +35,10 @@ The narrative files under `src/assets/` are protected source material.
 * Classification codes are ordered. `ISP` and `PIS` are different; `IPS` is invalid.
 * Class C content requires explicit authorization and includes its approved professional sections when available.
 
-Use `src/app/data/widp-domain.ts` as the single source for controlled values, classification data, and canonical result keys. Do not create another classification table or derive codes from arbitrary string initials.
+Use `backend/domain/widp-domain.ts` as the authoritative source for controlled
+values, classification data, and canonical result keys. Frontend compatibility
+copies must not be imported by backend production code. Do not create another
+classification table or derive codes from arbitrary string initials.
 
 ## Documentation standard
 

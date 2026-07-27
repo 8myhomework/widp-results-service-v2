@@ -53,15 +53,24 @@ representations will originate from one backend-assembled structured result.
 
 ## Remaining sequence
 
-1. Extract backend answer validation, scoring, classification, and exact key
-   construction from the legacy factory.
-2. Require all 60 unique answers and retain the six placebo responses with zero
-   scoring contribution.
-3. Assemble results from `ResultContentRepository`.
-4. Add the versioned results endpoint and response validation.
-5. Migrate the frontend to the backend assessment-definition API.
-6. Remove frontend and legacy backend compatibility copies only after parity
+1. Add the versioned results endpoint and request/response validation around
+   the completed scoring and structured-assembly services.
+2. Migrate the frontend to submit question IDs and values from the backend
+   assessment-definition API.
+3. Remove frontend and legacy backend compatibility copies only after parity
    and integration tests pass.
+
+Completed: backend scoring now requires all 60 unique `{ questionId, value }`
+answers, retains the six placebo responses with zero contribution, clamps Area
+totals to `00`–`99`, parses the positional digits, and classifies all three
+Areas in canonical assembly order. Exact result keys are built from explicit
+Language, Age Group, Gender, Report Class, Area, and classification values
+without fallback inference.
+
+Completed: `assembleStructuredResult` resolves the overview, three Area
+introductions, and three Area Profiles through checksum-verified exact catalog
+lookups. Missing content remains an explicit `null`, and repository integrity
+errors fail closed.
 
 ## Enforcement
 

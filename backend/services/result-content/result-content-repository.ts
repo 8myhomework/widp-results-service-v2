@@ -6,7 +6,8 @@ import {
   assertProfileContentBlocks,
 } from "../../resources/results-data/tools/content-normalizer/content-block-contract";
 
-const CONTENT_VERSION = "2.0.0";
+/** Approved structured result-content catalog version. */
+export const STRUCTURED_CONTENT_VERSION = "2.0.0";
 const CATALOG_CHECKSUM =
   "16f2e3aa85c25b402843c77e99197db5c2a3dac812cb6c162f3c7177c6f67248";
 
@@ -71,7 +72,7 @@ function validateContentRecord(
   }
   if (
     record["schemaVersion"] !== 1 ||
-    record["contentVersion"] !== CONTENT_VERSION ||
+    record["contentVersion"] !== STRUCTURED_CONTENT_VERSION ||
     record["key"] !== indexed.key ||
     record["kind"] !== indexed.kind ||
     record["targetGender"] !== indexed.targetGender
@@ -101,7 +102,7 @@ export class ResultContentRepository {
   ) {
     if (
       index.schemaVersion !== 1 ||
-      index.contentVersion !== CONTENT_VERSION ||
+      index.contentVersion !== STRUCTURED_CONTENT_VERSION ||
       index.catalogChecksum !== CATALOG_CHECKSUM
     ) {
       throw new Error("Structured catalog index is not the approved version.");

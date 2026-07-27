@@ -1,7 +1,7 @@
 /** Version of the canonical backend-owned questionnaire definition. */
 export const questionnaireVersion = "1.0.0";
 
-export const questionnaire = [
+const questionnaireContent = [
   {
     id: 1,
     question:
@@ -493,3 +493,47 @@ export const questionnaire = [
     region: null,
   },
 ];
+
+/**
+ * Canonical scoring assignments from the approved Questions Value Mapping.
+ *
+ * Each scored scale contains nine IDs. Placebo IDs 31–33 and 58–60 are absent
+ * intentionally and receive null Area and Region metadata.
+ */
+export const questionScoringAssignments = {
+  S: {
+    DEM: [2, 6, 11, 15, 17, 20, 22, 24, 29],
+    DES: [9, 21, 23, 26, 42, 50, 51, 56, 57],
+  },
+  L: {
+    DEM: [5, 7, 12, 18, 25, 28, 34, 36, 45],
+    DES: [10, 16, 19, 27, 39, 41, 46, 49, 52],
+  },
+  R: {
+    DEM: [3, 8, 13, 35, 37, 43, 47, 53, 55],
+    DES: [1, 4, 14, 30, 38, 40, 44, 48, 54],
+  },
+};
+
+const scoringMetadataByQuestionId = new Map(
+  Object.entries(questionScoringAssignments).flatMap(([behaviorArea, regions]) =>
+    Object.entries(regions).flatMap(([region, questionIds]) =>
+      questionIds.map((id) => [id, { behaviorArea, region }])
+    )
+  )
+);
+
+/**
+ * Versioned backend questionnaire with canonical scoring metadata.
+ *
+ * The approved mapping is applied by question ID so legacy inline metadata
+ * cannot alter scoring. Questions absent from the mapping are required
+ * zero-contribution placebos.
+ */
+export const questionnaire = questionnaireContent.map((question) => ({
+  ...question,
+  ...(scoringMetadataByQuestionId.get(question.id) ?? {
+    behaviorArea: null,
+    region: null,
+  }),
+}));
