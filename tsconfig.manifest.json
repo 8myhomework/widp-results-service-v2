@@ -20,6 +20,7 @@
     "backend/services/result-content/**/*.ts",
     "backend/services/assessment-scoring/**/*.ts",
     "backend/services/result-assembly/**/*.ts",
+    "backend/controllers/results-v2/**/*.ts",
     "backend/domain/**/*.ts",
     "backend/resources/questions/questionnaire_full.js"
   ]

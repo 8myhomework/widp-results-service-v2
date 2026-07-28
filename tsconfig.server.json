@@ -11,5 +11,12 @@
     "src/main.server.ts",
     "server.ts",
     "backend/domain/widp-domain.ts"
+  ],
+  "include": [
+    "src/**/*.d.ts",
+    "backend/controllers/results-v2/**/*.ts"
+  ],
+  "exclude": [
+    "**/*.spec.ts"
   ]
 }

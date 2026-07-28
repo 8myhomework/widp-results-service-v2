@@ -53,11 +53,11 @@ representations will originate from one backend-assembled structured result.
 
 ## Remaining sequence
 
-1. Add the versioned results endpoint and request/response validation around
-   the completed scoring and structured-assembly services.
-2. Migrate the frontend to submit question IDs and values from the backend
+1. Add scoped caller authorization so approved callers can request Class C.
+2. Implement HTML rendering from the same assembled structured result.
+3. Migrate the frontend to submit question IDs and values from the backend
    assessment-definition API.
-3. Remove frontend and legacy backend compatibility copies only after parity
+4. Remove frontend and legacy backend compatibility copies only after parity
    and integration tests pass.
 
 Completed: backend scoring now requires all 60 unique `{ questionId, value }`
@@ -71,6 +71,12 @@ Completed: `assembleStructuredResult` resolves the overview, three Area
 introductions, and three Area Profiles through checksum-verified exact catalog
 lookups. Missing content remains an explicit `null`, and repository integrity
 errors fail closed.
+
+Completed: authenticated `POST /api/v2/results` validates a strict allowlisted
+request and returns the schema-version 2 JSON contract without exposing catalog
+paths or checksums. Class C fails closed pending scoped authorization.
+`responseFormat: "html"` is recognized but returns `501` until the shared
+structured-to-HTML renderer is implemented.
 
 ## Enforcement
 
