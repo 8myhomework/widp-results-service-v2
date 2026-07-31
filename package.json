@@ -27,7 +27,7 @@
     "backend-domain:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/domain/widp-domain.spec.js tmp/asset-manifest/backend/domain/assessment-definition.spec.js",
     "assessment-scoring:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/services/assessment-scoring/assessment-scoring.spec.js tmp/asset-manifest/backend/services/assessment-scoring/result-key-selection.spec.js",
     "result-assembly:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/services/result-assembly/result-assembler.spec.js",
-    "results-v2:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/controllers/results-v2/results-v2.spec.js",
+    "results-v2:test": "npm run manifest:assets:build && node --test tmp/asset-manifest/backend/controllers/results-v2/results-v2.spec.js tmp/asset-manifest/backend/routes/routes.spec.js",
     "normalize:3": "node backend/resources/results-data/tools/normalize-filenames.js",
     "fixpt:3": "node backend/resources/results-data/tools/fix-pt-summaries-in-3.js",
     "fixprofiles:3": "node backend/resources/results-data/tools/fix-dotted-profiles-in-3.js",

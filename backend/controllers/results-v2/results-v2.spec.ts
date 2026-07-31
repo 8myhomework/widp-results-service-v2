@@ -84,13 +84,10 @@ test("rejects unknown top-level fields", () => {
   );
 });
 
-test("fails closed for Class C without a professional authorization scope", () => {
+test("allows Class C during the temporary unauthenticated regression phase", () => {
   const result = invoke({ ...validBody, reportClass: "C" });
-  assert.equal(result.status, 403);
-  assert.equal(
-    (result.body as any).error.code,
-    "REPORT_CLASS_FORBIDDEN"
-  );
+  assert.equal(result.status, 200);
+  assert.equal((result.body as any).areas[0].canonicalKey[3], "C");
 });
 
 test("recognizes HTML but defers it to the shared structured renderer", () => {

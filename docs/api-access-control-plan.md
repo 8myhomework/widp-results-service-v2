@@ -8,7 +8,12 @@ Assessment answers and reports are sensitive personal data. Authentication alone
 
 ## Current State
 
-All `/api` routes currently use one value from the `TEMP_CHECK` environment variable. The middleware performs an exact comparison against the raw `Authorization` header and fails closed when the value is absent from the environment.
+Legacy `/api` routes currently use one value from the `TEMP_CHECK` environment
+variable. The middleware performs an exact comparison against the raw
+`Authorization` header and fails closed when the value is absent from the
+environment. `POST /api/v2/results` temporarily bypasses that middleware for a
+regression-testing deployment. This exception is explicitly non-production and
+must be removed before implementing or validating the production flow below.
 
 This temporary control has important limitations:
 
@@ -22,6 +27,12 @@ This temporary control has important limitations:
 ## Recommended Architecture
 
 Use OAuth 2.0 client credentials for machine-to-machine access, with one confidential client per third-party integration and per environment.
+
+Affiliate staff using a browser require a separate human flow: Cognito
+authorization code with PKCE, followed by server-side mapping of the verified
+token subject to an affiliate membership and purchasing account. Never place an
+M2M client secret in the browser. Both human and machine flows produce a verified
+internal billing owner; neither accepts an affiliate ID from the result request.
 
 ```text
 Third-party server
@@ -131,6 +142,31 @@ Scopes are the coarse authorization layer. MongoDB entitlements provide the busi
 
 For report generation, Class C must be an explicit entitlement. Possession of `widp/results:generate` does not imply access to Class C professional content.
 
+### Assessment inventory entitlement
+
+Successful result generation also requires one available purchased assessment
+credit owned by the authenticated affiliate or partner. The affiliate identity
+must be derived from verified token claims and the internal client-ID mapping;
+an affiliate, partner, tenant, lot, or balance identifier in the request body
+must never select the billed account.
+
+Credits are purchased in lots so the system preserves commercial provenance:
+
+* Quantity originally purchased
+* Quantity remaining
+* Purchase/order reference
+* Effective and optional expiration dates
+* Product and permitted Report Classes
+* Administrative status
+* Every debit, reversal, and adjustment
+
+The API must atomically reserve exactly one eligible credit for a new successful
+assessment. If no eligible credit remains, return `402` with a stable generic
+`ASSESSMENT_CREDITS_EXHAUSTED` code and do not return or persist a new result.
+Any preliminary deterministic validation or calculation is discarded. This
+response is available only after authentication, so it does not reveal affiliate
+standing to an anonymous caller.
+
 ### Partner states
 
 Use explicit states rather than a boolean:
@@ -215,6 +251,50 @@ type PartnerIntegration = {
   updatedAt: Date;
 };
 
+type AssessmentCreditLot = {
+  _id: ObjectId;
+  partnerId: ObjectId;
+  productCode: "WIDP_ASSESSMENT";
+  purchaseReference: string;
+  purchasedQuantity: number;
+  remainingQuantity: number;
+  allowedReportClasses: Array<"A" | "C">;
+  status: "PENDING" | "ACTIVE" | "SUSPENDED" | "EXHAUSTED" | "EXPIRED";
+  validFrom: Date;
+  validUntil?: Date;
+  createdAt: Date;
+  updatedAt: Date;
+};
+
+type AssessmentCreditEntry = {
+  _id: ObjectId;
+  partnerId: ObjectId;
+  integrationId: ObjectId;
+  lotId: ObjectId;
+  assessmentId: ObjectId;
+  idempotencyKey: string;
+  requestFingerprint: string;
+  entryType: "DEBIT" | "REVERSAL" | "ADJUSTMENT";
+  quantity: 1 | -1;
+  occurredAt: Date;
+  reasonCode: string;
+  correlationId: string;
+};
+
+type ResultGenerationRequest = {
+  _id: ObjectId;
+  partnerId: ObjectId;
+  integrationId: ObjectId;
+  idempotencyKey: string;
+  requestFingerprint: string;
+  status: "IN_PROGRESS" | "SUCCEEDED" | "FAILED";
+  assessmentId?: ObjectId;
+  resultId?: ObjectId;
+  responseStatus?: number;
+  createdAt: Date;
+  completedAt?: Date;
+};
+
 type SecurityAuditEvent = {
   _id: ObjectId;
   occurredAt: Date;
@@ -235,9 +315,83 @@ type SecurityAuditEvent = {
 };
 ```
 
-Required indexes include unique `cognitoClientId`, partner/status lookup indexes, validity indexes, and audit indexes on `occurredAt`, `partnerId`, `integrationId`, `action`, and `correlationId`. Audit retention must be a documented policy; a TTL index may enforce it only after legal, privacy, and contractual requirements are established.
+Required indexes include:
+
+* Unique `PartnerIntegration.cognitoClientId`.
+* Unique `(integrationId, idempotencyKey)` on result-generation requests and
+  credit entries.
+* Credit-lot eligibility indexes beginning with `partnerId`, `status`,
+  `productCode`, Report Class, validity, and deterministic consumption order.
+* Partner/status and validity indexes.
+* Audit indexes on `occurredAt`, `partnerId`, `integrationId`, `action`, and
+  `correlationId`.
+
+Audit retention must be a documented policy; a TTL index may enforce it only
+after legal, privacy, and contractual requirements are established.
 
 Do not place client secrets, bearer tokens, full assessment answers, or full result narratives in audit events. Hash or truncate identifiers that are not required for investigation.
+
+## Atomic Assessment-Credit Consumption
+
+MongoDB guarantees atomicity for a single-document update, and its conditional
+update filters can prevent a lot from going below zero. Because this workflow
+also creates an idempotency record, debit ledger entry, assessment, and result,
+use a MongoDB transaction rather than treating separate writes as one operation.
+Transactions require an Atlas cluster or replica-set deployment that supports
+them and should remain short.
+
+### Required transaction flow
+
+1. Require an `Idempotency-Key` and compute a keyed request fingerprint without
+   logging or storing raw answers in the idempotency record.
+2. Start a transaction using majority durability appropriate to the production
+   cluster.
+3. Load the integration and partner by verified identity and recheck both are
+   `ACTIVE`, in good standing, within their validity windows, and entitled to
+   the requested operation and dimensions.
+4. Look up `(integrationId, idempotencyKey)`:
+   * If a successful record with the same fingerprint exists, return its stored
+     result without another debit.
+   * If the key exists with a different fingerprint, reject with `409`.
+   * If it is still in progress, return a deterministic retry response.
+5. Select the first eligible lot using a documented deterministic rule:
+   earliest expiration first, then oldest purchase, then `_id`.
+6. Conditionally decrement that exact lot with a filter containing
+   `remainingQuantity: { $gt: 0 }`, active status, owner, product, Report Class,
+   and validity bounds. Never use an upsert for consumption.
+7. If no lot matches, abort and return `402 ASSESSMENT_CREDITS_EXHAUSTED`.
+8. Insert the immutable debit entry and persist the assessment and reproducible
+   result/version metadata in the same transaction.
+9. Mark the idempotency record `SUCCEEDED`, commit, and only then return the
+   result.
+10. Retry only transaction errors classified by the MongoDB driver as safe to
+    retry. A retry must reuse the same idempotency key and fingerprint.
+
+This ordering ensures concurrent requests cannot spend the same final credit,
+and a network retry cannot charge twice. Compute and validate the deterministic
+score/content selection before opening the transaction where practical, but
+recheck authorization and consume the credit inside the transaction. Do not
+return a newly generated result unless the debit and persisted result commit.
+
+### Reversals and adjustments
+
+Never edit or delete a historical debit to restore inventory. Create a
+compensating `REVERSAL` entry and increment the originating lot in a controlled
+administrative transaction. Require an authorized actor, reason code,
+correlation ID, and reference to the original debit. Purchasing another block
+creates a new lot rather than modifying the original purchased quantity.
+
+### Balance calculation
+
+`remainingQuantity` is the concurrency-control value used for fast eligibility
+checks. The immutable credit-entry ledger is the audit source used to reconcile
+the balance. A scheduled reconciliation must verify:
+
+```text
+purchased quantity + adjustments + reversals - debits = remaining quantity
+```
+
+Any mismatch raises an operational alert and blocks unsafe automatic repair.
 
 ## API Request Rules
 
@@ -250,7 +404,7 @@ For every request:
 5. Controllers use that context; they never trust tenant, scope, or class authorization supplied in the request body.
 6. A structured audit event records the decision and outcome without sensitive payload content.
 
-Apply schema validation, a strict JSON content type, conservative payload-size limits, and request timeouts. Reject unknown fields once the v2 contract is stable. Make result-generation requests idempotent by accepting an `Idempotency-Key` scoped to the integration and storing the request fingerprint and prior outcome for a limited period. Reuse of the key with a different payload must fail.
+Apply schema validation, a strict JSON content type, conservative payload-size limits, and request timeouts. Reject unknown fields once the v2 contract is stable. Require result-generation requests to use an `Idempotency-Key` scoped to the integration and store the request fingerprint and prior outcome. Retain idempotency and credit-ledger records long enough to satisfy billing disputes, audit, and replay protection; do not apply a short TTL until those requirements are approved. Reuse of the key with a different payload must fail.
 
 ## Tenant and Data Isolation
 
@@ -312,10 +466,14 @@ Health endpoints intended for infrastructure may be unauthenticated only if they
 
 1. Add MongoDB connectivity and repositories for partners, integrations, audit events, and idempotency records.
 2. Add verified-identity context middleware and the fail-closed entitlement policy.
-3. Enforce Class A/Class C, language, age-group, operation, and tenant permissions.
-4. Add structured authorization errors and correlation IDs.
-5. Add redacted security audit events and metrics.
-6. Preserve `TEMP_CHECK` only on explicitly identified legacy routes during migration; never allow a request to fall back from failed OAuth to the shared secret.
+3. Add assessment-credit lot, immutable ledger, and idempotency repositories.
+4. Enforce Class A/Class C, language, age-group, operation, tenant, and positive
+   assessment inventory in one fail-closed orchestration path.
+5. Atomically debit one eligible credit and persist the assessment/result using
+   the transaction flow in this plan.
+6. Add structured authorization and inventory errors plus correlation IDs.
+7. Add redacted security and credit-ledger audit events and metrics.
+8. Preserve `TEMP_CHECK` only on explicitly identified legacy routes during migration; never allow a request to fall back from failed OAuth to the shared secret.
 
 ### Phase 4: Administrative lifecycle
 
@@ -356,6 +514,21 @@ Health endpoints intended for infrastructure may be unauthenticated only if they
 * Rate limits protect the service without causing cross-partner interference.
 * Logs and audit events contain no client secret, bearer token, answers, or result narrative.
 * MongoDB or authorization dependency failures deny access rather than bypass policy.
+* Two concurrent requests competing for the final credit produce exactly one
+  successful debit and one exhausted response.
+* Replaying the same idempotency key and fingerprint returns the original result
+  without decrementing a second credit.
+* Reusing an idempotency key with different answers or dimensions returns `409`
+  and does not alter inventory.
+* Expired, suspended, future-dated, wrong-product, and wrong-Class lots are not
+  consumed.
+* Multiple lots consume deterministically by earliest expiration, then purchase
+  order, without allowing any balance below zero.
+* A failed transaction, result persistence failure, or authorization change
+  creates neither a debit nor a returned new result.
+* Reversals create compensating ledger entries and restore only the originating
+  lot through an authorized transaction.
+* Ledger reconciliation detects any disagreement with lot balances.
 
 ## Definition of Done
 
@@ -363,6 +536,10 @@ Health endpoints intended for infrastructure may be unauthenticated only if they
 * Each third-party integration has its own production and sandbox credentials.
 * Tokens are short-lived, scoped access tokens issued by a trusted OAuth server.
 * Current partner standing and entitlements are checked before results are generated or returned.
+* Every newly generated result consumes exactly one eligible purchased credit,
+  and exhausted partners are rejected without a result.
+* Credit consumption, result persistence, and idempotency completion commit
+  atomically and are reconcilable through an immutable ledger.
 * A partner can be suspended or revoked without rotating other partners' credentials.
 * Class C and tenant access are explicitly enforced.
 * Administrative changes and API authorization outcomes are auditable.
@@ -377,5 +554,7 @@ Health endpoints intended for infrastructure may be unauthenticated only if they
 * [Amazon Cognito: Custom-scope multi-tenancy](https://docs.aws.amazon.com/cognito/latest/developerguide/scope-based-multi-tenancy.html)
 * [Amazon Cognito: Token revocation behavior](https://docs.aws.amazon.com/cognito/latest/developerguide/token-revocation.html)
 * [Amazon API Gateway: Request throttling](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html)
+* [Amazon API Gateway: HTTP API JWT authorizers](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-jwt-authorizer.html)
 * [MongoDB: Field-level encryption and AWS KMS](https://www.mongodb.com/docs/mongodb-shell/field-level-encryption/)
-
+* [MongoDB: Transactions](https://www.mongodb.com/docs/manual/core/transactions/)
+* [MongoDB: `findOneAndUpdate`](https://www.mongodb.com/docs/manual/reference/method/db.collection.findoneandupdate/)

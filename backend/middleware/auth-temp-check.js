@@ -1,7 +1,7 @@
 // Simple temporary auth middleware using a shared secret in process.env.TEMP_CHECK
 // Requirement: Client must send the secret as the raw value of the Authorization header.
 // Example:  Authorization: my-secret
-// Note: If TEMP_CHECK is not configured, requests are allowed but a warning is logged.
+// If TEMP_CHECK is not configured, every protected request fails closed.
 
 export const authTempCheck = (req, res, next) => {
   const expected = (process.env.TEMP_CHECK || "").trim();

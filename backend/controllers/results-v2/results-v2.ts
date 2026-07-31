@@ -34,9 +34,9 @@ function approvedContentRepository(): ResultContentRepositoryType {
 /**
  * Creates the versioned results controller with an injectable content boundary.
  *
- * Class C fails closed until authentication supplies an explicit professional
- * report scope. HTML is recognized by the request contract but is not rendered
- * until it can be derived from the same structured result.
+ * This testing endpoint currently performs no authentication or entitlement
+ * check. HTML is recognized by the request contract but is not rendered until
+ * it can be derived from the same structured result.
  *
  * @param dependencies - Exact-key content repository.
  * @returns Express handler for `POST /api/v2/results`.
@@ -48,14 +48,6 @@ export function createResultsV2Controller(
     try {
       const request = validateResultsV2Request(req.body);
 
-      if (request.reportClass === "C") {
-        return res.status(403).json({
-          error: {
-            code: "REPORT_CLASS_FORBIDDEN",
-            message: "The requested report class is not authorized.",
-          },
-        });
-      }
       if (request.responseFormat === "html") {
         return res.status(501).json({
           error: {
@@ -105,7 +97,7 @@ export function createResultsV2Controller(
 /**
  * Handles a production v2 result request using the approved structured catalog.
  *
- * @param req - Authenticated Express request.
+ * @param req - Express request from the temporary public testing route.
  * @param res - Express response receiving only the public versioned contract.
  * @returns The completed Express response.
  */

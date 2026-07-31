@@ -1,7 +1,12 @@
 # Results API v2
 
 `POST /api/v2/results` is the versioned backend scoring and structured-result
-endpoint. The existing `/api` authentication middleware protects it.
+endpoint.
+
+> **Testing-only exposure:** this route currently bypasses authentication so a
+> deployed testing environment can run regression profiles. Do not promote this
+> route configuration to production. Restore the AWS/MongoDB controls in
+> `api-access-control-plan.md` before production use.
 
 ## Request
 
@@ -32,13 +37,12 @@ Controlled values are:
 The backend joins answer IDs to the canonical questionnaire. It does not accept
 client-supplied Area, Region, score, classification, tenant, or filename data.
 
-## Current authorization and format behavior
+## Current testing and format behavior
 
-Class A JSON requests are available to authenticated callers.
-
-Class C returns `403 REPORT_CLASS_FORBIDDEN` until caller credentials carry an
-explicit professional-report authorization scope. The temporary shared-secret
-middleware cannot prove that permission.
+Class A and Class C JSON requests currently require no authentication or
+assessment credit. This is a temporary regression-testing condition, not the
+production contract. The legacy question and content routes remain protected by
+`TEMP_CHECK`.
 
 HTML returns `501 RESPONSE_FORMAT_NOT_IMPLEMENTED` until the HTML renderer is
 built from the same structured result. HTML will not use a separate scoring or

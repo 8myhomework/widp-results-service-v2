@@ -53,12 +53,16 @@ representations will originate from one backend-assembled structured result.
 
 ## Remaining sequence
 
-1. Add scoped caller authorization so approved callers can request Class C.
+1. Complete normalization regression testing through the temporarily public v2
+   results route.
 2. Implement HTML rendering from the same assembled structured result.
 3. Migrate the frontend to submit question IDs and values from the backend
    assessment-definition API.
 4. Remove frontend and legacy backend compatibility copies only after parity
    and integration tests pass.
+5. Before production, implement the separately planned Cognito/API Gateway and
+   MongoDB authorization, entitlement, assessment-credit, idempotency, and audit
+   controls in `docs/api-access-control-plan.md`.
 
 Completed: backend scoring now requires all 60 unique `{ questionId, value }`
 answers, retains the six placebo responses with zero contribution, clamps Area
@@ -72,9 +76,10 @@ introductions, and three Area Profiles through checksum-verified exact catalog
 lookups. Missing content remains an explicit `null`, and repository integrity
 errors fail closed.
 
-Completed: authenticated `POST /api/v2/results` validates a strict allowlisted
-request and returns the schema-version 2 JSON contract without exposing catalog
-paths or checksums. Class C fails closed pending scoped authorization.
+Completed: `POST /api/v2/results` validates a strict allowlisted request and
+returns the schema-version 2 JSON contract without exposing catalog paths or
+checksums. It is temporarily unauthenticated for regression testing and must not
+be promoted to production in this state.
 `responseFormat: "html"` is recognized but returns `501` until the shared
 structured-to-HTML renderer is implemented.
 
